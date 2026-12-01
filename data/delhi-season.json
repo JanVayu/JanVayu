@@ -166,8 +166,8 @@
   "Good": 0,
   "Satisfactory": 3,
   "Moderate": 23,
-  "Poor": 18,
-  "Very Poor": 12,
+  "Poor": 22,
+  "Very Poor": 13,
   "Severe": 0
  },
  "this_season": {
@@ -450,6 +450,31 @@
    "aqi": 220,
    "category": "Poor",
    "stations": 56
+  },
+  "2026-11-26": {
+   "aqi": 224,
+   "category": "Poor",
+   "stations": 54
+  },
+  "2026-11-27": {
+   "aqi": 226,
+   "category": "Poor",
+   "stations": 56
+  },
+  "2026-11-28": {
+   "aqi": 293,
+   "category": "Poor",
+   "stations": 59
+  },
+  "2026-11-29": {
+   "aqi": 311,
+   "category": "Very Poor",
+   "stations": 59
+  },
+  "2026-11-30": {
+   "aqi": 285,
+   "category": "Poor",
+   "stations": 58
   }
  },
  "past": {
