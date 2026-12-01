@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased] - 2026-12-01
 
+### Fixed
+- Ask JanVayu: tested live after the November reference block went out, the answers still made four mistakes: "the whole month stayed in the Poor range" (13 of the 30 days were Very Poor), AQI values written as µg/m³, the day before Diwali given as 8 November (Diwali was 8 November, so it is 7 November), and "lowest since 2018" stated as JanVayu's own finding when it is an unchecked press figure. The block now states the 17 Poor and 13 Very Poor days, says the figures are index values and never concentrations, puts the dates plainly, and requires "a Times of India report says" for the comparison. A test recomputes the band counts from the bulletin file, and the evaluation cases gained gates for each of the four mistakes, tried against the live wording.
+
 ### Added
 - Ask JanVayu: a sourced reference block for Delhi's November 2026, sent only when a question is about November or the days after Diwali. It carries the bulletin figures (mean 298.5, highest 382 on 6 November, no Severe day, 344 on the day after Diwali from 47 of 59 stations), says that the earlier-year comparison is a press figure not yet checked, and forbids crediting any cause. A test recomputes every figure from the bulletin file, so the block cannot drift from the data. Three new evaluation cases, one in Hindi.
 
