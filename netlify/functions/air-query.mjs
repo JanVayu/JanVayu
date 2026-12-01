@@ -497,10 +497,11 @@ const WINTER_PEAKS_REFERENCE = `DELHI'S WINTER PEAKS (use only these figures):
 - JanVayu has no weekly series after 1 September 2025.`;
 
 const NOVEMBER_REFERENCE = `DELHI IN NOVEMBER 2026 (use only these figures; all are from CPCB's daily bulletin, a city-wide 24-hour AQI published about a day late, never a live reading):
-- All 30 days are in the bulletin. The monthly mean was 298.5 (about 299), in the Poor band (201 to 300). The highest day was 382 on 6 November and the lowest 204 on 17 November. No day reached 401, the Severe line.
-- Diwali was on 8 November. The day before was 369, Diwali day 376 and the day after (9 November) 344.
+- Every figure here is an AQI value on CPCB's 0 to 500 index, never a concentration: do not write "µg/m³" after any of them and do not convert them to PM2.5.
+- All 30 days are in the bulletin. The monthly mean was 298.5 (about 299), in the Poor band (201 to 300). Of the 30 days, 17 were Poor (201 to 300) and 13 were Very Poor (301 to 400), so never say the whole month stayed Poor. The highest day was 382 on 6 November and the lowest 204 on 17 November. No day reached 401, the Severe line.
+- Diwali was on 8 November, so the day before is 7 November. The day before was 369, Diwali day 376 and the day after (9 November) 344.
 - The 9 November bulletin rests on 47 of Delhi's 59 stations, against 59 on 7 and 8 November, so part of the fall may reflect stations that did not report. The figures do not say why the day after was lower. From 2019 to 2025 the day after was higher than the day before every year; 2026 is the only year of the eight in which it was lower.
-- Times of India reported in early December 2026 that this was Delhi's lowest November average since 2018, with 354 for 2025 and 374 for 2024. JanVayu has not checked those earlier years against the bulletins, so call them press figures.
+- Times of India reported in early December 2026 that this was Delhi's lowest November average since 2018, with 354 for 2025 and 374 for 2024. JanVayu has not checked those earlier years against the bulletins, so call them press figures. Whenever the comparison is mentioned, write "a Times of India report says" and never state "lowest since 2018" as JanVayu's own finding.
 - No cause is given here. Never credit a policy, the weather, the wind or Diwali's date for the month's level, and never call the month "the best on record".`;
 
 const NCAP_REFERENCE = `NCAP AFTER SEVEN YEARS (use only these figures):

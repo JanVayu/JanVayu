@@ -438,6 +438,12 @@ test('the November block matches the CPCB bulletin file, day by day', async () =
   assert.ok(b.includes(`${d9.p} of Delhi's ${d9.n} stations`) && b.includes(`against ${d7.n} on 7 and 8 November`), 'station counts');
   assert.equal(d7.p, d7.n); assert.equal(d8.p, d8.n);
   assert.ok(d9.aqi < d7.aqi, 'the block says the day after was lower than the day before');
+  const poor = v.filter((x) => x >= 201 && x <= 300).length, vpoor = v.filter((x) => x >= 301 && x <= 400).length;
+  assert.equal(poor + vpoor, 30, 'every day is Poor or Very Poor');
+  assert.ok(b.includes(`${poor} were Poor (201 to 300) and ${vpoor} were Very Poor (301 to 400)`), 'band counts');
+  assert.match(b, /never a concentration/);
+  assert.match(b, /so the day before is 7 November/);
+  assert.match(b, /a Times of India report says/);
 });
 
 test('the third-round faults stay out: no unprompted RTI, no El Nino weather claim, no "often" Severe', () => {

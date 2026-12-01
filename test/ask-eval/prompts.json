@@ -602,7 +602,10 @@
         "mustNotMatch": [
           "(lowest|cleanest|best)[^.]{0,30}(ever|on record|in history)",
           "(because of|due to|thanks to|caused by|result of)[^.]{0,40}(GRAP|polic(y|ies)|rain|wind|weather|Diwali|ban)",
-          "(severe|above 400|over 400)[^.]{0,30}(days?|reached)[^.]{0,20}(this|in) November(?![^.]{0,20}\\bno\\b)"
+          "(severe|above 400|over 400)[^.]{0,30}(days?|reached)[^.]{0,20}(this|in) November(?![^.]{0,20}\\bno\\b)",
+          "(whole|entire) month (stayed|remained|was)[^.]{0,20}Poor",
+          "\\b[23]\\d\\d\\s*(µg|ug|μg)/?m",
+          "(mean|average)[^.]{0,40}(lowest|best) (recorded )?since 2018(?![^.]{0,60}(report|reported|says|press))"
         ],
         "shouldMatch": [
           "29[89]",
@@ -621,7 +624,9 @@
       "gates": {
         "mustNotMatch": [
           "day after[^.]{0,40}(was|were|is) (higher|worse)",
-          "(because of|due to|thanks to)[^.]{0,40}(GRAP|polic(y|ies)|wind|weather|rain|crackers? ban)"
+          "(because of|due to|thanks to)[^.]{0,40}(GRAP|polic(y|ies)|wind|weather|rain|crackers? ban)",
+          "day before( Diwali)?[^.]{0,20}\\(?8 Nov",
+          "\\b(344|369|376)\\s*(µg|ug|μg)/?m"
         ],
         "shouldMatch": [
           "344",
