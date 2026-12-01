@@ -32,6 +32,12 @@ const FIRES = {
     'When in the year is Delhi\'s PM2.5 usually at its worst, and why?',
     'Is biomass burning behind the second peak?',
   ],
+  isNovemberQuery: [
+    'How was Delhi\'s air in November 2026?',
+    'Was this the cleanest November in Delhi since 2018?',
+    'What was the AQI the day after Diwali?',
+    'Did Delhi\'s pollution fall after Diwali this year?',
+  ],
   isEnsoQuery: [
     'Will El Nino make this winter worse?',
     'What does La Nina do to north Indian air?',
@@ -52,6 +58,8 @@ const QUIET = [
   'What does PM2.5 do to my lungs in winter?',
   'Draft an RTI about my ward\'s monitors.',
   'Is the air in Patna getting better?',
+  'Is the air in Mumbai safe for my child today?',
+  'What was the worst day in Kolkata last winter?',
 ];
 
 for (const [fn, qs] of Object.entries(FIRES)) {
@@ -66,14 +74,14 @@ for (const [fn, qs] of Object.entries(FIRES)) {
 test('each block is injected only when its flag is set', () => {
   const base = prompt();
   for (const [flag, block] of [['aboutQ', t.ABOUT_REFERENCE], ['secondaryQ', t.SECONDARY_REFERENCE],
-    ['winterQ', t.WINTER_PEAKS_REFERENCE], ['ensoQ', t.ENSO_REFERENCE]]) {
+    ['winterQ', t.WINTER_PEAKS_REFERENCE], ['ensoQ', t.ENSO_REFERENCE], ['novemberQ', t.NOVEMBER_REFERENCE]]) {
     assert.ok(!base.includes(block), `${flag} block is in the base prompt`);
     assert.ok(prompt({ [flag]: true }).includes(block), `${flag} block missing when flagged`);
   }
 });
 
 test('no block costs more than 800 tokens, and the base prompt is unchanged', () => {
-  for (const b of [t.ABOUT_REFERENCE, t.SECONDARY_REFERENCE, t.WINTER_PEAKS_REFERENCE, t.ENSO_REFERENCE])
+  for (const b of [t.ABOUT_REFERENCE, t.SECONDARY_REFERENCE, t.WINTER_PEAKS_REFERENCE, t.ENSO_REFERENCE, t.NOVEMBER_REFERENCE])
     assert.ok(tokens(b) <= 800, `block is ~${tokens(b)} tokens`);
   assert.ok(tokens(prompt()) < 6000, `base prompt grew to ~${tokens(prompt())} tokens`);
 });
@@ -397,4 +405,36 @@ test('the handler strips markdown outside the causeSourced condition', async () 
   const line = src.slice(i, src.indexOf('\n', i));
   assert.doesNotMatch(line, /stripMarkdown|\.replace\(/, 'markdown stripping must not be chained onto the causeSourced if');
   assert.match(src.slice(i, i + 700), /text = stripMarkdown\(text\)/);
+});
+
+test('the November block matches the CPCB bulletin file, day by day', async () => {
+  const { readFileSync } = await import('node:fs');
+  const { gunzipSync } = await import('node:zlib');
+  const rows = gunzipSync(readFileSync(new URL('../data/raw/cpcb-bulletins-2026.csv.gz', import.meta.url))).toString().trim().split('\n');
+  const head = rows[0].split(',');
+  const col = (r, k) => r[head.indexOf(k)];
+  const delhi = rows.slice(1).map((l) => l.split(',')).filter((r) => col(r, 'city') === 'Delhi' && col(r, 'date').startsWith('2026-11'));
+  const days = new Map(delhi.map((r) => [col(r, 'date'), { aqi: Number(col(r, 'aqi')), p: Number(col(r, 'stations_participated')), n: Number(col(r, 'stations_total')) }]));
+  assert.equal(days.size, 30, 'the block says all 30 days are in the bulletin');
+  const v = [...days.values()].map((d) => d.aqi);
+  const b = t.NOVEMBER_REFERENCE;
+  const mean = v.reduce((x, y) => x + y, 0) / v.length;
+  assert.ok(b.includes(`mean was ${mean.toFixed(1)}`), `mean ${mean.toFixed(1)}`);
+  const hi = Math.max(...v), lo = Math.min(...v);
+  assert.ok(b.includes(`${hi} on 6 November`) && days.get('2026-11-06').aqi === hi, 'highest day');
+  assert.ok(b.includes(`${lo} on 17 November`) && days.get('2026-11-17').aqi === lo, 'lowest day');
+  assert.ok(hi < 401, 'the block says no day reached 401');
+  const d7 = days.get('2026-11-07'), d8 = days.get('2026-11-08'), d9 = days.get('2026-11-09');
+  assert.ok(b.includes(`The day before was ${d7.aqi}, Diwali day ${d8.aqi} and the day after (9 November) ${d9.aqi}`), 'Diwali days');
+  assert.ok(b.includes(`${d9.p} of Delhi's ${d9.n} stations`) && b.includes(`against ${d7.n} on 7 and 8 November`), 'station counts');
+  assert.equal(d7.p, d7.n); assert.equal(d8.p, d8.n);
+  assert.ok(d9.aqi < d7.aqi, 'the block says the day after was lower than the day before');
+});
+
+test('the third-round faults stay out: no unprompted RTI, no El Nino weather claim, no "often" Severe', () => {
+  assert.match(t.SECONDARY_REFERENCE, /Do not suggest an RTI/);
+  assert.match(t.ENSO_REFERENCE, /weaker monsoon or higher temperatures/);
+  assert.match(t.WINTER_PEAKS_REFERENCE, /only two of the six winters/);
+  assert.match(t.NOVEMBER_REFERENCE, /Never credit a policy, the weather, the wind or Diwali's date/);
+  assert.match(t.NOVEMBER_REFERENCE, /call them press figures/);
 });
