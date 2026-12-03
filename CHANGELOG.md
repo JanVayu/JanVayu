@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] - 2026-12-03
+
+### Fixed
+- Lancet Countdown 2026 (published October 2026) replaced the 2025 edition on every live figure. Outdoor anthropogenic PM2.5 deaths in India are 1.84 million in 2023 (1,841,331, from the open data download; the India data sheet's headline of over 2.2 million also counts natural PM2.5 such as desert dust), about a quarter of the 7.1 million global total. The monetised value of air-pollution premature mortality is about $517 billion, 13.5% of GDP (2023), a wider scope than the 2025 edition's $339.4 billion, so the two are not a trend. The claim that India has the world's largest national toll is removed, because China's toll in the same data is 2.34 million. Changed in the homepage, `scripts/stats.json`, the dashboard panels, the try page, the README, the documentation, the Ask JanVayu prompt and the homepage preview image.
+- The homepage preview image still read "7-8 years in the Indo-Gangetic Plain", a figure retracted earlier. It now reads up to 8.2 years in Delhi (AQLI 2025), and its date is December 2026.
+
 ## [Unreleased] - 2026-12-01
 
 ### Fixed
