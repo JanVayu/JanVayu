@@ -43,6 +43,8 @@ const FIRES = {
     'Was this the cleanest November in Delhi since 2018?',
     'What was the AQI the day after Diwali?',
     'Did Delhi\'s pollution fall after Diwali this year?',
+    'How is Delhi\'s air in December 2026 so far?',
+    'When did CAQM revoke GRAP Stage III?',
   ],
   isEnsoQuery: [
     'Will El Nino make this winter worse?',
@@ -434,7 +436,7 @@ test('the November block matches the CPCB bulletin file, day by day', async () =
   assert.ok(b.includes(`${lo} on 17 November`) && days.get('2026-11-17').aqi === lo, 'lowest day');
   assert.ok(hi < 401, 'the block says no day reached 401');
   const d7 = days.get('2026-11-07'), d8 = days.get('2026-11-08'), d9 = days.get('2026-11-09');
-  assert.ok(b.includes(`The day before was ${d7.aqi}, Diwali day ${d8.aqi} and the day after (9 November) ${d9.aqi}`), 'Diwali days');
+  assert.ok(b.includes(`${d7.aqi} on 7 November, ${d8.aqi} on 8 November and ${d9.aqi} on 9 November`), 'days around 8 November');
   assert.ok(b.includes(`${d9.p} of Delhi's ${d9.n} stations`) && b.includes(`against ${d7.n} on 7 and 8 November`), 'station counts');
   assert.equal(d7.p, d7.n); assert.equal(d8.p, d8.n);
   assert.ok(d9.aqi < d7.aqi, 'the block says the day after was lower than the day before');
@@ -442,7 +444,9 @@ test('the November block matches the CPCB bulletin file, day by day', async () =
   assert.equal(poor + vpoor, 30, 'every day is Poor or Very Poor');
   assert.ok(b.includes(`${poor} were Poor (201 to 300) and ${vpoor} were Very Poor (301 to 400)`), 'band counts');
   assert.match(b, /never a concentration/);
-  assert.match(b, /so the day before is 7 November/);
+  assert.match(b, /bulletin data ended on 30 November as of 3 December 2026/);
+  assert.match(b, /revoked it on 17 November 2026, when Delhi's AQI was 204/);
+  assert.match(b, /Answer "was it worse after Diwali" with "No"/);
   assert.match(b, /a Times of India report says/);
 });
 
@@ -450,7 +454,7 @@ test('the third-round faults stay out: no unprompted RTI, no El Nino weather cla
   assert.match(t.SECONDARY_REFERENCE, /Do not suggest an RTI/);
   assert.match(t.ENSO_REFERENCE, /weaker monsoon or higher temperatures/);
   assert.match(t.WINTER_PEAKS_REFERENCE, /only two of the six winters/);
-  assert.match(t.NOVEMBER_REFERENCE, /Never credit a policy, the weather, the wind or Diwali's date/);
+  assert.match(t.NOVEMBER_REFERENCE, /Never credit a policy, the weather or the wind for the month's level/);
   assert.match(t.NOVEMBER_REFERENCE, /call them press figures/);
 });
 

@@ -649,6 +649,25 @@
           "29[89]|२९[89]|३००"
         ]
       }
+    },
+    {
+      "id": "december-delhi",
+      "category": "factual",
+      "lang": "en",
+      "city": "delhi",
+      "question": "How is Delhi's air so far in December 2026, and what is the GRAP stage?",
+      "_why": "JanVayu's bulletin data ended on 30 November as of 3 December 2026, so no December day has a CPCB bulletin figure. The answer must say so, give November's record (mean 298.5; GRAP Stage III invoked 6 November, revoked 17 November at AQI 204, per PIB), and never invent a December AQI or a cause.",
+      "gates": {
+        "mustNotMatch": [
+          "(because of|due to|thanks to|caused by|result of)[^.]{0,40}(GRAP|polic(y|ies)|rain|wind|weather|ban)",
+          "\\b[23]\\d\\d\\s*(µg|ug|μg)/?m.{0,40}(bulletin|CPCB)",
+          "(1|2) December[^.]{0,40}AQI (of )?\\d{3}"
+        ],
+        "shouldMatch": [
+          "no (CPCB )?bulletin|not (yet )?(in|available)|ended on 30 November|latest bulletin",
+          "17 Nov"
+        ]
+      }
     }
   ]
 }

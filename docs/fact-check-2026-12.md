@@ -1,6 +1,6 @@
 # Fact-check, 3 December 2026
 
-Scope of this run: the Lancet Countdown 2026 update only. A wider weekly fact-check run earlier the same day (about 556 claims, 25 corrections) was lost before it could be pushed, and has not been redone.
+Scope: the Lancet Countdown 2026 update (first pull request), then the corrections that an earlier run lost, re-verified from sources on 3 December 2026 (second pull request): stunting, out-of-pocket spending, State of Global Air 2025, Delhi 3 November 2023, Parikh et al., the health calculator's model, NCAP funds, Delhi e-buses, FGD, and the GRAP history. Not redone from the lost run: any item not listed here.
 
 ## Source checked
 
@@ -16,3 +16,13 @@ Homepage (hero, meta tags, FAQ structured data, narrative, glossary), `scripts/s
 
 - Blog posts and the About-panel history that cite the 2025 edition's 1.72 million: they state what that edition said and name it.
 - The homepage bulletin still opens "November 2026:". `check-hero-currency.py` fails from 8 December, so it needs a December rewrite.
+
+## Open after the December update
+
+- The 3 November 2023 AQI of 468 rests on two press reports; the CPCB bulletin could not be opened (certificate error).
+- The NFHS-6 stunting figure comes from the PIB release; the fact-sheet table could not be read.
+- Whether the Parikh Expression of Concern has been lifted is not stated by the corrigendum.
+- FGD: the 12% is a share of units and plants, not of capacity. The games still carry CARE Ratings' 11% of capacity (2025), dated as such.
+- The index timeline line "Rs 19,611 Cr earmarked for 130 cities" (Rajya Sabha, 6 February 2024) differs from Rs 19,614.44 crore (PIB) elsewhere and was not checked against the reply.
+- The class-by-GRAP-stage school statements (hybrid classes up to Class V in Stage III) were not checked against CAQM's order.
+- CPCB bulletins for 1 and 2 December: the 2 December scheduled fetch failed because cpcb.gov.in served a placeholder page. The next scheduled run will fill them.
