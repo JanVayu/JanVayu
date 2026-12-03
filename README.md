@@ -73,7 +73,7 @@ Two new posts: [How to read the JanVayu map](blog/posts/2026-08-09-how-to-read-t
 | 7 | **Real-time AQI dashboard** | Live PM2.5 and AQI for 157 Indian cities from WAQI and CPCB, with Beijing, London and Singapore alongside for comparison. 33 cities refresh every 10 minutes, and the rest are fetched when you select them. Since 8 November 2026 a reading counts as live only when a station within 30 km has reported in the last 6 hours. Checked against the live site that day, 5 of the 33 tracked cities had one (Delhi, Gurgaon, Noida, Faridabad and Ghaziabad), and 27 of the other 28 had a figure from CPCB's daily bulletin |
 | 8 | **Interactive AQI map** | A map with station-level AQI markers across India. You can switch on layers from [indianopenmaps.com](https://indianopenmaps.com): live-AQI shading by Lok Sabha constituency ("the air your MP answers for") and by district, assembly-constituency boundaries, and a pollution-sources layer showing landfills, dumpsites, coal mines, CPCB red and orange category industrial parks, and SEZs |
 | 9 | **Health impact research** | Curated evidence from Lancet Countdown 2025, Harvard and IHME studies |
-| 10 | **Economic cost tracker** | The monetised value of premature deaths from outdoor air pollution ($339.4B, 9.5% of GDP; Lancet Countdown 2025), with lost output and healthcare costs shown separately |
+| 10 | **Economic cost tracker** | The monetised value of premature deaths from outdoor air pollution (about $517B, 13.5% of GDP, 2023; Lancet Countdown 2026), with lost output and healthcare costs shown separately |
 | 11 | **Policy tracker** | NCAP progress, GRAP stage history, and Supreme Court and NGT orders |
 | 12 | **Citizen voices archive** | Social media posts, testimonies and viral content from affected communities |
 | 13 | **Accountability tracker** | How institutions and officials responded to pollution episodes |
@@ -122,7 +122,7 @@ Two new posts: [How to read the JanVayu map](blog/posts/2026-08-09-how-to-read-t
 | Metric | Value | Source |
 |--------|-------|--------|
 | Annual PM2.5 Deaths | 1.72 million | Lancet Countdown 2025 |
-| Economic Cost | $339.4 billion (9.5% GDP) | Lancet Countdown 2025 |
+| Economic Cost | about $517 billion (13.5% GDP, 2023) | Lancet Countdown 2026 |
 | India's Global Share | India and China each recorded more than 2 million air-pollution deaths in 2023 (of 7.9 million worldwide) | State of Global Air 2025 |
 | Most Polluted Capital | New Delhi (82.2 µg/m³) | IQAir 2025 |
 | Most Polluted City | Loni, India (112.5 µg/m³) | IQAir 2025 |

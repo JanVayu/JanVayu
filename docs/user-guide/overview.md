@@ -80,7 +80,7 @@ The platform is available in these languages:
 | Metric | Value | Source |
 |--------|-------|--------|
 | Annual PM2.5 Deaths | 1.72 million | Lancet Countdown 2025 |
-| Economic Cost | $339.4 billion (9.5% GDP) | Lancet Countdown 2025 |
+| Economic Cost | about $517 billion (13.5% GDP, 2023) | Lancet Countdown 2026 |
 | Most Polluted Capital | New Delhi (82.2 µg/m³) | IQAir 2025 |
 | Most Polluted City | Loni, India (112.5 µg/m³) | IQAir 2025 |
 | Life Expectancy Reduction | 3.5 years | AQLI 2025 |
