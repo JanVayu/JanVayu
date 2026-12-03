@@ -8,7 +8,7 @@ JanVayu's health figures come mainly from peer-reviewed research and official st
 
 **Source:** Burnett et al. (2018), *PNAS*, "Global estimates of mortality associated with long-term exposure to outdoor fine particulate matter"
 
-GEMM is the method behind the Health Impact Calculator. It replaced the older integrated exposure-response (IER) models for three reasons:
+GEMM is a published exposure-response model. JanVayu's Health Impact Calculator does not use it; it uses a simplified log-concentration score (see the health calculator guide). GEMM replaced the older integrated exposure-response (IER) models for three reasons:
 
 - It captures non-linear concentration-response relationships.
 - It extends the exposure range using a cohort of Chinese men (exposures up to 84 µg/m³). India is a country the model is applied to, not a cohort source.

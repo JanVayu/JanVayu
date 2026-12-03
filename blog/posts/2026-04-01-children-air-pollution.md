@@ -12,7 +12,7 @@ Air pollution is a direct threat to children's health in India. Evidence from th
 
 A peer-reviewed study published in the Journal of Environmental Economics and Management found that a one standard deviation increase in average annual PM2.5 concentrations increases the prevalence of stunting in Indian children by 5 percentage points, and severe stunting by 2.4 percentage points.
 
-India already has one of the highest stunting rates in the world: 35.5 percent of children under five are stunted (NFHS-5, 2019-21). A study of children's height in India (Balietti et al., *Journal of Environmental Economics and Management*) estimated, from NFHS-4 data (2015-16), that the share of stunted children would fall by 10.4 percentage points if India met the WHO standard of 5 micrograms per cubic metre.
+In the National Family Health Survey of 2023-24 (NFHS-6), 29.3 percent of children under five in India were stunted, down from 35.5 percent in 2019-21 (NFHS-5). A study of children's height in India (Balietti et al., *Journal of Environmental Economics and Management*) estimated, from NFHS-4 data (2015-16), that the share of stunted children would fall by 10.4 percentage points if India met the WHO standard of 5 micrograms per cubic metre.
 
 These are large effects. Stunting in early childhood is largely irreversible. It is linked to weaker immune systems, lower cognitive development and poorer schooling, and in adulthood to a higher risk of hypertension and diabetes. Through stunting, air pollution is setting a generation of Indian children up for worse health for life.
 

@@ -9161,7 +9161,7 @@ Generated via JanVayu (janvayu.in), India's citizen air quality platform`;
     // ── Floating Search & Feedback Widget ──
     const SECTION_INDEX = [
         { id: 'dashboard', title: 'Dashboard', desc: 'Live AQI, PM2.5, city comparison overview', keywords: 'home overview live aqi pm25 summary' },
-        { id: 'health', title: 'Health Impact', desc: 'Deaths, disease burden, GEMM calculator', keywords: 'health deaths mortality disease burden copd asthma cancer gemm who' },
+        { id: 'health', title: 'Health Impact', desc: 'Deaths, disease burden, health risk calculator', keywords: 'health deaths mortality disease burden copd asthma cancer gemm who' },
         { id: 'economic', title: 'Economic Cost', desc: 'GDP loss, productivity, healthcare spending', keywords: 'economic cost gdp money billion dollars productivity lancet world bank' },
         { id: 'children', title: "Children's Health", desc: 'Lung development, school closures, stunting', keywords: 'children kids school stunting lung development pediatric' },
         { id: 'gender', title: "Women's Health", desc: 'Indoor cooking, maternal health, occupational exposure, gender data gap', keywords: 'women gender female maternal pregnancy cooking chulha biomass indoor ujjwala lpg caregiver health' },
