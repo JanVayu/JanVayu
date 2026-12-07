@@ -4,7 +4,7 @@
 - [How We Write (contributor guide)](how-we-write.md)
 
 - **December 2026**
-  - [Delhi's lowest November average still had no day better than Poor](posts/2026-12-07-delhi-lowest-november-average.md)
+  - [Delhi had no Severe day in November, and still no day better than Poor](posts/2026-12-07-delhi-november-no-severe-day.md)
 
 - **November 2026**
   - [Delhi should stop counting Moderate air as a good day](posts/2026-11-05-delhi-220-good-to-moderate-days.md)

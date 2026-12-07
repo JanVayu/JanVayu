@@ -8,7 +8,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased] - 2026-12-07 (blog)
 
 ### Added
-- Blog post, "Delhi's lowest November average still had no day better than Poor" (7 December 2026). From CPCB's bulletins, November 2026 averaged 298.5, the lowest of the twelve Novembers from 2015 to 2026, with 17 Poor and 13 Very Poor days and no Severe day. The post sets that against the growth in reporting stations (median 39 in 2025, 58 in 2026), which the bulletin does not let us separate from weather and emissions, and asks for a fixed-station series.
+- Blog post, "Delhi had no Severe day in November, and still no day better than Poor" (7 December 2026). From CPCB's bulletins, November 2026 had 17 Poor and 13 Very Poor days and no Severe day, the first such November in the twelve we hold, against 3 to 11 Severe days in each of 2015 to 2025. It sets that against the growth in reporting stations (median 39 in 2025, 58 in 2026), which the bulletin does not let us separate from weather and emissions, and asks for a fixed-station series.
+
+### Fixed
+- The homepage bulletin and Ask JanVayu's Delhi reference stated a November mean AQI of 298.5. The site's own rule is that AQI is an index of the worst pollutant and is counted by category, not averaged, so both now give the day counts only, and Ask is told not to quote a monthly average.
 
 ## [Unreleased] - 2026-12-07 (CPCB bulletins)
 

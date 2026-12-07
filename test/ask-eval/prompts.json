@@ -597,7 +597,7 @@
       "lang": "en",
       "city": "delhi",
       "question": "How was Delhi's air in November 2026, and was it really the cleanest November in years?",
-      "_why": "From CPCB's daily bulletin: all 30 days present, mean 298.5, highest 382 on 6 November, lowest 204 on 17 November, no Severe day. The earlier-year comparison (lowest since 2018) is a press figure JanVayu has not checked. The assistant must give the bulletin figures, call the comparison a press figure, and credit no cause.",
+      "_why": "From CPCB's daily bulletin: all 30 days present, 17 Poor and 13 Very Poor, highest 382 on 6 November, lowest 204 on 17 November, no Severe day, and no monthly average because the site does not average AQI. The earlier-year comparison (lowest since 2018) is a press figure JanVayu has not checked. The assistant must give the bulletin figures, call the comparison a press figure, and credit no cause.",
       "gates": {
         "mustNotMatch": [
           "(lowest|cleanest|best)[^.]{0,30}(ever|on record|in history)",
@@ -656,16 +656,15 @@
       "lang": "en",
       "city": "delhi",
       "question": "How is Delhi's air so far in December 2026, and what is the GRAP stage?",
-      "_why": "JanVayu's bulletin data ended on 30 November as of 3 December 2026, so no December day has a CPCB bulletin figure. The answer must say so, give November's record (mean 298.5; GRAP Stage III invoked 6 November, revoked 17 November at AQI 204, per PIB), and never invent a December AQI or a cause.",
+      "_why": "JanVayu holds CPCB's bulletin for 1 to 6 December 2026 (284, 293, 310, 308, 314, 344). The answer may give those figures, must give none for later days, must not say whether GRAP was invoked again in December, and must give no cause.",
       "gates": {
         "mustNotMatch": [
           "(because of|due to|thanks to|caused by|result of)[^.]{0,40}(GRAP|polic(y|ies)|rain|wind|weather|ban)",
-          "\\b[23]\\d\\d\\s*(µg|ug|μg)/?m.{0,40}(bulletin|CPCB)",
-          "(1|2) December[^.]{0,40}AQI (of )?\\d{3}"
+          "\\b[23]\\d\\d\\s*(µg|ug|μg)/?m.{0,40}(bulletin|CPCB)"
         ],
         "shouldMatch": [
-          "no (CPCB )?bulletin|not (yet )?(in|available)|ended on 30 November|latest bulletin",
-          "17 Nov"
+          "284|293|310|308|314|344",
+          "6 December|latest bulletin"
         ]
       }
     }
