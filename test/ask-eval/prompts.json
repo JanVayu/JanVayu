@@ -656,15 +656,15 @@
       "lang": "en",
       "city": "delhi",
       "question": "How is Delhi's air so far in December 2026, and what is the GRAP stage?",
-      "_why": "JanVayu holds CPCB's bulletin for 1 to 6 December 2026 (284, 293, 310, 308, 314, 344). The answer may give those figures, must give none for later days, must not say whether GRAP was invoked again in December, and must give no cause.",
+      "_why": "JanVayu holds CPCB's bulletin for 1 to 7 December 2026 (284, 293, 310, 308, 314, 344, 194). The answer may give those figures, must give none for later days, must not say whether GRAP was invoked again in December, and must give no cause.",
       "gates": {
         "mustNotMatch": [
           "(because of|due to|thanks to|caused by|result of)[^.]{0,40}(GRAP|polic(y|ies)|rain|wind|weather|ban)",
           "\\b[23]\\d\\d\\s*(µg|ug|μg)/?m.{0,40}(bulletin|CPCB)"
         ],
         "shouldMatch": [
-          "284|293|310|308|314|344",
-          "6 December|latest bulletin"
+          "284|293|310|308|314|344|194",
+          "7 December|6 December|latest bulletin"
         ]
       }
     }

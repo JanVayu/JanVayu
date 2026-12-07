@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] - 2026-12-07 (Delhi's Moderate day)
+
+### Added
+- Blog post, "Delhi's Moderate day on 7 December should not be read as a turn yet". CPCB's bulletin put Delhi at 194 (Moderate) on 7 December after 36 days at Poor or worse, the first day at or below 200 since 31 October. Of 19 earlier falls from 300 or more to 200 or less in a day between November and February (2015 to 6 December 2026), 18 were back above 200 within three days. The post also checks the forecast in CAQM's 17 November Stage III revocation against the 19 days since, and asks CAQM to state the AQI and run of days it relies on when it revokes a stage.
+
+### Changed
+- CPCB's bulletin for 7 December is in the data. The homepage bulletin line and Ask JanVayu's Delhi reference give the 1 to 7 December values and say one Moderate day is not yet a change.
+
 ## [Unreleased] - 2026-12-07 (fixed stations)
 
 ### Added
