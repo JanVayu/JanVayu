@@ -350,6 +350,12 @@
       "sub": "Position"
     },
     {
+      "name": "blog/2026-12-07-delhi-november-no-severe-day",
+      "kicker": "JanVayu blog · 7 December 2026",
+      "title": "Delhi had no Severe day in November, and still no day better than Poor",
+      "sub": "Position"
+    },
+    {
       "name": "bulletins",
       "kicker": "CPCB bulletin",
       "title": "Every city, every day of 2026",
@@ -423,6 +429,11 @@
     }
   ],
   "posts": [
+    {
+      "slug": "2026-12-07-delhi-november-no-severe-day",
+      "date": "2026-12-07",
+      "title": "Delhi had no Severe day in November, and still no day better than Poor"
+    },
     {
       "slug": "2026-11-05-delhi-220-good-to-moderate-days",
       "date": "2026-11-05",

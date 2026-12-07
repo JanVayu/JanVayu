@@ -9,7 +9,7 @@
   "dependencies": {
     "@netlify/blobs": "^11.1.12",
     "resend": "^6.41.0",
-    "web-push": "^3.6.7"
+    "web-push": "^4.0.0"
   },
   "scripts": {
     "prepare": "git config core.hooksPath .githooks",
