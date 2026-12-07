@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.janvayu.in/</loc>
-    <lastmod>2026-12-07T14:28:21+05:30</lastmod>
+    <lastmod>2026-12-07T15:10:57+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.janvayu.in/" />
@@ -99,6 +99,12 @@
   </url>
   <url>
     <loc>https://www.janvayu.in/blog/2026-12-07-delhi-november-no-severe-day/</loc>
+    <lastmod>2026-12-07T15:10:57+05:30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.janvayu.in/blog/2026-12-07-delhi-fixed-stations/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
@@ -291,7 +297,7 @@
   </url>
   <url>
     <loc>https://www.janvayu.in/blog/2026-07-18-how-to-contribute/</loc>
-    <lastmod>2026-10-29T06:57:17+05:30</lastmod>
+    <lastmod>2026-12-07T13:41:45+04:00</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>

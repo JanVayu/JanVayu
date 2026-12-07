@@ -28,7 +28,7 @@ The bulletin gives one figure for the whole city, and the stations behind it hav
 
 For this reason we count days in each category and do not average the index. AQI reports whichever pollutant scores worst on the day, so an average of it has no unit to stand on, and a city figure made from 58 stations does not measure the same thing as one made from 39. The extra stations may sit in cleaner or dirtier places than the old ones. We cannot tell from the bulletin which way they pushed the count of Severe days, or whether they pushed it at all. We cannot say how much of the change came from weather, how much from emissions and how much from the larger network. The Commission's release says it examined meteorological conditions before revoking Stage III, and it gives no analysis of what drove the numbers.
 
-An analysis on a fixed set of stations that reported throughout would answer the question. We have not made one. Until someone does, "no Severe day" should be read as a fact about the bulletin and not as proof that the air was cleaner than before.
+An analysis on a fixed set of stations that reported throughout would answer the question. We have since made one for 1 October to 8 November, the part of the season the public data covers: [on 19 fixed stations, October was cleaner and the first week of November was not](/blog/2026-12-07-delhi-fixed-stations/). Read "no Severe day" as a fact about the bulletin and not as proof that the air was cleaner than before.
 
 ## The first week of December
 
@@ -47,4 +47,5 @@ We ask the Delhi government, CAQM and the newsrooms that carry their statements 
 - [CPCB daily AQI bulletins, Delhi row, 1 to 30 November 2026 and 1 to 6 December 2026](https://cpcb.gov.in/data/daily-air-quality), and the file we hold, [data/raw/cpcb-bulletins-2026.csv.gz](https://github.com/JanVayu/JanVayu/blob/main/data/raw/cpcb-bulletins-2026.csv.gz)
 - [Urban Emissions, AQI bulletins 2015 to 2025](https://github.com/urbanemissionsinfo/AQI_bulletins), the archive of CPCB's bulletins used for the Novembers of 2015 to 2025
 - [Ministry of Environment, Forest and Climate Change, "CAQM Revokes GRAP III in Delhi-NCR, Moves to GRAP II as AQI improves", PIB release 2337619, 17 November 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2337619)
+- [JanVayu, "On the same 19 stations, Delhi's October was cleaner and the first week of November was not", 7 December 2026](/blog/2026-12-07-delhi-fixed-stations/)
 - [JanVayu, "Delhi should stop counting Moderate air as a good day", 5 November 2026](/blog/2026-11-05-delhi-220-good-to-moderate-days/)

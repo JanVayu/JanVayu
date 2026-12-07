@@ -350,6 +350,12 @@
       "sub": "Position"
     },
     {
+      "name": "blog/2026-12-07-delhi-fixed-stations",
+      "kicker": "JanVayu blog · 7 December 2026",
+      "title": "On the same 19 stations, Delhi's October was cleaner and the first week of November was not",
+      "sub": "Position"
+    },
+    {
       "name": "blog/2026-12-07-delhi-november-no-severe-day",
       "kicker": "JanVayu blog · 7 December 2026",
       "title": "Delhi had no Severe day in November, and still no day better than Poor",
@@ -433,6 +439,11 @@
       "slug": "2026-12-07-delhi-november-no-severe-day",
       "date": "2026-12-07",
       "title": "Delhi had no Severe day in November, and still no day better than Poor"
+    },
+    {
+      "slug": "2026-12-07-delhi-fixed-stations",
+      "date": "2026-12-07",
+      "title": "On the same 19 stations, Delhi's October was cleaner and the first week of November was not"
     },
     {
       "slug": "2026-11-05-delhi-220-good-to-moderate-days",

@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] - 2026-12-07 (fixed stations)
+
+### Added
+- Delhi fixed-station PM2.5 comparison, 1 October to 8 November, 2018 to 2026, on the 19 stations that reported on at least 80 per cent of days in every year (XKDR, CPCB data): `data/delhi-fixed-stations.json`, built by `scripts/build-delhi-fixed-stations.py`, with an offline CI check. On those stations October 2026 averaged 75.0 µg/m3 (105.2 in 2025) and 1 to 8 November averaged 229.4 (179.2 in 2025), with four days above 250. All stations met the same rule give 103.7 against 107.0 on the fixed set for the whole window, so the larger network explains little. The post "On the same 19 stations, Delhi's October was cleaner and the first week of November was not" reports it, and the earlier November post links to it.
+
+### Fixed
+- The XKDR notes said Delhi's record ended on 1 September 2025. It runs to 8 November 2026 and holds no rows for September 2026; the notes now say so.
+
 ## [Unreleased] - 2026-12-07 (blog)
 
 ### Added
