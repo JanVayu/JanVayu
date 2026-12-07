@@ -444,7 +444,7 @@ test('the November block matches the CPCB bulletin file, day by day', async () =
   assert.equal(poor + vpoor, 30, 'every day is Poor or Very Poor');
   assert.ok(b.includes(`${poor} were Poor (201 to 300) and ${vpoor} were Very Poor (301 to 400)`), 'band counts');
   assert.match(b, /never a concentration/);
-  assert.match(b, /bulletin data ended on 30 November as of 3 December 2026/);
+  assert.match(b, /344 on 6 December/);
   assert.match(b, /revoked it on 17 November 2026, when Delhi's AQI was 204/);
   assert.match(b, /Answer "was it worse after Diwali" with "No"/);
   assert.match(b, /a Times of India report says/);

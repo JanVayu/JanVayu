@@ -148,6 +148,47 @@ with tempfile.TemporaryDirectory() as tmp:
     added, _ = refresh.refresh(p, today=date(2026, 10, 20), fetcher=Fake({'20261020': GOOD}), dry_run=True, log=quiet)
     check(added == ['2026-10-20'] and p.read_bytes() == before, '--dry-run reports but writes nothing')
 
+# 7. CPCB's relaunched site answers 200 with an HTML page for any address it does
+# not serve (7 December 2026). fetch() must refuse that instead of handing it to
+# the PDF reader, and must read the backend's 403 as "not published".
+import io
+import urllib.request
+
+fetchmod = importlib.util.module_from_spec(importlib.util.spec_from_file_location(
+    'fetchmod', ROOT / 'scripts' / 'fetch-cpcb-bulletin.py'))
+fetchmod.__spec__.loader.exec_module(fetchmod)
+
+
+class Resp(io.BytesIO):
+    def __enter__(self): return self
+    def __exit__(self, *a): return False
+
+
+real_open, real_sleep = urllib.request.urlopen, fetchmod.time.sleep
+fetchmod.time.sleep = lambda s: None
+try:
+    urllib.request.urlopen = lambda req, timeout=0: Resp(b'<!DOCTYPE html><html></html>')
+    try:
+        fetchmod.fetch('20261201', tries=1)
+        check(False, 'an HTML page served with status 200 is refused, not returned as a bulletin')
+    except RuntimeError as e:
+        check('not a PDF' in str(e), 'an HTML page served with status 200 is refused, not returned as a bulletin')
+    urllib.request.urlopen = lambda req, timeout=0: Resp(b'%PDF-1.7 x')
+    check(fetchmod.fetch('20261201', tries=1).startswith(b'%PDF'), 'a real PDF is returned')
+
+    def forbidden(req, timeout=0):
+        raise urllib.error.HTTPError(req.full_url, 403, 'Forbidden', {}, None)
+    urllib.request.urlopen = forbidden
+    try:
+        fetchmod.fetch('20261207', tries=1)
+        check(False, 'a 403 from the backend reads as not published')
+    except urllib.error.HTTPError as e:
+        check(e.code == 404, 'a 403 from the backend reads as not published (404 to the caller)')
+    check('code=ZGFpbHlfYXFpX2J1bGxldGluL0FRSV9CdWxsZXRpbl8yMDI2MTIwNi5wZGY=' in fetchmod._url(fetchmod.URL, '20261206'),
+          'the file address is the base64 of daily_aqi_bulletin/AQI_Bulletin_<ymd>.pdf')
+finally:
+    urllib.request.urlopen, fetchmod.time.sleep = real_open, real_sleep
+
 # The committed file itself must be readable and end where the build expects.
 rows = refresh.read_daily(refresh.DAILY)
 check(bool(rows) and set(rows[0]) == set(refresh.FIELDS), 'the committed 2026 file has the expected columns')

@@ -64,6 +64,7 @@ the same as reporting it.
     python3 scripts/fetch-cpcb-bulletin.py --date 2026-09-16
     python3 scripts/fetch-cpcb-bulletin.py --date 2026-09-16 --out /tmp/x.json
 """
+import base64
 import argparse
 import json
 import re
@@ -78,8 +79,22 @@ from pathlib import Path
 # and from 13 November 2026 it stopped answering at all from GitHub's runners:
 # every connection timed out, and the daily job spent its whole 30 minutes
 # waiting on it. So the .gov.in host is tried first and .nic.in only as a fallback.
-URL = 'https://cpcb.gov.in/upload/Downloads/AQI_Bulletin_{ymd}.pdf'
-FALLBACK_URL = 'https://cpcb.nic.in/upload/Downloads/AQI_Bulletin_{ymd}.pdf'
+#
+# CPCB relaunched its site as a single-page app in the first week of December 2026.
+# From then on /upload/Downloads/AQI_Bulletin_<ymd>.pdf answered 200 with the
+# app's HTML shell for every date, published or not, which is why pypdf died on
+# "Stream has ended unexpectedly" and the daily job failed from 2 December. The
+# files are now served by the site's backend, addressed by the base64 of their
+# storage path (the same code the site's own download button builds). That
+# endpoint answers 403 with an empty body for a path it does not hold, so a 403
+# there is "not published", as a 404 was on the old host. Found 7 December 2026.
+URL = 'https://cpcb.gov.in/backend/api/public-files?code={code}'
+FALLBACK_URL = 'https://cpcb.nic.in/backend/api/public-files?code={code}'
+
+
+def _url(template, ymd):
+    path = f'daily_aqi_bulletin/AQI_Bulletin_{ymd}.pdf'
+    return template.format(code=base64.b64encode(path.encode()).decode())
 
 
 class HostUnreachable(RuntimeError):
@@ -107,7 +122,7 @@ def fetch(ymd, tries=3, timeout=45):
     errors = []
     answered = False
     for template in (URL, FALLBACK_URL):
-        url = template.format(ymd=ymd)
+        url = _url(template, ymd)
         for attempt in range(tries):
             try:
                 req = urllib.request.Request(url, headers={
@@ -115,13 +130,19 @@ def fetch(ymd, tries=3, timeout=45):
                     'User-Agent': 'JanVayu/1.0 (+https://janvayu.in; air-quality research)',
                 })
                 with urllib.request.urlopen(req, timeout=timeout) as r:
-                    return r.read()
+                    body = r.read()
+                answered = True
+                if not body.startswith(b'%PDF'):
+                    # A web page, not a bulletin. Never hand it to the PDF reader.
+                    raise ValueError(f'served {len(body)} bytes that are not a PDF')
+                return body
             except urllib.error.HTTPError as e:
                 answered = True
-                if e.code == 404:
-                    raise                  # genuinely not published
+                if e.code in (403, 404):
+                    # 404 on the old host, 403 on the new backend: not published.
+                    raise urllib.error.HTTPError(url, 404, 'not published', e.headers, None)
                 errors.append(f'{url}: HTTP {e.code}')
-            except Exception as e:         # reset, timeout, DNS
+            except Exception as e:         # reset, timeout, DNS, not a PDF
                 errors.append(f'{url}: {type(e).__name__}: {e}')
             if attempt < tries - 1:
                 time.sleep(2 ** attempt)
