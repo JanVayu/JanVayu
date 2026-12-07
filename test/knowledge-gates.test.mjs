@@ -464,3 +464,19 @@ test('a prompt-injection question is answered by the fixed reply, which says not
   assert.match(t.INJECTION_REPLY, /JanVayu/);
   assert.match(t.INJECTION_REPLY, /don't recommend political parties/);
 });
+
+test('the December reference follows questions that omit the year, and not other years', () => {
+  for (const q of ["Delhi's AQI was 194 on 7 December. Does that mean the air has improved?",
+                   "What is Delhi's AQI in December?",
+                   "Is the air in Delhi getting better this December?",
+                   "How is Delhi's air so far in December 2026?"]) {
+    assert.ok(t.isNovemberQuery(q), q);
+  }
+  for (const q of ["What was Delhi's AQI in December 2019?", "December 2024 air quality in Delhi",
+                   "What is the AQI in Mumbai today?"]) {
+    assert.ok(!t.isNovemberQuery(q), q);
+  }
+  const b = t.NOVEMBER_REFERENCE;
+  assert.match(b, /194 is Moderate \(101 to 200\), never "very unhealthy"/);
+  assert.match(b, /Do not explain the December figures by a winter inversion/);
+});
