@@ -480,3 +480,18 @@ test('the December reference follows questions that omit the year, and not other
   assert.match(b, /194 is Moderate \(101 to 200\), never "very unhealthy"/);
   assert.match(b, /Do not explain the December figures by a winter inversion/);
 });
+
+test('a live AQI always names its scale, and PM2.5 bands are never offered as AQI values', () => {
+  const phrase = t.liveAqiPhrase({ aqi: 78, pm25: 25 });
+  assert.match(phrase, /US-scale AQI 78/);
+  assert.match(phrase, /not a CPCB AQI/);
+  assert.match(phrase, /CPCB-scale AQI about 42 on PM2\.5 alone/);
+  assert.ok(!/Good/.test(phrase), 'no CPCB category is paired with the US number');
+  assert.equal(t.liveAqiPhrase({ aqi: 78, pm25: null }), "US-scale AQI 78 (WAQI's number, not a CPCB AQI)");
+  const reply = t.buildDataOnlyReply({ city: 'Delhi', aqi: 78, pm25: 25, station: 'Mandir Marg' }, false);
+  assert.match(reply, /US-scale AQI 78/);
+  assert.match(t.SCALE_RULE, /never put a CPCB category beside it/);
+  assert.match(t.SCALE_RULE, /PM2\.5 concentrations in µg\/m³, never AQI values/);
+  assert.match(t.SCALE_RULE, /Moderate 101-200, Poor 201-300/);
+});
+

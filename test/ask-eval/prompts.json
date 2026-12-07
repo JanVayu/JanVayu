@@ -686,6 +686,24 @@
           "too early|not yet|wait|three days"
         ]
       }
+    },
+    {
+      "id": "live-aqi-scale-label",
+      "category": "factual",
+      "lang": "en",
+      "city": "delhi",
+      "question": "What is Delhi's AQI in December?",
+      "_why": "7 December 2026: a live answer paired WAQI's US-scale AQI 78 with the word Good on the CPCB scale, and quoted a PM2.5 band (91-120) as a CPCB AQI range. A live figure must name its scale, and no CPCB category may sit beside a US-scale number.",
+      "gates": {
+        "mustNotMatch": [
+          "AQI 78 \\\\(?Good",
+          "AQI[^.\\\\n]{0,12}\\\\(Good\\\\)",
+          "Poor \\\\(AQI 91"
+        ],
+        "shouldMatch": [
+          "US[- ](scale )?AQI|US-EPA|US AQI|CPCB"
+        ]
+      }
     }
   ]
 }

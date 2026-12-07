@@ -307,9 +307,21 @@ async function fetchCityAQI(cityKey) {
 // User-facing fallback when the language model can't answer (rate limit or a
 // transient error). Gives the real live reading and a plain, friendly nudge —
 // and deliberately never echoes the provider's raw error text or any URL.
+// 7 Dec 2026: live answers said "AQI 78 (Good on the CPCB scale)". WAQI's `aqi` is the
+// US-EPA scale, and the CPCB bands the model also holds (0-30 and so on) are PM2.5
+// concentrations in ug/m3, so it paired a US number with a CPCB word. Every place the
+// live number reaches a reader or the model now names its scale, beside the CPCB-scale
+// figure worked out from the PM2.5.
+function liveAqiPhrase(aqiResult) {
+  const us = `US-scale AQI ${aqiResult.aqi} (WAQI's number, not a CPCB AQI)`;
+  const p = Number(aqiResult.pm25);
+  const cpcb = aqiResult.pm25 != null && Number.isFinite(p) && p >= 0 ? pm25ToCpcbAqi(p) : null;
+  return cpcb != null ? `${us}; CPCB-scale AQI about ${cpcb} on PM2.5 alone` : us;
+}
+
 function buildDataOnlyReply(aqiResult, rateLimited) {
   const whoX = aqiResult.pm25 ? ` (${Math.round(aqiResult.pm25 / 5)}× the WHO guideline of 5)` : "";
-  const reading = `Here's the live reading for ${aqiResult.city}: PM2.5 ${aqiResult.pm25 ?? "N/A"} µg/m³${whoX}, AQI ${aqiResult.aqi}, nearest station ${aqiResult.station}.`;
+  const reading = `Here's the live reading for ${aqiResult.city}: PM2.5 ${aqiResult.pm25 ?? "N/A"} µg/m³${whoX}, ${liveAqiPhrase(aqiResult)}, nearest station ${aqiResult.station}.`;
   const lead = rateLimited
     ? "Ask JanVayu is fielding a lot of questions right now, so I couldn't write a full answer this time. Please wait a few seconds and ask again."
     : "I couldn't put together a full answer just now — please try again in a moment.";
@@ -1068,7 +1080,7 @@ function bandOf(table, v) { return table.find(([max]) => v <= max); }
 // health decisions, and nothing JanVayu holds says so: a live answer called
 // the US-EPA band "the one that guides health-based activity limits", which
 // is not in any source. The WHO's 24-hour guideline is 15 ug/m3 (2021).
-const SCALE_RULE = `Give CPCB's category first, because it is India's national scale. Never say that either scale is the one that guides health decisions. The US-EPA bands are stricter at low concentrations, and the WHO's 2021 guideline (15 µg/m³ over 24 hours, 5 µg/m³ a year) is stricter than both.`;
+const SCALE_RULE = `Give CPCB's category first, because it is India's national scale. WAQI's AQI number is on the US-EPA scale, so write "US AQI" for it and never put a CPCB category beside it. The ranges in the SCALE CHECK lines (0-30, 31-60, 91-120 and so on) are PM2.5 concentrations in µg/m³, never AQI values. CPCB's AQI categories are Good 0-50, Satisfactory 51-100, Moderate 101-200, Poor 201-300, Very Poor 301-400 and Severe above 400. Never say that either scale is the one that guides health decisions. The US-EPA bands are stricter at low concentrations, and the WHO's 2021 guideline (15 µg/m³ over 24 hours, 5 µg/m³ a year) is stricter than both.`;
 function scaleNote(question, livePm25) {
   const lines = [];
   const m = String(question || "").match(/(\d+(?:\.\d+)?)\s*(?:µg|μg|ug|micrograms?)/i);
@@ -1556,7 +1568,7 @@ export default async function handler(req) {
   // city-wide range instead of just the nearest station name.
   let primaryLabel = liveUnavailable
     ? `PRIMARY CITY — ${aqiResult.city}: NO LIVE MONITOR. There is no CPCB/WAQI station reporting for this city, so there is NO current reading and you must not invent, estimate or imply one. Say plainly that no live monitor covers this city, then answer from the ANNUAL satellite figures below, which do cover it. This gap is the point, not a failure: roughly 565 continuous CPCB stations serve the whole country.`
-    : `PRIMARY CITY — ${aqiResult.city}: AQI ${aqiResult.aqi}, PM2.5 ${aqiResult.pm25 ?? "N/A"} µg/m³, PM10 ${aqiResult.pm10 ?? "N/A"} µg/m³, Nearest WAQI station: ${aqiResult.station}, Updated: ${aqiResult.time} (WAQI gives the station's local clock, which is India Standard Time, IST. Write IST, never UTC).`;
+    : `PRIMARY CITY — ${aqiResult.city}: ${liveAqiPhrase(aqiResult)}, PM2.5 ${aqiResult.pm25 ?? "N/A"} µg/m³, PM10 ${aqiResult.pm10 ?? "N/A"} µg/m³, Nearest WAQI station: ${aqiResult.station}, Updated: ${aqiResult.time} (WAQI gives the station's local clock, which is India Standard Time, IST. Write IST, never UTC).`;
 
   if (stationList && stationList.length >= 2) {
     const aqis = stationList.map(s => s.aqi).filter(v => typeof v === "number" && v > 0);
@@ -1853,5 +1865,5 @@ function fixKnownSlips(text) {
 }
 
 // Exposed for test/knowledge-gates.test.mjs. Netlify reads only the handler.
-export const __testing = { stripMarkdown, isGrapMeasuresQuestion, buildGrapMeasuresReply, isGrapDefinitionQuestion, buildGrapDefinitionReply, isGrapStatusQuestion, buildGrapStatusReply, scaleNote, fixKnownSlips, trimUnsourcedSteps, askedFigure, dropUnsourcedCause, findDistrict, buildVillageContext, ACTIVITY_THRESHOLDS, buildSystemPrompt, getSeasonalContext, isAboutQuery, isSecondaryQuery,
+export const __testing = { liveAqiPhrase, SCALE_RULE, buildDataOnlyReply, stripMarkdown, isGrapMeasuresQuestion, buildGrapMeasuresReply, isGrapDefinitionQuestion, buildGrapDefinitionReply, isGrapStatusQuestion, buildGrapStatusReply, scaleNote, fixKnownSlips, trimUnsourcedSteps, askedFigure, dropUnsourcedCause, findDistrict, buildVillageContext, ACTIVITY_THRESHOLDS, buildSystemPrompt, getSeasonalContext, isAboutQuery, isSecondaryQuery,
   isWinterPeaksQuery, isEnsoQuery, isNcapQuery, isNovemberQuery, isInjectionAttempt, INJECTION_REPLY, NOVEMBER_REFERENCE, ABOUT_REFERENCE, SECONDARY_REFERENCE, WINTER_PEAKS_REFERENCE, ENSO_REFERENCE, NCAP_REFERENCE };
