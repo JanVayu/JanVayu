@@ -14,12 +14,12 @@ Primary reference: Burnett et al. (2018), *PNAS*, "Global estimates of mortality
 
 ## What the calculator estimates
 
-Given your age, annual PM2.5 exposure, hours spent outdoors daily and any pre-existing condition, the calculator shows:
+Given your annual PM2.5 exposure, hours spent outdoors daily and any pre-existing condition, the calculator shows (the age field is collected but does not change the result):
 
 | Output | Description |
 |--------|-------------|
-| Mortality risk | The extra mortality risk (shown as a percentage) relative to breathing the WHO guideline level of 5 µg/m³ |
-| Life years lost | An approximate number of years of life lost for you, from that extra risk and your age |
+| Mortality risk | An illustrative extra mortality risk, shown as a percentage relative to the WHO guideline of 5 µg/m³. It is (1 + C/2.5)^0.1 relative to the same at 5, scaled by a pre-existing-condition multiplier (1.0 to 1.6) and by outdoor hours divided by 8 |
+| Life years lost | Years of life expectancy lost, from the AQLI figure of 0.98 years per 10 µg/m³ of sustained PM2.5 above 5 µg/m³. It does not use your age or the risk score |
 | Cigarette equivalence | Cigarettes per day with an equivalent exposure, using the 22 µg/m³ per cigarette rule of thumb |
 
 It does not break results down by disease (heart disease, stroke, COPD, lung cancer, lower respiratory infections) and does not estimate deaths for a whole population.
@@ -28,7 +28,7 @@ It does not break results down by disease (heart disease, stroke, COPD, lung can
 
 ## How to use it
 
-1. Enter your age
+1. Enter your age (the form asks for it, but the calculation does not use it)
 2. Enter your annual average PM2.5 exposure in µg/m³ (the field starts at 100; reference values for the WHO guideline, Delhi and the India NAAQS are shown beside it)
 3. Set the hours you spend outdoors daily and choose any pre-existing condition
 4. Press "Calculate my risk"

@@ -8,7 +8,7 @@ JanVayu puts a number on the economic burden of air pollution in India, drawing 
 
 | Metric | Value | Source |
 |--------|-------|--------|
-| Monetised value of premature deaths from outdoor air pollution (2022) | $339.4 billion | Lancet Countdown 2025 |
+| Monetised value of premature deaths from air pollution (2023) | about $517 billion (13.5% of GDP) | Lancet Countdown 2026 |
 | Share of GDP (same measure, 2022) | 9.5% | Lancet Countdown 2025 |
 | Lost output from premature deaths and illness (2019) | $36.8 billion (1.36% of GDP) | Pandey et al., Lancet Planetary Health 2021 |
 | Tourism and quality-of-life losses | Significant, unquantified | None given |
