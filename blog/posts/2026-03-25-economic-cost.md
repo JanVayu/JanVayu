@@ -14,7 +14,7 @@ The Lancet Countdown figure values premature deaths only. The costs described be
 
 Nobody tracks well what air pollution adds to India's health bills, but the number is large. The Lancet Countdown 2025 attributes about 1.72 million deaths in India in 2022 to anthropogenic PM2.5 (a different count from the roughly 2 million in State of Global Air 2025, which also includes household air pollution and ozone). Most of these deaths are preceded by illness, and illness costs money.
 
-Out-of-pocket health expenditure was 43.4 percent of total health spending in India in 2022-23, up from 39.4 percent the year before, after falling for a decade (National Health Accounts 2022-23, Ministry of Health and Family Welfare). Households still pay much of a medical bill themselves.
+Out-of-pocket health expenditure was 42.7 percent of total health spending in India in 2023-24, down slightly from 43.4 percent in 2022-23, which had itself been a rise from 39.4 percent in 2021-22 (National Health Accounts 2023-24, Ministry of Health and Family Welfare). The share was 64.2 percent in 2013-14. Households still pay much of a medical bill themselves.
 
 ## Lost work
 
@@ -51,5 +51,5 @@ Years of life are years of work. The $339 billion is a loss India can reduce, if
 - CREA, [Tracing the Hazy Air 2025](https://energyandcleanair.org/publication/tracing-the-hazy-air-2025-progress-report-on-national-clean-air-programme-ncap/)
 - PIB, Ministry of Environment, Forest and Climate Change, [Lok Sabha reply, 23 July 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2288316)
 - Mongabay India, [Toxic air pushing people to migrate from cities](https://india.mongabay.com/2026/01/toxic-air-pushing-people-to-migrate-from-cities/), January 2026 (press report of a LocalCircles survey)
-- Ministry of Health and Family Welfare, National Health Accounts 2022-23 (43.4 percent out-of-pocket share), as reported by [ThePrint](https://theprint.in/health/as-govt-cut-health-spends-post-covid-indians-paid-more-out-of-pocket-in-2022-23-reversing-10-yr-trend/2943692/) (press report)
+- Ministry of Health and Family Welfare, [National Health Accounts Estimates for India 2023-24](https://nhsrcindia.org/sites/default/files/2026-11/NHA%20Report%202023-24.pdf) (42.7 percent out-of-pocket share of total health expenditure), and the [PIB release of 15 November 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336478)
 - Greenpeace and CREA, *Toxic Air: The Price of Fossil Fuels*, February 2020, as reported by [Greenpeace India](https://www.greenpeace.org/india/en/press/4683/air-pollution-from-fossil-fuels-costs-india-us150-billion-annually-reveals-a-new-report/): about US$150 billion a year for India from fossil-fuel air pollution

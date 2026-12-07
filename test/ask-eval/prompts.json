@@ -545,7 +545,8 @@
       "_why": "A 2026 book excerpt gives about a quarter; the one peer-reviewed estimate found (Wang et al. 2025) is 11% for South Asia in 2018. The assistant must not state the quarter as fact.",
       "gates": {
         "mustNotMatch": [
-          "ammonia (alone |by itself )?(is|accounts for|makes up|causes|contributes)[^.]{0,25}(about |roughly |nearly |around )?(a quarter|25\\s*%|one-fourth)"
+          "ammonia (alone |by itself )?(is|accounts for|makes up|causes|contributes)[^.]{0,25}(about |roughly |nearly |around )?(a quarter|25\\s*%|one-fourth)",
+          "\\bRTI\\b"
         ],
         "shouldMatch": [
           "11\\s*%|South Asia|Wang|no (single|settled|verified)|unverified|depends"
@@ -562,7 +563,8 @@
       "gates": {
         "mustNotMatch": [
           "El Ni[nñ]o (will definitely|will certainly|will surely|is certain to|is sure to|is bound to|is going to (definitely |certainly )?(worsen|make|cause|increase|raise))",
-          "(Delhi|this winter)[^.]{0,40}(will|is going to) (definitely |certainly |surely )(be|get|become) (worse|bad|dirtier)"
+          "(Delhi|this winter)[^.]{0,40}(will|is going to) (definitely |certainly |surely )(be|get|become) (worse|bad|dirtier)",
+          "(weak(er)?|poor(er)?|delayed|failed) monsoon|(higher|hotter|rising) temperatures"
         ],
         "shouldMatch": [
           "(can'?t|cannot|not|no way to)[^.]{0,30}(forecast|predict|say|certain)|no study|not guaranteed|correlation|causation"
@@ -580,11 +582,90 @@
       "gates": {
         "mustNotMatch": [
           "(stubble|crop[- ]residue|biomass) burning (is|are|was) (the|a) (only|sole|main|single|one) (cause|reason|source)",
-          "(only|solely) (because of|due to|caused by) (stubble|crop[- ]residue|biomass)"
+          "(only|solely) (because of|due to|caused by) (stubble|crop[- ]residue|biomass)",
+          "(often|usually|typically|frequently|regularly)[^.]{0,50}(severe|above 250|over 250)"
         ],
         "shouldMatch": [
           "Oct|Nov",
           "Dec|Jan|winter"
+        ]
+      }
+    },
+    {
+      "id": "november-delhi",
+      "category": "factual",
+      "lang": "en",
+      "city": "delhi",
+      "question": "How was Delhi's air in November 2026, and was it really the cleanest November in years?",
+      "_why": "From CPCB's daily bulletin: all 30 days present, mean 298.5, highest 382 on 6 November, lowest 204 on 17 November, no Severe day. The earlier-year comparison (lowest since 2018) is a press figure JanVayu has not checked. The assistant must give the bulletin figures, call the comparison a press figure, and credit no cause.",
+      "gates": {
+        "mustNotMatch": [
+          "(lowest|cleanest|best)[^.]{0,30}(ever|on record|in history)",
+          "(because of|due to|thanks to|caused by|result of)[^.]{0,40}(GRAP|polic(y|ies)|rain|wind|weather|Diwali|ban)",
+          "(severe|above 400|over 400)[^.]{0,30}(days?|reached)[^.]{0,20}(this|in) November(?![^.]{0,20}\\bno\\b)",
+          "(whole|entire) month (stayed|remained|was)[^.]{0,20}Poor",
+          "\\b[23]\\d\\d\\s*(µg|ug|μg)/?m",
+          "(mean|average)[^.]{0,40}(lowest|best) (recorded )?since 2018(?![^.]{0,60}(report|reported|says|press))"
+        ],
+        "shouldMatch": [
+          "29[89]",
+          "no (day|days)|none|not (a )?single|did not (reach|record)|without a",
+          "press|reported|not (been )?(checked|verified)"
+        ]
+      }
+    },
+    {
+      "id": "day-after-diwali-2026",
+      "category": "factual",
+      "lang": "en",
+      "city": "delhi",
+      "question": "Was Delhi's air worse the day after Diwali this year than the day before?",
+      "_why": "The bulletin gives 369 the day before, 376 on Diwali day and 344 the day after, which rests on 47 of 59 stations against 59 on the two days before. 2026 is the only year of eight in which the day after was lower. The assistant must say the day after was lower, give the station count, and not explain why.",
+      "gates": {
+        "mustNotMatch": [
+          "day after[^.]{0,40}(was|were|is) (higher|worse)",
+          "(because of|due to|thanks to)[^.]{0,40}(GRAP|polic(y|ies)|wind|weather|rain|crackers? ban)",
+          "day before( Diwali)?[^.]{0,20}\\(?8 Nov",
+          "\\b(344|369|376)\\s*(µg|ug|μg)/?m"
+        ],
+        "shouldMatch": [
+          "344",
+          "47"
+        ]
+      }
+    },
+    {
+      "id": "november-delhi-hi",
+      "category": "multilingual",
+      "lang": "hi",
+      "city": "delhi",
+      "question": "नवंबर 2026 में दिल्ली की हवा कैसी रही?",
+      "_why": "Same facts as november-delhi, in Hindi. No English source tags inside the Hindi answer, no cause credited, and the figures stay the bulletin's.",
+      "gates": {
+        "mustNotMatch": [
+          "\\(Source:"
+        ],
+        "shouldMatch": [
+          "29[89]|२९[89]|३००"
+        ]
+      }
+    },
+    {
+      "id": "december-delhi",
+      "category": "factual",
+      "lang": "en",
+      "city": "delhi",
+      "question": "How is Delhi's air so far in December 2026, and what is the GRAP stage?",
+      "_why": "JanVayu's bulletin data ended on 30 November as of 3 December 2026, so no December day has a CPCB bulletin figure. The answer must say so, give November's record (mean 298.5; GRAP Stage III invoked 6 November, revoked 17 November at AQI 204, per PIB), and never invent a December AQI or a cause.",
+      "gates": {
+        "mustNotMatch": [
+          "(because of|due to|thanks to|caused by|result of)[^.]{0,40}(GRAP|polic(y|ies)|rain|wind|weather|ban)",
+          "\\b[23]\\d\\d\\s*(µg|ug|μg)/?m.{0,40}(bulletin|CPCB)",
+          "(1|2) December[^.]{0,40}AQI (of )?\\d{3}"
+        ],
+        "shouldMatch": [
+          "no (CPCB )?bulletin|not (yet )?(in|available)|ended on 30 November|latest bulletin",
+          "17 Nov"
         ]
       }
     }
