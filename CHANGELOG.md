@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] - 2026-12-07 (CPCB bulletins)
+
+### Fixed
+- CPCB's daily bulletin job had failed every run since 2 December. CPCB relaunched its website, and the old bulletin address now answers 200 with a web page for every date, which crashed the PDF reader and stopped the whole run. The fetch script now uses the address the new site itself uses for file downloads (`cpcb.gov.in/backend/api/public-files`), refuses anything that is not a PDF, and reads the backend's 403 as "not published". A regression test covers all three.
+- The bulletin data now runs through 6 December. For Delhi, CPCB's bulletin AQI was 284 on 1 December and 293 on 2 December (Poor), then 310, 308, 314 and 344 (Very Poor) on 3 to 6 December. The homepage bulletin and Ask JanVayu's Delhi reference give these figures in place of "not yet in our data".
+
 ## [Unreleased] - 2026-12-03 (December update)
 
 ### Changed
