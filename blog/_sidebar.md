@@ -3,6 +3,9 @@
 - [**JanVayu Blog**](README.md)
 - [How We Write (contributor guide)](how-we-write.md)
 
+- **December 2026**
+  - [Delhi's lowest November average still had no day better than Poor](posts/2026-12-07-delhi-lowest-november-average.md)
+
 - **November 2026**
   - [Delhi should stop counting Moderate air as a good day](posts/2026-11-05-delhi-220-good-to-moderate-days.md)
   - [The evidence that air pollution causes cancer is enough to act on, and Delhi needs the data to show its own toll](posts/2026-11-05-air-pollution-and-cancer-what-the-evidence-supports.md)

@@ -10,6 +10,7 @@ Data, research, policy accountability, and what the numbers mean for 1.4 billion
 
 | Date | Post | Topic |
 |------|------|-------|
+| 7 Dec 2026 | [Delhi's lowest November average still had no day better than Poor](posts/2026-12-07-delhi-lowest-november-average.md) | Position |
 | 5 Nov 2026 | [Delhi should stop counting Moderate air as a good day](posts/2026-11-05-delhi-220-good-to-moderate-days.md) | Position |
 | 5 Nov 2026 | [The evidence that air pollution causes cancer is enough to act on, and Delhi needs the data to show its own toll](posts/2026-11-05-air-pollution-and-cancer-what-the-evidence-supports.md) | Position |
 | 4 Nov 2026 | [Delhi must release its birth records, so we can find out what its air is doing to pregnancies](posts/2026-11-04-pollution-and-preterm-birth-delhi.md) | Position |

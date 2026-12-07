@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] - 2026-12-07 (blog)
+
+### Added
+- Blog post, "Delhi's lowest November average still had no day better than Poor" (7 December 2026). From CPCB's bulletins, November 2026 averaged 298.5, the lowest of the twelve Novembers from 2015 to 2026, with 17 Poor and 13 Very Poor days and no Severe day. The post sets that against the growth in reporting stations (median 39 in 2025, 58 in 2026), which the bulletin does not let us separate from weather and emissions, and asks for a fixed-station series.
+
 ## [Unreleased] - 2026-12-07 (CPCB bulletins)
 
 ### Fixed
