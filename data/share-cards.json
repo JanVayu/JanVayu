@@ -356,6 +356,12 @@
       "sub": "Position"
     },
     {
+      "name": "blog/2026-12-07-delhi-moderate-day",
+      "kicker": "JanVayu blog · 7 December 2026",
+      "title": "Delhi's Moderate day on 7 December should not be read as a turn yet",
+      "sub": "Position"
+    },
+    {
       "name": "blog/2026-12-07-delhi-november-no-severe-day",
       "kicker": "JanVayu blog · 7 December 2026",
       "title": "Delhi had no Severe day in November, and still no day better than Poor",
@@ -439,6 +445,11 @@
       "slug": "2026-12-07-delhi-november-no-severe-day",
       "date": "2026-12-07",
       "title": "Delhi had no Severe day in November, and still no day better than Poor"
+    },
+    {
+      "slug": "2026-12-07-delhi-moderate-day",
+      "date": "2026-12-07",
+      "title": "Delhi's Moderate day on 7 December should not be read as a turn yet"
     },
     {
       "slug": "2026-12-07-delhi-fixed-stations",

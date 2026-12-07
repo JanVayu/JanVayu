@@ -4,6 +4,7 @@
 - [How We Write (contributor guide)](how-we-write.md)
 
 - **December 2026**
+  - [Delhi's Moderate day on 7 December should not be read as a turn yet](posts/2026-12-07-delhi-moderate-day.md)
   - [On the same 19 stations, Delhi's October was cleaner and the first week of November was not](posts/2026-12-07-delhi-fixed-stations.md)
   - [Delhi had no Severe day in November, and still no day better than Poor](posts/2026-12-07-delhi-november-no-severe-day.md)
 
