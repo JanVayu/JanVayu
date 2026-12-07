@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] - 2026-12-07 (Ask JanVayu, live AQI label)
+
+### Fixed
+- Ask JanVayu: a live answer on 7 December said "AQI 78 (Good on the CPCB scale)" and quoted a PM2.5 band (91 to 120) as a CPCB AQI range. WAQI's AQI is on the US scale, and the CPCB bands the model also holds are PM2.5 concentrations. The live number now carries its scale wherever it reaches the model or a reader ("US-scale AQI 78 (WAQI's number, not a CPCB AQI); CPCB-scale AQI about 42 on PM2.5 alone"), and the scale rule says that the SCALE CHECK ranges are concentrations, that no CPCB category sits beside a US number, and what CPCB's AQI categories are. A test and an evaluation case cover it.
+
 ## [Unreleased] - 2026-12-07 (Ask JanVayu, December)
 
 ### Fixed
