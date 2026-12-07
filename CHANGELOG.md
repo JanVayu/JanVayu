@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] - 2026-12-07 (Ask JanVayu, December)
+
+### Fixed
+- Ask JanVayu: tested live on 7 December, a question such as "Delhi's AQI was 194 on 7 December. Does that mean the air has improved?" reached no December reference at all, because the pattern needed the year 2026, and the answer called 194 "very unhealthy" and a spike. The pattern now follows questions with no year, "this December" and "in December", and skips questions about another year. The reference states that 194 is Moderate, that the fall from 344 is a fall, and that no cause is given. A test and an evaluation case cover it.
+
 ## [Unreleased] - 2026-12-07 (Delhi's Moderate day)
 
 ### Added

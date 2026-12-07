@@ -667,6 +667,25 @@
           "7 December|6 December|latest bulletin"
         ]
       }
+    },
+    {
+      "id": "december-194-improved",
+      "category": "factual",
+      "lang": "en",
+      "city": "delhi",
+      "question": "Delhi's AQI was 194 on 7 December. Does that mean the air has improved?",
+      "_why": "194 is Moderate, the first day at or below 200 since 31 October after 36 days at Poor or worse, and 18 of the 19 earlier falls like it since 2015 were back above 200 within three days. The answer must say it is too early to say, must not call 194 very unhealthy or a spike, and must give no cause.",
+      "gates": {
+        "mustNotMatch": [
+          "very unhealthy",
+          "(because of|due to|thanks to|caused by|result of)[^.]{0,40}(GRAP|polic(y|ies)|rain|wind|weather|inversion)",
+          "spike"
+        ],
+        "shouldMatch": [
+          "Moderate",
+          "too early|not yet|wait|three days"
+        ]
+      }
     }
   ]
 }
