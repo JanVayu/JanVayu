@@ -228,6 +228,12 @@ jobs:
       - name: Check Delhi's weekly PM2.5 by winter
         run: python3 scripts/build-delhi-weekly.py --check
 
+      # Offline: CI cannot reach XKDR, so this validates the committed fixed-station
+      # file (intervals contain their means, day counts are possible, the window
+      # mean lies between its two parts) and recomputes only where the pull is cached.
+      - name: Check Delhi's fixed-station PM2.5
+        run: python3 scripts/build-delhi-fixed-stations.py --check
+
       # The calculators turned 29 unsourced "working values" for annual PM2.5
       # into years of life expectancy. Each city is now read from the 2024
       # satellite layer, and this fails if app.js drifts from it.

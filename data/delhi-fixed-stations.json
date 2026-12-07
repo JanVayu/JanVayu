@@ -1,0 +1,625 @@
+{
+ "_meta": {
+  "what": "Delhi's mean PM2.5 (ug/m3) from 1 October to 8 November each year, on a fixed set of CPCB stations that reported throughout, 2018 to 2026.",
+  "source": "India Air Quality Database, XKDR Forum (https://airquality.xkdr.org), CC BY 4.0; CPCB continuous monitoring network. Built by scripts/build-delhi-fixed-stations.py.",
+  "window": "1 October to 8 November, 39 days, the same dates in every year. XKDR holds no Delhi data after 8 November 2026.",
+  "rules": {
+   "station_day_min_hours": 18,
+   "fixed_station_min_share_of_days": 0.8,
+   "fixed_station_min_days": 32,
+   "relaxed_from_year": 2022,
+   "very_poor_pm25": 120,
+   "severe_pm25": 250,
+   "bootstrap": "moving blocks of 7 days, 5000 resamples, seed 20261207"
+  },
+  "not_aqi": "A daily mean PM2.5 read against 24-hour breakpoints is a guide, not an AQI day.",
+  "no_weather_adjustment": "Wind, mixing height and rain are not removed. A change on fixed stations is a change in what those stations measured."
+ },
+ "fixed_stations": [
+  {
+   "id": "site_105",
+   "name": "North Campus, DU, Delhi - IITM"
+  },
+  {
+   "id": "site_106",
+   "name": "IGI Airport (T3), Delhi - IITM"
+  },
+  {
+   "id": "site_109",
+   "name": "IMD Lodhi Road, Delhi - IITM"
+  },
+  {
+   "id": "site_113",
+   "name": "Shadipur, Delhi - CPCB"
+  },
+  {
+   "id": "site_115",
+   "name": "NSIT Dwarka, Delhi - CPCB"
+  },
+  {
+   "id": "site_119",
+   "name": "Sirifort, Delhi - CPCB"
+  },
+  {
+   "id": "site_122",
+   "name": "Mandir Marg, Delhi - DPCC"
+  },
+  {
+   "id": "site_125",
+   "name": "Punjabi Bagh, Delhi - DPCC"
+  },
+  {
+   "id": "site_1422",
+   "name": "Dwarka-Sector 8, Delhi - DPCC"
+  },
+  {
+   "id": "site_1425",
+   "name": "Major Dhyan Chand National Stadium, Delhi - DPCC"
+  },
+  {
+   "id": "site_1426",
+   "name": "Narela, Delhi - DPCC"
+  },
+  {
+   "id": "site_1428",
+   "name": "Okhla Phase-2, Delhi - DPCC"
+  },
+  {
+   "id": "site_1429",
+   "name": "Nehru Nagar, Delhi - DPCC"
+  },
+  {
+   "id": "site_1430",
+   "name": "Rohini, Delhi - DPCC"
+  },
+  {
+   "id": "site_1431",
+   "name": "Patparganj, Delhi - DPCC"
+  },
+  {
+   "id": "site_1432",
+   "name": "Sonia Vihar, Delhi - DPCC"
+  },
+  {
+   "id": "site_1560",
+   "name": "Bawana, Delhi - DPCC"
+  },
+  {
+   "id": "site_1561",
+   "name": "Mundka, Delhi - DPCC"
+  },
+  {
+   "id": "site_1562",
+   "name": "Sri Aurobindo Marg, Delhi - DPCC"
+  }
+ ],
+ "fixed": {
+  "2018": {
+   "october": {
+    "mean": 139.8,
+    "ci95": [
+     100.5,
+     171.2
+    ]
+   },
+   "nov_1_8": {
+    "mean": 220.0,
+    "days": 8,
+    "days_over_250": 2,
+    "highest_day": 377.6
+   },
+   "mean": 155.8,
+   "ci95": [
+    115.5,
+    192.2
+   ],
+   "station_min": 120.9,
+   "station_max": 206.2,
+   "days": 39,
+   "days_over_120": 27,
+   "days_over_250": 3,
+   "highest_day": 377.6,
+   "lowest_day": 65.5
+  },
+  "2019": {
+   "october": {
+    "mean": 122.7,
+    "ci95": [
+     76.1,
+     156.4
+    ]
+   },
+   "nov_1_8": {
+    "mean": 260.6,
+    "days": 8,
+    "days_over_250": 4,
+    "highest_day": 542.1
+   },
+   "mean": 150.9,
+   "ci95": [
+    91.6,
+    235.4
+   ],
+   "station_min": 122.2,
+   "station_max": 185.4,
+   "days": 39,
+   "days_over_120": 19,
+   "days_over_250": 8,
+   "highest_day": 542.1,
+   "lowest_day": 35.4
+  },
+  "2020": {
+   "october": {
+    "mean": 131.7,
+    "ci95": [
+     94.4,
+     164.9
+    ]
+   },
+   "nov_1_8": {
+    "mean": 254.4,
+    "days": 8,
+    "days_over_250": 5,
+    "highest_day": 326.9
+   },
+   "mean": 157.2,
+   "ci95": [
+    108.5,
+    196.0
+   ],
+   "station_min": 73.8,
+   "station_max": 210.8,
+   "days": 39,
+   "days_over_120": 24,
+   "days_over_250": 6,
+   "highest_day": 326.9,
+   "lowest_day": 58.8
+  },
+  "2021": {
+   "october": {
+    "mean": 79.4,
+    "ci95": [
+     62.2,
+     91.8
+    ]
+   },
+   "nov_1_8": {
+    "mean": 256.4,
+    "days": 8,
+    "days_over_250": 5,
+    "highest_day": 434.7
+   },
+   "mean": 115.6,
+   "ci95": [
+    69.0,
+    159.8
+   ],
+   "station_min": 85.4,
+   "station_max": 139.9,
+   "days": 39,
+   "days_over_120": 14,
+   "days_over_250": 5,
+   "highest_day": 434.7,
+   "lowest_day": 14.9
+  },
+  "2022": {
+   "october": {
+    "mean": 106.7,
+    "ci95": [
+     48.2,
+     143.4
+    ]
+   },
+   "nov_1_8": {
+    "mean": 253.8,
+    "days": 8,
+    "days_over_250": 2,
+    "highest_day": 391.8
+   },
+   "mean": 137.0,
+   "ci95": [
+    69.6,
+    200.1
+   ],
+   "station_min": 75.2,
+   "station_max": 160.7,
+   "days": 39,
+   "days_over_120": 18,
+   "days_over_250": 3,
+   "highest_day": 391.8,
+   "lowest_day": 10.3
+  },
+  "2023": {
+   "october": {
+    "mean": 109.6,
+    "ci95": [
+     81.9,
+     128.3
+    ]
+   },
+   "nov_1_8": {
+    "mean": 306.2,
+    "days": 8,
+    "days_over_250": 7,
+    "highest_day": 361.1
+   },
+   "mean": 150.2,
+   "ci95": [
+    90.5,
+    208.8
+   ],
+   "station_min": 108.8,
+   "station_max": 199.7,
+   "days": 39,
+   "days_over_120": 19,
+   "days_over_250": 7,
+   "highest_day": 361.1,
+   "lowest_day": 44.0
+  },
+  "2024": {
+   "october": {
+    "mean": 112.8,
+    "ci95": [
+     72.0,
+     148.6
+    ]
+   },
+   "nov_1_8": {
+    "mean": 226.2,
+    "days": 8,
+    "days_over_250": 0,
+    "highest_day": 238.9
+   },
+   "mean": 136.5,
+   "ci95": [
+    87.7,
+    175.4
+   ],
+   "station_min": 88.6,
+   "station_max": 169.0,
+   "days": 39,
+   "days_over_120": 23,
+   "days_over_250": 0,
+   "highest_day": 238.9,
+   "lowest_day": 44.5
+  },
+  "2025": {
+   "october": {
+    "mean": 105.2,
+    "ci95": [
+     60.7,
+     155.1
+    ]
+   },
+   "nov_1_8": {
+    "mean": 179.2,
+    "days": 8,
+    "days_over_250": 0,
+    "highest_day": 244.3
+   },
+   "mean": 120.6,
+   "ci95": [
+    77.2,
+    158.9
+   ],
+   "station_min": 76.0,
+   "station_max": 164.8,
+   "days": 39,
+   "days_over_120": 20,
+   "days_over_250": 1,
+   "highest_day": 256.1,
+   "lowest_day": 22.2
+  },
+  "2026": {
+   "october": {
+    "mean": 75.0,
+    "ci95": [
+     61.8,
+     90.7
+    ]
+   },
+   "nov_1_8": {
+    "mean": 229.4,
+    "days": 8,
+    "days_over_250": 4,
+    "highest_day": 273.7
+   },
+   "mean": 107.0,
+   "ci95": [
+    67.6,
+    138.8
+   ],
+   "station_min": 61.1,
+   "station_max": 141.9,
+   "days": 39,
+   "days_over_120": 9,
+   "days_over_250": 4,
+   "highest_day": 273.7,
+   "lowest_day": 37.2
+  }
+ },
+ "relaxed_stations": 27,
+ "relaxed": {
+  "2018": {
+   "october": {
+    "mean": 139.2,
+    "ci95": [
+     101.9,
+     172.0
+    ]
+   },
+   "nov_1_8": {
+    "mean": 221.5,
+    "days": 8,
+    "days_over_250": 2,
+    "highest_day": 383.9
+   },
+   "mean": 155.5,
+   "ci95": [
+    114.9,
+    196.4
+   ],
+   "station_min": 85.0,
+   "station_max": 207.2,
+   "days": 39,
+   "days_over_120": 27,
+   "days_over_250": 3,
+   "highest_day": 383.9,
+   "lowest_day": 66.5
+  },
+  "2019": {
+   "october": {
+    "mean": 123.8,
+    "ci95": [
+     76.3,
+     160.3
+    ]
+   },
+   "nov_1_8": {
+    "mean": 265.1,
+    "days": 8,
+    "days_over_250": 4,
+    "highest_day": 553.1
+   },
+   "mean": 153.5,
+   "ci95": [
+    92.2,
+    240.1
+   ],
+   "station_min": 122.2,
+   "station_max": 187.1,
+   "days": 39,
+   "days_over_120": 20,
+   "days_over_250": 8,
+   "highest_day": 553.1,
+   "lowest_day": 35.1
+  },
+  "2020": {
+   "october": {
+    "mean": 133.1,
+    "ci95": [
+     99.5,
+     170.0
+    ]
+   },
+   "nov_1_8": {
+    "mean": 262.6,
+    "days": 8,
+    "days_over_250": 6,
+    "highest_day": 342.8
+   },
+   "mean": 158.4,
+   "ci95": [
+    112.5,
+    202.0
+   ],
+   "station_min": 48.7,
+   "station_max": 218.8,
+   "days": 39,
+   "days_over_120": 24,
+   "days_over_250": 7,
+   "highest_day": 342.8,
+   "lowest_day": 60.6
+  },
+  "2021": {
+   "october": {
+    "mean": 75.6,
+    "ci95": [
+     60.5,
+     89.1
+    ]
+   },
+   "nov_1_8": {
+    "mean": 257.8,
+    "days": 8,
+    "days_over_250": 5,
+    "highest_day": 437.8
+   },
+   "mean": 117.2,
+   "ci95": [
+    67.2,
+    157.2
+   ],
+   "station_min": 71.9,
+   "station_max": 168.2,
+   "days": 39,
+   "days_over_120": 13,
+   "days_over_250": 5,
+   "highest_day": 437.8,
+   "lowest_day": 15.8
+  },
+  "2022": {
+   "october": {
+    "mean": 108.6,
+    "ci95": [
+     47.5,
+     148.0
+    ]
+   },
+   "nov_1_8": {
+    "mean": 257.2,
+    "days": 8,
+    "days_over_250": 4,
+    "highest_day": 403.5
+   },
+   "mean": 139.2,
+   "ci95": [
+    68.2,
+    205.1
+   ],
+   "station_min": 75.2,
+   "station_max": 178.5,
+   "days": 39,
+   "days_over_120": 19,
+   "days_over_250": 5,
+   "highest_day": 403.5,
+   "lowest_day": 10.0
+  },
+  "2023": {
+   "october": {
+    "mean": 106.9,
+    "ci95": [
+     81.4,
+     125.8
+    ]
+   },
+   "nov_1_8": {
+    "mean": 295.5,
+    "days": 8,
+    "days_over_250": 7,
+    "highest_day": 353.9
+   },
+   "mean": 145.6,
+   "ci95": [
+    88.5,
+    202.7
+   ],
+   "station_min": 89.7,
+   "station_max": 199.7,
+   "days": 39,
+   "days_over_120": 18,
+   "days_over_250": 7,
+   "highest_day": 353.9,
+   "lowest_day": 43.3
+  },
+  "2024": {
+   "october": {
+    "mean": 114.5,
+    "ci95": [
+     74.1,
+     150.7
+    ]
+   },
+   "nov_1_8": {
+    "mean": 228.0,
+    "days": 8,
+    "days_over_250": 0,
+    "highest_day": 242.7
+   },
+   "mean": 138.4,
+   "ci95": [
+    89.0,
+    178.2
+   ],
+   "station_min": 82.1,
+   "station_max": 175.7,
+   "days": 39,
+   "days_over_120": 23,
+   "days_over_250": 0,
+   "highest_day": 242.7,
+   "lowest_day": 45.7
+  },
+  "2025": {
+   "october": {
+    "mean": 107.6,
+    "ci95": [
+     61.1,
+     156.2
+    ]
+   },
+   "nov_1_8": {
+    "mean": 182.7,
+    "days": 8,
+    "days_over_250": 1,
+    "highest_day": 251.9
+   },
+   "mean": 123.1,
+   "ci95": [
+    80.0,
+    162.3
+   ],
+   "station_min": 65.9,
+   "station_max": 164.8,
+   "days": 39,
+   "days_over_120": 20,
+   "days_over_250": 2,
+   "highest_day": 255.4,
+   "lowest_day": 22.8
+  },
+  "2026": {
+   "october": {
+    "mean": 78.8,
+    "ci95": [
+     64.2,
+     94.2
+    ]
+   },
+   "nov_1_8": {
+    "mean": 242.9,
+    "days": 8,
+    "days_over_250": 5,
+    "highest_day": 288.5
+   },
+   "mean": 113.5,
+   "ci95": [
+    70.4,
+    147.2
+   ],
+   "station_min": 61.1,
+   "station_max": 162.3,
+   "days": 39,
+   "days_over_120": 9,
+   "days_over_250": 5,
+   "highest_day": 288.5,
+   "lowest_day": 38.1
+  }
+ },
+ "all_stations": {
+  "2018": {
+   "stations": 33,
+   "mean": 152.6
+  },
+  "2019": {
+   "stations": 36,
+   "mean": 154.3
+  },
+  "2020": {
+   "stations": 34,
+   "mean": 160.7
+  },
+  "2021": {
+   "stations": 32,
+   "mean": 112.0
+  },
+  "2022": {
+   "stations": 34,
+   "mean": 138.0
+  },
+  "2023": {
+   "stations": 34,
+   "mean": 141.1
+  },
+  "2024": {
+   "stations": 36,
+   "mean": 136.0
+  },
+  "2025": {
+   "stations": 37,
+   "mean": 123.0
+  },
+  "2026": {
+   "stations": 45,
+   "mean": 103.7
+  }
+ }
+}

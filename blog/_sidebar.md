@@ -4,6 +4,7 @@
 - [How We Write (contributor guide)](how-we-write.md)
 
 - **December 2026**
+  - [On the same 19 stations, Delhi's October was cleaner and the first week of November was not](posts/2026-12-07-delhi-fixed-stations.md)
   - [Delhi had no Severe day in November, and still no day better than Poor](posts/2026-12-07-delhi-november-no-severe-day.md)
 
 - **November 2026**
