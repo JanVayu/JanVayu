@@ -16,7 +16,7 @@ We rebuilt our **[Contribute page](https://www.janvayu.in/#about)** to ask for s
 
 2. Add your testimony. Tell us, in your language, what the air is like where you live: the smell in November, the child who coughs, the day you could not see the end of the street. Real voices belong on the Citizen Testimony wall, and they carry something no monitor does.
 
-3. Suggest a sourced fact for the "Did You Know" wall. One rule: say where it is from. We never publish an unsourced number, a rule we reinforced after [finding a citation that didn't exist](2026-07-02-citation-integrity.md) on our own site.
+3. Suggest a sourced fact. One rule: say where it is from. We never publish an unsourced number, a rule we reinforced after [finding a citation that didn't exist](2026-07-02-citation-integrity.md) on our own site.
 
 4. Translate a panel into Hindi, Tamil, Marathi or Bengali. Clean-air information locked in English does not reach most of India.
 

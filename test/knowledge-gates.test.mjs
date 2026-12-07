@@ -429,8 +429,7 @@ test('the November block matches the CPCB bulletin file, day by day', async () =
   assert.equal(days.size, 30, 'the block says all 30 days are in the bulletin');
   const v = [...days.values()].map((d) => d.aqi);
   const b = t.NOVEMBER_REFERENCE;
-  const mean = v.reduce((x, y) => x + y, 0) / v.length;
-  assert.ok(b.includes(`mean was ${mean.toFixed(1)}`), `mean ${mean.toFixed(1)}`);
+  assert.ok(!/monthly mean was/i.test(b), 'the block gives no monthly mean AQI, which the site does not compute');
   const hi = Math.max(...v), lo = Math.min(...v);
   assert.ok(b.includes(`${hi} on 6 November`) && days.get('2026-11-06').aqi === hi, 'highest day');
   assert.ok(b.includes(`${lo} on 17 November`) && days.get('2026-11-17').aqi === lo, 'lowest day');

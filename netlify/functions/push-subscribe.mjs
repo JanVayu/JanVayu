@@ -12,7 +12,7 @@
 
 import { getBlobStore } from "./lib/blob.mjs";
 import crypto from "node:crypto";
-import webpush from "web-push";
+import * as webpush from "web-push";
 
 
 function vapidReady() {
