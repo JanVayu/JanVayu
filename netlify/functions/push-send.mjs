@@ -9,7 +9,7 @@
 // are pruned. Requires VAPID_* env vars.
 
 import { getBlobStore } from "./lib/blob.mjs";
-import webpush from "web-push";
+import * as webpush from "web-push";
 import { iaqiToPM25 } from "./lib/iaqi.mjs";
 import { getCpcbPM25Category, thresholdPM25 } from "./lib/cpcb.mjs";
 
