@@ -206,9 +206,9 @@ Welcome to the JanVayu technical wiki — the comprehensive documentation for In
 
 ### Key Stats (re-checked 2 Oct 2026)
 
-- **1.72 million** annual Indian PM2.5 deaths (Lancet Countdown 2025) — the largest national toll of any single country
+- **1.84 million** Indian anthropogenic PM2.5 deaths in 2023 (Lancet Countdown 2026), a quarter of the global total; China's toll in the same data is 2.34 million
 - **3.5 years** average life expectancy lost to PM2.5; about **5 years** in the Northern Plains on average, up to **8.2** in Delhi-NCR (AQLI 2025)
-- **$339.4 billion** economic cost (9.5% of GDP, Lancet Countdown 2025)
+- **About $517 billion** economic cost (13.5% of GDP, 2023, Lancet Countdown 2026)
 - **Loni, India** is the world's most polluted city at 112.5 µg/m³ (IQAir 2025)
 - **48.9 µg/m³** India average PM2.5 — nearly 10 times the WHO 2021 guideline of 5 µg/m³
 - **64%** of funds utilised under NCAP and the 15th Finance Commission were spent on road dust mitigation (CSE analysis, data as of 3 May 2024); CREA's 2026 progress report puts road dust at 68% and finds 51 of 100 cities met the first target

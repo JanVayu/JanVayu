@@ -1,18 +1,18 @@
 {
   "deaths_annual": {
-    "value": "1.72 million",
-    "source": "Lancet Countdown 2025",
-    "updated": "2026-07"
+    "value": "1.84 million",
+    "source": "Lancet Countdown 2026",
+    "updated": "2026-12"
   },
   "economic_cost": {
-    "value": "$339.4 billion",
-    "source": "Lancet Countdown 2025",
-    "updated": "2026-07"
+    "value": "$517 billion",
+    "source": "Lancet Countdown 2026",
+    "updated": "2026-12"
   },
   "economic_pct_gdp": {
-    "value": "9.5% GDP (Lancet)",
-    "source": "Lancet Countdown 2025",
-    "updated": "2026-07"
+    "value": "13.5% GDP (Lancet)",
+    "source": "Lancet Countdown 2026",
+    "updated": "2026-12"
   },
   "india_avg_pm25": {
     "value": "48.9",
@@ -56,9 +56,9 @@
     "source": "IQAir 2025"
   },
   "global_share_deaths": {
-    "value": "about a quarter (1.72 million of 6.5 million anthropogenic ambient PM2.5 deaths worldwide in 2022, Lancet Countdown 2025)",
-    "note": "1.72M / 6.5M = 26%. Not a majority. The earlier '70%' figure most likely divided India's 1.72M by the 2.52M fossil-fuel-only global figure, a numerator/denominator mismatch.",
-    "source": "Lancet Countdown 2025"
+    "value": "about a quarter (1.84 million of 7.1 million anthropogenic PM2.5 deaths worldwide in 2023, Lancet Countdown 2026)",
+    "note": "1.84M / 7.1M = 26%. Not a majority. The earlier '70%' figure most likely divided India's 1.72M by the 2.52M fossil-fuel-only global figure, a numerator/denominator mismatch.",
+    "source": "Lancet Countdown 2026"
   },
   "ncap_40pct_met": {
     "value": "23",

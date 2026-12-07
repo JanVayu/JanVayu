@@ -22,7 +22,7 @@ Any element can be made simple-mode-aware by adding a `data-simple` attribute:
 
 ```html
 <p data-simple="Dirty air costs India a lot of money every year.">
-    The monetised value of premature deaths from outdoor air pollution in India was $339.4 billion in 2022 (9.5% of GDP).
+    The monetised value of premature deaths from air pollution in India was about $517 billion in 2023 (13.5% of GDP).
 </p>
 ```
 
