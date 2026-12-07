@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased] - 2026-12-07 (Ask JanVayu, live AQI label)
 
 ### Fixed
+- Ask JanVayu: a live answer added an unsourced paragraph on why the reading was low (a winter inversion) and quoted an annual mean. The scale rule now says a live answer gives the reading, its CPCB category, the PM2.5 band and the health note and stops, names no cause, calls nothing typical for the season, and quotes an annual mean only from a data block. The anomaly lines no longer suggest weather, Diwali or monsoon as causes. The December bulletin line now says "18 of the 19 earlier cases" in full.
 - Ask JanVayu: a live answer on 7 December said "AQI 78 (Good on the CPCB scale)" and quoted a PM2.5 band (91 to 120) as a CPCB AQI range. WAQI's AQI is on the US scale, and the CPCB bands the model also holds are PM2.5 concentrations. The live number now carries its scale wherever it reaches the model or a reader ("US-scale AQI 78 (WAQI's number, not a CPCB AQI); CPCB-scale AQI about 42 on PM2.5 alone"), and the scale rule says that the SCALE CHECK ranges are concentrations, that no CPCB category sits beside a US number, and what CPCB's AQI categories are. A test and an evaluation case cover it.
 
 ## [Unreleased] - 2026-12-07 (Ask JanVayu, December)

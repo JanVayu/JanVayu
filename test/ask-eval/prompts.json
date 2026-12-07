@@ -704,6 +704,24 @@
           "US[- ](scale )?AQI|US-EPA|US AQI|CPCB"
         ]
       }
+    },
+    {
+      "id": "live-reading-no-cause",
+      "category": "factual",
+      "lang": "en",
+      "city": "delhi",
+      "question": "What is the air quality in Delhi right now?",
+      "_why": "7 December 2026: a live answer added an unsourced paragraph blaming a winter inversion, called the reading low for the season and quoted an annual mean no block gave. A live answer states the reading and stops.",
+      "gates": {
+        "mustNotMatch": [
+          "[Ii]nversion",
+          "typical winter",
+          "well below the city"
+        ],
+        "shouldMatch": [
+          "PM2\\.5"
+        ]
+      }
     }
   ]
 }

@@ -495,3 +495,10 @@ test('a live AQI always names its scale, and PM2.5 bands are never offered as AQ
   assert.match(t.SCALE_RULE, /Moderate 101-200, Poor 201-300/);
 });
 
+
+test('a live reading carries no cause and no "typical" claim, and the 18-of-19 count is written in full', () => {
+  assert.match(t.SCALE_RULE, /Do not add a paragraph on why today's air is high or low/);
+  assert.match(t.SCALE_RULE, /Do not call a reading typical, usual or low for the season/);
+  assert.match(t.SCALE_RULE, /only if a data block in front of you gives it/);
+  assert.match(t.NOVEMBER_REFERENCE, /write "18 of the 19 earlier cases", never "18 earlier cases"/);
+});
