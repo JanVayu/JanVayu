@@ -28,7 +28,7 @@ The bulletin PDFs kept coming after the station feed into the XKDR archive stopp
 | `data/aqi-bulletins.json` | `scripts/build-aqi-bulletins.py` | The days-per-category summary described on this page |
 | `data/cpcb-latest.json` | `scripts/build-cpcb-latest.py` | The last three days of every city in the bulletin. The home page shows it when no station near a place has reported in the last 6 hours |
 | `data/bulletin-explorer/` | `scripts/build-bulletin-explorer.py` | One file per city behind the pages at [/bulletins/](https://www.janvayu.in/bulletins/): every day of 2026, and counts of days in each category for the same dates in 2019 to 2025 |
-| `data/delhi-season.json`, `data/diwali-morning.json` | `scripts/build-delhi-season.py`, `scripts/build-diwali-morning.py` | The Delhi season charts and the home page's Diwali block |
+| `data/delhi-season.json` | `scripts/build-delhi-season.py` | The Delhi season charts |
 
 Each builder has a `--check` that CI runs, and `scripts/check-refresh-cpcb.py` fails if a day repeats the day before. That check exists because 18 April 2026 once held 17 April's bulletin a second time.
 
