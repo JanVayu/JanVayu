@@ -1,6 +1,13 @@
 {
  "stories": [
   {
+   "tag": "Data",
+   "title": "Ozone in 2026: three sources, and what India's daily index can and cannot show",
+   "date": "9 Dec 2026",
+   "blurb": "The Hindu's Data Point of 9 December 2026 reported that ground-level ozone reached \"extremely poor\" levels across most of India this year, using Copernicus (CAMS) data.",
+   "url": "/blog/#/posts/2026-12-09-ozone-2026-what-the-index-shows"
+  },
+  {
    "tag": "Position",
    "title": "Delhi's Moderate day on 7 December should not be read as a turn yet",
    "date": "7 Dec 2026",

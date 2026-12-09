@@ -368,6 +368,12 @@
       "sub": "Position"
     },
     {
+      "name": "blog/2026-12-09-ozone-2026-what-the-index-shows",
+      "kicker": "JanVayu blog · 9 December 2026",
+      "title": "Ozone in 2026: three sources, and what India's daily index can and cannot show",
+      "sub": "Data"
+    },
+    {
       "name": "bulletins",
       "kicker": "CPCB bulletin",
       "title": "Every city, every day of 2026",
@@ -441,6 +447,11 @@
     }
   ],
   "posts": [
+    {
+      "slug": "2026-12-09-ozone-2026-what-the-index-shows",
+      "date": "2026-12-09",
+      "title": "Ozone in 2026: three sources, and what India's daily index can and cannot show"
+    },
     {
       "slug": "2026-12-07-delhi-november-no-severe-day",
       "date": "2026-12-07",

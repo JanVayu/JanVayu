@@ -99,6 +99,10 @@ const POLLUTANTS = [
     sources: ["Vehicle exhaust (NO₂ + VOCs)", "Industrial solvents and paints", "Petrol vapours from refuelling", "Strong sunlight + high temperatures (precursor reaction)"],
     healthEffects: ["Coughing and sore throat", "Reduced lung function during outdoor activity", "Aggravated asthma", "Damages lung tissue with long-term exposure"],
     waqiKey: "o3",
+    extra: `  <h2>The 2026 season</h2>
+  <p>Three sources reported on ozone this year, and they measure different things. The Copernicus (CAMS) Atmosphere Watch report maps the average of the daily 8-hour maximum over the six highest months, with its own bands that start at 110 µg/m³ for "extremely poor"; it puts 60% of Asian citizens in extremely high exposure. The Centre for Science and Environment counted 8-hour readings above India's 100 µg/m³ standard in 25 cities between 1 March and 10 May 2026, and found Delhi above it on all 71 days. CPCB's daily bulletin names ozone as the prominent pollutant on about one city-day in fourteen, mostly between March and June, and cannot show an ozone exceedance on a day when PM10 or PM2.5 scores higher. <a href="/blog/2026-12-09-ozone-2026-what-the-index-shows/">The comparison, with sources and an open question about Chandigarh</a>.</p>
+
+`,
   },
 ];
 
@@ -225,7 +229,7 @@ ${p.sources.map(s => `    <li>${s}</li>`).join("\n")}
 ${p.healthEffects.map(s => `    <li>${s}</li>`).join("\n")}
   </ul>
 
-  <h2>What you can do</h2>
+${p.extra || ""}  <h2>What you can do</h2>
   <p>Reduce personal exposure with N95 masks during peak hours, run a HEPA purifier indoors, and switch to clean transport where possible. Push for systemic change: file an RTI, attend NCAP city consultations, demand transparent station data from your municipality.</p>
   <a class="btn btn-primary" href="/#aqi-alerts">Set ${p.name} alerts for your city</a>
 
