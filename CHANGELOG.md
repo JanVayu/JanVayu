@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] - 2026-12-09 (Ozone, 2026)
+
+### Added
+- Post: ozone in 2026, comparing the CAMS Atmosphere Watch report, CSE's June analysis of 25 cities and CPCB's daily bulletin. It reports what each measures, that CAMS's "extremely poor" band is its own scale, and that the "70% of the country" figure in The Hindu's Data Point is the author's reading of the maps and not a CAMS statement. From 84,510 city-days of 2026 bulletins, CPCB names ozone alone on 7.2%, mostly March to June, and the bulletin cannot show ozone exceedances behind a higher PM10 or PM2.5 score. It records one discrepancy we could not explain, Chandigarh.
+- `data/ozone-bulletin-2026.json` and `scripts/build-ozone-bulletin.py`, which count the days the bulletin names ozone, by month and for the cities in CSE's analysis.
+- O3 page: a section on the 2026 season. Voices: a card on the CAMS and CSE figures.
+
 ## [Unreleased] - 2026-12-09 (Voices, weekly sweep)
 
 ### Added

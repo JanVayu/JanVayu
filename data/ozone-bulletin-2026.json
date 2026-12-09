@@ -1,0 +1,228 @@
+{
+ "_meta": {
+  "source": "CPCB daily AQI bulletins, parsed into data/raw/cpcb-bulletins-2026.csv.gz",
+  "first_date": "2026-01-01",
+  "last_date": "2026-12-07",
+  "window": [
+   "2026-03-01",
+   "2026-05-10"
+  ],
+  "rule": "named = ozone anywhere in the prominent-pollutant field; alone = the field is exactly O3. Days are counted, never averaged.",
+  "cse": "CSE, Ozone pollution spreading across Indian cities, 30 June 2026 (cseindia.org)"
+ },
+ "totals": {
+  "city_days": 84510,
+  "ozone_alone": 6084,
+  "ozone_named": 9108,
+  "alone_aqi_101_plus": 1751,
+  "alone_aqi_201_plus": 263,
+  "cities_reporting": 609,
+  "cities_with_ozone_alone": 273
+ },
+ "months": [
+  {
+   "month": "2026-01",
+   "city_days": 7479,
+   "ozone_alone": 225,
+   "ozone_named": 321
+  },
+  {
+   "month": "2026-02",
+   "city_days": 6659,
+   "ozone_alone": 378,
+   "ozone_named": 562
+  },
+  {
+   "month": "2026-03",
+   "city_days": 7465,
+   "ozone_alone": 643,
+   "ozone_named": 949
+  },
+  {
+   "month": "2026-04",
+   "city_days": 7321,
+   "ozone_alone": 678,
+   "ozone_named": 1027
+  },
+  {
+   "month": "2026-05",
+   "city_days": 7284,
+   "ozone_alone": 760,
+   "ozone_named": 1166
+  },
+  {
+   "month": "2026-06",
+   "city_days": 7238,
+   "ozone_alone": 732,
+   "ozone_named": 1133
+  },
+  {
+   "month": "2026-07",
+   "city_days": 7519,
+   "ozone_alone": 520,
+   "ozone_named": 796
+  },
+  {
+   "month": "2026-08",
+   "city_days": 7736,
+   "ozone_alone": 476,
+   "ozone_named": 683
+  },
+  {
+   "month": "2026-09",
+   "city_days": 7329,
+   "ozone_alone": 589,
+   "ozone_named": 886
+  },
+  {
+   "month": "2026-10",
+   "city_days": 8083,
+   "ozone_alone": 543,
+   "ozone_named": 801
+  },
+  {
+   "month": "2026-11",
+   "city_days": 8414,
+   "ozone_alone": 471,
+   "ozone_named": 678
+  },
+  {
+   "month": "2026-12",
+   "city_days": 1983,
+   "ozone_alone": 69,
+   "ozone_named": 106
+  }
+ ],
+ "cities": [
+  {
+   "city": "Delhi",
+   "stations_max": 59,
+   "window_days": 71,
+   "window_ozone_named": 45,
+   "window_ozone_alone": 6,
+   "window_alone_aqi_101_plus": 4,
+   "cse_exceedance_days": 71,
+   "year_ozone_alone": 12
+  },
+  {
+   "city": "Bhopal",
+   "stations_max": 3,
+   "window_days": 71,
+   "window_ozone_named": 52,
+   "window_ozone_alone": 0,
+   "window_alone_aqi_101_plus": 0,
+   "cse_exceedance_days": 60,
+   "year_ozone_alone": 3
+  },
+  {
+   "city": "Bengaluru",
+   "stations_max": 14,
+   "window_days": 71,
+   "window_ozone_named": 47,
+   "window_ozone_alone": 1,
+   "window_alone_aqi_101_plus": 1,
+   "cse_exceedance_days": 55,
+   "year_ozone_alone": 1
+  },
+  {
+   "city": "Patna",
+   "stations_max": 6,
+   "window_days": 71,
+   "window_ozone_named": 16,
+   "window_ozone_alone": 0,
+   "window_alone_aqi_101_plus": 0,
+   "cse_exceedance_days": 24,
+   "year_ozone_alone": 2
+  },
+  {
+   "city": "Muzaffarpur",
+   "stations_max": 3,
+   "window_days": 70,
+   "window_ozone_named": 15,
+   "window_ozone_alone": 1,
+   "window_alone_aqi_101_plus": 0,
+   "cse_exceedance_days": 21,
+   "year_ozone_alone": 10
+  },
+  {
+   "city": "Mumbai",
+   "stations_max": 30,
+   "window_days": 71,
+   "window_ozone_named": 11,
+   "window_ozone_alone": 3,
+   "window_alone_aqi_101_plus": 3,
+   "cse_exceedance_days": null,
+   "year_ozone_alone": 3
+  },
+  {
+   "city": "Chandigarh",
+   "stations_max": 3,
+   "window_days": 70,
+   "window_ozone_named": 33,
+   "window_ozone_alone": 6,
+   "window_alone_aqi_101_plus": 0,
+   "cse_exceedance_days": null,
+   "year_ozone_alone": 12
+  },
+  {
+   "city": "Lucknow",
+   "stations_max": 6,
+   "window_days": 71,
+   "window_ozone_named": 5,
+   "window_ozone_alone": 0,
+   "window_alone_aqi_101_plus": 0,
+   "cse_exceedance_days": null,
+   "year_ozone_alone": 8
+  },
+  {
+   "city": "Jaipur",
+   "stations_max": 7,
+   "window_days": 71,
+   "window_ozone_named": 36,
+   "window_ozone_alone": 2,
+   "window_alone_aqi_101_plus": 2,
+   "cse_exceedance_days": null,
+   "year_ozone_alone": 2
+  },
+  {
+   "city": "Ahmedabad",
+   "stations_max": 9,
+   "window_days": 71,
+   "window_ozone_named": 4,
+   "window_ozone_alone": 0,
+   "window_alone_aqi_101_plus": 0,
+   "cse_exceedance_days": null,
+   "year_ozone_alone": 0
+  },
+  {
+   "city": "Chennai",
+   "stations_max": 9,
+   "window_days": 71,
+   "window_ozone_named": 21,
+   "window_ozone_alone": 0,
+   "window_alone_aqi_101_plus": 0,
+   "cse_exceedance_days": null,
+   "year_ozone_alone": 0
+  },
+  {
+   "city": "Kolkata",
+   "stations_max": 7,
+   "window_days": 71,
+   "window_ozone_named": 21,
+   "window_ozone_alone": 0,
+   "window_alone_aqi_101_plus": 0,
+   "cse_exceedance_days": null,
+   "year_ozone_alone": 1
+  },
+  {
+   "city": "Hyderabad",
+   "stations_max": 14,
+   "window_days": 71,
+   "window_ozone_named": 4,
+   "window_ozone_alone": 0,
+   "window_alone_aqi_101_plus": 0,
+   "cse_exceedance_days": null,
+   "year_ozone_alone": 0
+  }
+ ]
+}
