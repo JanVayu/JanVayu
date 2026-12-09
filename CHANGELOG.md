@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] - 2026-12-09 (Voices, weekly sweep)
+
+### Added
+- Voices: a Forging India analysis of Delhi's cleaner autumn (7 December), the Maharashtra Environment Minister's Assembly reply on Mumbai's air (8 December), and a checked CNBC-TV18 post putting Delhi at 310 on 3 December. The note under the checked posts now says that few recent X posts can be found from outside the platform, where it used to say none can.
+
 ## [Unreleased] - 2026-12-07 (Ask JanVayu, live AQI label)
 
 ### Fixed
