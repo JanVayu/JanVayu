@@ -152,13 +152,13 @@
   },
   "2026": {
    "cities": 259,
-   "city_days": 79862,
+   "city_days": 80834,
    "severe_days": 14,
-   "poor_or_worse_days": 4930,
+   "poor_or_worse_days": 5012,
    "thin_cities": 216,
    "first_day": "2026-01-01",
-   "last_day": "2026-12-07",
-   "coverage": 0.934,
+   "last_day": "2026-12-11",
+   "coverage": 0.945,
    "partial": true
   }
  },
@@ -302,11 +302,11 @@
     "thin": true
    },
    "2026": {
-    "days": 291,
+    "days": 295,
     "by_category": {
      "Good": 41,
      "Satisfactory": 137,
-     "Moderate": 99,
+     "Moderate": 103,
      "Poor": 13,
      "Very Poor": 1,
      "Severe": 0
@@ -484,11 +484,11 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 4,
-     "Satisfactory": 149,
-     "Moderate": 182,
+     "Satisfactory": 150,
+     "Moderate": 185,
      "Poor": 6,
      "Very Poor": 0,
      "Severe": 0
@@ -621,11 +621,11 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 4,
      "Satisfactory": 140,
-     "Moderate": 195,
+     "Moderate": 199,
      "Poor": 2,
      "Very Poor": 0,
      "Severe": 0
@@ -668,11 +668,11 @@
     "thin": true
    },
    "2026": {
-    "days": 319,
+    "days": 323,
     "by_category": {
      "Good": 94,
-     "Satisfactory": 135,
-     "Moderate": 90,
+     "Satisfactory": 136,
+     "Moderate": 93,
      "Poor": 0,
      "Very Poor": 0,
      "Severe": 0
@@ -775,11 +775,11 @@
     "thin": true
    },
    "2026": {
-    "days": 285,
+    "days": 289,
     "by_category": {
      "Good": 194,
-     "Satisfactory": 88,
-     "Moderate": 3,
+     "Satisfactory": 90,
+     "Moderate": 5,
      "Poor": 0,
      "Very Poor": 0,
      "Severe": 0
@@ -912,11 +912,11 @@
     "thin": true
    },
    "2026": {
-    "days": 326,
+    "days": 330,
     "by_category": {
      "Good": 15,
      "Satisfactory": 182,
-     "Moderate": 128,
+     "Moderate": 132,
      "Poor": 1,
      "Very Poor": 0,
      "Severe": 0
@@ -974,10 +974,10 @@
     "thin": true
    },
    "2026": {
-    "days": 336,
+    "days": 340,
     "by_category": {
      "Good": 75,
-     "Satisfactory": 212,
+     "Satisfactory": 216,
      "Moderate": 48,
      "Poor": 1,
      "Very Poor": 0,
@@ -1111,11 +1111,11 @@
     "thin": true
    },
    "2026": {
-    "days": 328,
+    "days": 332,
     "by_category": {
      "Good": 0,
-     "Satisfactory": 128,
-     "Moderate": 190,
+     "Satisfactory": 129,
+     "Moderate": 193,
      "Poor": 9,
      "Very Poor": 1,
      "Severe": 0
@@ -1248,11 +1248,11 @@
     "thin": true
    },
    "2026": {
-    "days": 309,
+    "days": 313,
     "by_category": {
      "Good": 56,
      "Satisfactory": 151,
-     "Moderate": 94,
+     "Moderate": 98,
      "Poor": 8,
      "Very Poor": 0,
      "Severe": 0
@@ -1355,10 +1355,10 @@
     "thin": true
    },
    "2026": {
-    "days": 332,
+    "days": 336,
     "by_category": {
      "Good": 10,
-     "Satisfactory": 148,
+     "Satisfactory": 152,
      "Moderate": 149,
      "Poor": 24,
      "Very Poor": 1,
@@ -1372,11 +1372,11 @@
   },
   "Ambernath": {
    "2026": {
-    "days": 244,
+    "days": 247,
     "by_category": {
      "Good": 79,
      "Satisfactory": 109,
-     "Moderate": 54,
+     "Moderate": 57,
      "Poor": 1,
      "Very Poor": 1,
      "Severe": 0
@@ -1434,11 +1434,11 @@
     "thin": true
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 80,
      "Satisfactory": 200,
-     "Moderate": 61,
+     "Moderate": 65,
      "Poor": 0,
      "Very Poor": 0,
      "Severe": 0
@@ -1586,11 +1586,11 @@
     "thin": true
    },
    "2026": {
-    "days": 338,
+    "days": 342,
     "by_category": {
      "Good": 4,
      "Satisfactory": 211,
-     "Moderate": 118,
+     "Moderate": 122,
      "Poor": 5,
      "Very Poor": 0,
      "Severe": 0
@@ -1648,10 +1648,10 @@
     "thin": true
    },
    "2026": {
-    "days": 304,
+    "days": 308,
     "by_category": {
      "Good": 6,
-     "Satisfactory": 272,
+     "Satisfactory": 276,
      "Moderate": 26,
      "Poor": 0,
      "Very Poor": 0,
@@ -1695,11 +1695,11 @@
     "thin": true
    },
    "2026": {
-    "days": 330,
+    "days": 334,
     "by_category": {
      "Good": 8,
-     "Satisfactory": 127,
-     "Moderate": 124,
+     "Satisfactory": 129,
+     "Moderate": 126,
      "Poor": 44,
      "Very Poor": 27,
      "Severe": 0
@@ -1817,16 +1817,16 @@
     "thin": true
    },
    "2026": {
-    "days": 284,
+    "days": 288,
     "by_category": {
      "Good": 19,
      "Satisfactory": 129,
-     "Moderate": 126,
-     "Poor": 10,
+     "Moderate": 129,
+     "Poor": 11,
      "Very Poor": 0,
      "Severe": 0
     },
-    "poor_or_worse": 10,
+    "poor_or_worse": 11,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -1894,16 +1894,16 @@
     "thin": true
    },
    "2026": {
-    "days": 328,
+    "days": 332,
     "by_category": {
      "Good": 66,
      "Satisfactory": 150,
-     "Moderate": 94,
-     "Poor": 18,
-     "Very Poor": 0,
+     "Moderate": 95,
+     "Poor": 20,
+     "Very Poor": 1,
      "Severe": 0
     },
-    "poor_or_worse": 18,
+    "poor_or_worse": 21,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -2018,16 +2018,16 @@
     "thin": true
    },
    "2026": {
-    "days": 272,
+    "days": 276,
     "by_category": {
      "Good": 15,
-     "Satisfactory": 197,
-     "Moderate": 41,
-     "Poor": 18,
+     "Satisfactory": 198,
+     "Moderate": 42,
+     "Poor": 20,
      "Very Poor": 1,
      "Severe": 0
     },
-    "poor_or_worse": 19,
+    "poor_or_worse": 21,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -2155,11 +2155,11 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 47,
      "Satisfactory": 213,
-     "Moderate": 71,
+     "Moderate": 75,
      "Poor": 10,
      "Very Poor": 0,
      "Severe": 0
@@ -2232,11 +2232,11 @@
     "thin": true
    },
    "2026": {
-    "days": 183,
+    "days": 187,
     "by_category": {
      "Good": 5,
-     "Satisfactory": 36,
-     "Moderate": 140,
+     "Satisfactory": 37,
+     "Moderate": 143,
      "Poor": 1,
      "Very Poor": 1,
      "Severe": 0
@@ -2384,11 +2384,11 @@
     "thin": false
    },
    "2026": {
-    "days": 339,
+    "days": 343,
     "by_category": {
      "Good": 50,
      "Satisfactory": 185,
-     "Moderate": 103,
+     "Moderate": 107,
      "Poor": 1,
      "Very Poor": 0,
      "Severe": 0
@@ -2461,16 +2461,16 @@
     "thin": true
    },
    "2026": {
-    "days": 332,
+    "days": 336,
     "by_category": {
      "Good": 1,
      "Satisfactory": 47,
-     "Moderate": 237,
-     "Poor": 40,
+     "Moderate": 240,
+     "Poor": 41,
      "Very Poor": 7,
      "Severe": 0
     },
-    "poor_or_worse": 47,
+    "poor_or_worse": 48,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -2523,11 +2523,11 @@
     "thin": true
    },
    "2026": {
-    "days": 322,
+    "days": 326,
     "by_category": {
      "Good": 88,
      "Satisfactory": 137,
-     "Moderate": 95,
+     "Moderate": 99,
      "Poor": 2,
      "Very Poor": 0,
      "Severe": 0
@@ -2630,10 +2630,10 @@
     "thin": true
    },
    "2026": {
-    "days": 238,
+    "days": 242,
     "by_category": {
      "Good": 110,
-     "Satisfactory": 128,
+     "Satisfactory": 132,
      "Moderate": 0,
      "Poor": 0,
      "Very Poor": 0,
@@ -2752,16 +2752,16 @@
     "thin": true
    },
    "2026": {
-    "days": 318,
+    "days": 322,
     "by_category": {
      "Good": 14,
-     "Satisfactory": 69,
-     "Moderate": 134,
-     "Poor": 91,
+     "Satisfactory": 70,
+     "Moderate": 136,
+     "Poor": 92,
      "Very Poor": 10,
      "Severe": 0
     },
-    "poor_or_worse": 101,
+    "poor_or_worse": 102,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -2859,16 +2859,16 @@
     "thin": true
    },
    "2026": {
-    "days": 314,
+    "days": 318,
     "by_category": {
      "Good": 7,
      "Satisfactory": 79,
-     "Moderate": 141,
-     "Poor": 75,
+     "Moderate": 143,
+     "Poor": 77,
      "Very Poor": 12,
      "Severe": 0
     },
-    "poor_or_worse": 87,
+    "poor_or_worse": 89,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -2906,10 +2906,10 @@
     "thin": true
    },
    "2026": {
-    "days": 336,
+    "days": 340,
     "by_category": {
      "Good": 63,
-     "Satisfactory": 173,
+     "Satisfactory": 177,
      "Moderate": 74,
      "Poor": 21,
      "Very Poor": 5,
@@ -3013,11 +3013,11 @@
     "thin": true
    },
    "2026": {
-    "days": 324,
+    "days": 328,
     "by_category": {
      "Good": 8,
      "Satisfactory": 58,
-     "Moderate": 109,
+     "Moderate": 113,
      "Poor": 113,
      "Very Poor": 35,
      "Severe": 1
@@ -3075,11 +3075,11 @@
     "thin": true
    },
    "2026": {
-    "days": 322,
+    "days": 326,
     "by_category": {
      "Good": 15,
-     "Satisfactory": 172,
-     "Moderate": 132,
+     "Satisfactory": 173,
+     "Moderate": 135,
      "Poor": 3,
      "Very Poor": 0,
      "Severe": 0
@@ -3137,11 +3137,11 @@
     "thin": true
    },
    "2026": {
-    "days": 330,
+    "days": 334,
     "by_category": {
      "Good": 30,
      "Satisfactory": 129,
-     "Moderate": 165,
+     "Moderate": 169,
      "Poor": 6,
      "Very Poor": 0,
      "Severe": 0
@@ -3184,10 +3184,10 @@
     "thin": true
    },
    "2026": {
-    "days": 334,
+    "days": 338,
     "by_category": {
      "Good": 49,
-     "Satisfactory": 143,
+     "Satisfactory": 147,
      "Moderate": 127,
      "Poor": 15,
      "Very Poor": 0,
@@ -3261,10 +3261,10 @@
     "thin": true
    },
    "2026": {
-    "days": 335,
+    "days": 339,
     "by_category": {
      "Good": 83,
-     "Satisfactory": 218,
+     "Satisfactory": 222,
      "Moderate": 34,
      "Poor": 0,
      "Very Poor": 0,
@@ -3323,11 +3323,11 @@
     "thin": true
    },
    "2026": {
-    "days": 319,
+    "days": 323,
     "by_category": {
      "Good": 67,
      "Satisfactory": 159,
-     "Moderate": 81,
+     "Moderate": 85,
      "Poor": 9,
      "Very Poor": 3,
      "Severe": 0
@@ -3385,11 +3385,11 @@
     "thin": true
    },
    "2026": {
-    "days": 338,
+    "days": 342,
     "by_category": {
      "Good": 11,
-     "Satisfactory": 160,
-     "Moderate": 157,
+     "Satisfactory": 161,
+     "Moderate": 160,
      "Poor": 10,
      "Very Poor": 0,
      "Severe": 0
@@ -3432,11 +3432,11 @@
     "thin": true
    },
    "2026": {
-    "days": 327,
+    "days": 331,
     "by_category": {
      "Good": 104,
      "Satisfactory": 162,
-     "Moderate": 53,
+     "Moderate": 57,
      "Poor": 8,
      "Very Poor": 0,
      "Severe": 0
@@ -3616,11 +3616,11 @@
     "thin": true
    },
    "2026": {
-    "days": 318,
+    "days": 321,
     "by_category": {
      "Good": 37,
-     "Satisfactory": 173,
-     "Moderate": 104,
+     "Satisfactory": 174,
+     "Moderate": 106,
      "Poor": 4,
      "Very Poor": 0,
      "Severe": 0
@@ -3663,11 +3663,11 @@
     "thin": true
    },
    "2026": {
-    "days": 320,
+    "days": 324,
     "by_category": {
      "Good": 62,
      "Satisfactory": 119,
-     "Moderate": 135,
+     "Moderate": 139,
      "Poor": 4,
      "Very Poor": 0,
      "Severe": 0
@@ -3877,11 +3877,11 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 14,
-     "Satisfactory": 238,
-     "Moderate": 89,
+     "Satisfactory": 240,
+     "Moderate": 91,
      "Poor": 0,
      "Very Poor": 0,
      "Severe": 0
@@ -3954,10 +3954,10 @@
     "thin": true
    },
    "2026": {
-    "days": 242,
+    "days": 246,
     "by_category": {
-     "Good": 139,
-     "Satisfactory": 47,
+     "Good": 142,
+     "Satisfactory": 48,
      "Moderate": 50,
      "Poor": 5,
      "Very Poor": 1,
@@ -4031,16 +4031,16 @@
     "thin": true
    },
    "2026": {
-    "days": 333,
+    "days": 337,
     "by_category": {
      "Good": 27,
-     "Satisfactory": 195,
-     "Moderate": 106,
-     "Poor": 5,
+     "Satisfactory": 196,
+     "Moderate": 108,
+     "Poor": 6,
      "Very Poor": 0,
      "Severe": 0
     },
-    "poor_or_worse": 5,
+    "poor_or_worse": 6,
     "severe": 0,
     "median_stations": 2,
     "thin": true
@@ -4093,11 +4093,11 @@
     "thin": true
    },
    "2026": {
-    "days": 337,
+    "days": 341,
     "by_category": {
      "Good": 40,
      "Satisfactory": 111,
-     "Moderate": 169,
+     "Moderate": 173,
      "Poor": 16,
      "Very Poor": 1,
      "Severe": 0
@@ -4110,11 +4110,11 @@
   },
   "Bhavnagar": {
    "2026": {
-    "days": 293,
+    "days": 297,
     "by_category": {
      "Good": 0,
      "Satisfactory": 162,
-     "Moderate": 126,
+     "Moderate": 130,
      "Poor": 5,
      "Very Poor": 0,
      "Severe": 0
@@ -4172,10 +4172,10 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 215,
-     "Satisfactory": 125,
+     "Satisfactory": 129,
      "Moderate": 1,
      "Poor": 0,
      "Very Poor": 0,
@@ -4219,16 +4219,16 @@
     "thin": true
    },
    "2026": {
-    "days": 336,
+    "days": 340,
     "by_category": {
      "Good": 6,
      "Satisfactory": 136,
-     "Moderate": 181,
-     "Poor": 13,
+     "Moderate": 182,
+     "Poor": 16,
      "Very Poor": 0,
      "Severe": 0
     },
-    "poor_or_worse": 13,
+    "poor_or_worse": 16,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -4356,16 +4356,16 @@
     "thin": true
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 1,
      "Satisfactory": 67,
-     "Moderate": 154,
-     "Poor": 96,
+     "Moderate": 156,
+     "Poor": 98,
      "Very Poor": 23,
      "Severe": 0
     },
-    "poor_or_worse": 119,
+    "poor_or_worse": 121,
     "severe": 0,
     "median_stations": 2,
     "thin": true
@@ -4403,11 +4403,11 @@
     "thin": true
    },
    "2026": {
-    "days": 328,
+    "days": 332,
     "by_category": {
      "Good": 68,
      "Satisfactory": 131,
-     "Moderate": 122,
+     "Moderate": 126,
      "Poor": 6,
      "Very Poor": 1,
      "Severe": 0
@@ -4510,16 +4510,16 @@
     "thin": true
    },
    "2026": {
-    "days": 311,
+    "days": 315,
     "by_category": {
      "Good": 40,
      "Satisfactory": 83,
-     "Moderate": 117,
-     "Poor": 57,
+     "Moderate": 119,
+     "Poor": 59,
      "Very Poor": 14,
      "Severe": 0
     },
-    "poor_or_worse": 71,
+    "poor_or_worse": 73,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -4617,11 +4617,11 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 48,
      "Satisfactory": 109,
-     "Moderate": 160,
+     "Moderate": 164,
      "Poor": 24,
      "Very Poor": 0,
      "Severe": 0
@@ -4664,10 +4664,10 @@
     "thin": true
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 49,
-     "Satisfactory": 191,
+     "Satisfactory": 195,
      "Moderate": 77,
      "Poor": 22,
      "Very Poor": 2,
@@ -4758,11 +4758,11 @@
     "thin": true
    },
    "2026": {
-    "days": 238,
+    "days": 242,
     "by_category": {
      "Good": 30,
      "Satisfactory": 148,
-     "Moderate": 51,
+     "Moderate": 55,
      "Poor": 8,
      "Very Poor": 1,
      "Severe": 0
@@ -4820,16 +4820,16 @@
     "thin": true
    },
    "2026": {
-    "days": 326,
+    "days": 330,
     "by_category": {
      "Good": 2,
      "Satisfactory": 59,
-     "Moderate": 186,
-     "Poor": 72,
+     "Moderate": 189,
+     "Poor": 73,
      "Very Poor": 7,
      "Severe": 0
     },
-    "poor_or_worse": 79,
+    "poor_or_worse": 80,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -4897,10 +4897,10 @@
     "thin": true
    },
    "2026": {
-    "days": 296,
+    "days": 300,
     "by_category": {
      "Good": 65,
-     "Satisfactory": 198,
+     "Satisfactory": 202,
      "Moderate": 33,
      "Poor": 0,
      "Very Poor": 0,
@@ -4959,11 +4959,11 @@
     "thin": true
    },
    "2026": {
-    "days": 277,
+    "days": 281,
     "by_category": {
      "Good": 28,
-     "Satisfactory": 74,
-     "Moderate": 128,
+     "Satisfactory": 75,
+     "Moderate": 131,
      "Poor": 42,
      "Very Poor": 5,
      "Severe": 0
@@ -5006,11 +5006,11 @@
     "thin": true
    },
    "2026": {
-    "days": 307,
+    "days": 311,
     "by_category": {
      "Good": 69,
-     "Satisfactory": 187,
-     "Moderate": 51,
+     "Satisfactory": 190,
+     "Moderate": 52,
      "Poor": 0,
      "Very Poor": 0,
      "Severe": 0
@@ -5143,11 +5143,11 @@
     "thin": true
    },
    "2026": {
-    "days": 302,
+    "days": 306,
     "by_category": {
      "Good": 66,
-     "Satisfactory": 158,
-     "Moderate": 77,
+     "Satisfactory": 161,
+     "Moderate": 78,
      "Poor": 1,
      "Very Poor": 0,
      "Severe": 0
@@ -5280,11 +5280,11 @@
     "thin": true
    },
    "2026": {
-    "days": 339,
+    "days": 343,
     "by_category": {
      "Good": 24,
      "Satisfactory": 62,
-     "Moderate": 175,
+     "Moderate": 179,
      "Poor": 75,
      "Very Poor": 3,
      "Severe": 0
@@ -5342,11 +5342,11 @@
     "thin": true
    },
    "2026": {
-    "days": 331,
+    "days": 335,
     "by_category": {
      "Good": 30,
      "Satisfactory": 139,
-     "Moderate": 145,
+     "Moderate": 149,
      "Poor": 17,
      "Very Poor": 0,
      "Severe": 0
@@ -5404,16 +5404,16 @@
     "thin": true
    },
    "2026": {
-    "days": 231,
+    "days": 235,
     "by_category": {
      "Good": 48,
-     "Satisfactory": 112,
-     "Moderate": 64,
-     "Poor": 7,
+     "Satisfactory": 114,
+     "Moderate": 65,
+     "Poor": 8,
      "Very Poor": 0,
      "Severe": 0
     },
-    "poor_or_worse": 7,
+    "poor_or_worse": 8,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -5451,10 +5451,10 @@
     "thin": true
    },
    "2026": {
-    "days": 306,
+    "days": 310,
     "by_category": {
-     "Good": 33,
-     "Satisfactory": 151,
+     "Good": 35,
+     "Satisfactory": 153,
      "Moderate": 81,
      "Poor": 36,
      "Very Poor": 5,
@@ -5515,16 +5515,16 @@
   },
   "Byrnihat (Assam)": {
    "2026": {
-    "days": 230,
+    "days": 234,
     "by_category": {
      "Good": 0,
      "Satisfactory": 121,
-     "Moderate": 100,
-     "Poor": 9,
+     "Moderate": 102,
+     "Poor": 11,
      "Very Poor": 0,
      "Severe": 0
     },
-    "poor_or_worse": 9,
+    "poor_or_worse": 11,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -5607,9 +5607,9 @@
     "thin": true
    },
    "2026": {
-    "days": 323,
+    "days": 327,
     "by_category": {
-     "Good": 267,
+     "Good": 271,
      "Satisfactory": 55,
      "Moderate": 1,
      "Poor": 0,
@@ -5714,10 +5714,10 @@
     "thin": false
    },
    "2026": {
-    "days": 340,
+    "days": 344,
     "by_category": {
-     "Good": 75,
-     "Satisfactory": 192,
+     "Good": 76,
+     "Satisfactory": 195,
      "Moderate": 69,
      "Poor": 4,
      "Very Poor": 0,
@@ -5881,11 +5881,11 @@
     "thin": true
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 41,
      "Satisfactory": 108,
-     "Moderate": 188,
+     "Moderate": 192,
      "Poor": 4,
      "Very Poor": 0,
      "Severe": 0
@@ -5958,11 +5958,11 @@
     "thin": true
    },
    "2026": {
-    "days": 331,
+    "days": 335,
     "by_category": {
      "Good": 9,
      "Satisfactory": 67,
-     "Moderate": 143,
+     "Moderate": 147,
      "Poor": 93,
      "Very Poor": 19,
      "Severe": 0
@@ -6157,11 +6157,11 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 41,
      "Satisfactory": 232,
-     "Moderate": 65,
+     "Moderate": 69,
      "Poor": 3,
      "Very Poor": 0,
      "Severe": 0
@@ -6219,10 +6219,10 @@
     "thin": true
    },
    "2026": {
-    "days": 274,
+    "days": 277,
     "by_category": {
      "Good": 56,
-     "Satisfactory": 187,
+     "Satisfactory": 190,
      "Moderate": 31,
      "Poor": 0,
      "Very Poor": 0,
@@ -6296,11 +6296,11 @@
     "thin": true
    },
    "2026": {
-    "days": 257,
+    "days": 261,
     "by_category": {
      "Good": 6,
      "Satisfactory": 74,
-     "Moderate": 170,
+     "Moderate": 174,
      "Poor": 6,
      "Very Poor": 1,
      "Severe": 0
@@ -6525,10 +6525,10 @@
     "thin": true
    },
    "2026": {
-    "days": 225,
+    "days": 229,
     "by_category": {
-     "Good": 155,
-     "Satisfactory": 70,
+     "Good": 158,
+     "Satisfactory": 71,
      "Moderate": 0,
      "Poor": 0,
      "Very Poor": 0,
@@ -6587,10 +6587,10 @@
     "thin": true
    },
    "2026": {
-    "days": 297,
+    "days": 301,
     "by_category": {
      "Good": 15,
-     "Satisfactory": 265,
+     "Satisfactory": 269,
      "Moderate": 16,
      "Poor": 0,
      "Very Poor": 1,
@@ -6649,16 +6649,16 @@
     "thin": true
    },
    "2026": {
-    "days": 327,
+    "days": 330,
     "by_category": {
      "Good": 12,
      "Satisfactory": 137,
-     "Moderate": 155,
-     "Poor": 23,
+     "Moderate": 157,
+     "Poor": 24,
      "Very Poor": 0,
      "Severe": 0
     },
-    "poor_or_worse": 23,
+    "poor_or_worse": 24,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -6711,11 +6711,11 @@
     "thin": true
    },
    "2026": {
-    "days": 335,
+    "days": 339,
     "by_category": {
      "Good": 9,
      "Satisfactory": 87,
-     "Moderate": 190,
+     "Moderate": 194,
      "Poor": 47,
      "Very Poor": 2,
      "Severe": 0
@@ -6788,10 +6788,10 @@
     "thin": true
    },
    "2026": {
-    "days": 243,
+    "days": 247,
     "by_category": {
      "Good": 126,
-     "Satisfactory": 96,
+     "Satisfactory": 100,
      "Moderate": 21,
      "Poor": 0,
      "Very Poor": 0,
@@ -6882,10 +6882,10 @@
     "thin": true
    },
    "2026": {
-    "days": 319,
+    "days": 323,
     "by_category": {
      "Good": 29,
-     "Satisfactory": 169,
+     "Satisfactory": 173,
      "Moderate": 69,
      "Poor": 39,
      "Very Poor": 13,
@@ -7004,16 +7004,16 @@
     "thin": true
    },
    "2026": {
-    "days": 266,
+    "days": 270,
     "by_category": {
      "Good": 94,
      "Satisfactory": 103,
-     "Moderate": 58,
-     "Poor": 11,
+     "Moderate": 61,
+     "Poor": 12,
      "Very Poor": 0,
      "Severe": 0
     },
-    "poor_or_worse": 11,
+    "poor_or_worse": 12,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -7083,11 +7083,11 @@
     "thin": true
    },
    "2026": {
-    "days": 329,
+    "days": 333,
     "by_category": {
      "Good": 14,
-     "Satisfactory": 128,
-     "Moderate": 179,
+     "Satisfactory": 130,
+     "Moderate": 181,
      "Poor": 8,
      "Very Poor": 0,
      "Severe": 0
@@ -7222,10 +7222,10 @@
     "thin": true
    },
    "2026": {
-    "days": 291,
+    "days": 295,
     "by_category": {
      "Good": 76,
-     "Satisfactory": 141,
+     "Satisfactory": 145,
      "Moderate": 59,
      "Poor": 14,
      "Very Poor": 1,
@@ -7404,16 +7404,16 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 1,
      "Satisfactory": 62,
-     "Moderate": 158,
-     "Poor": 84,
+     "Moderate": 160,
+     "Poor": 86,
      "Very Poor": 34,
      "Severe": 2
     },
-    "poor_or_worse": 120,
+    "poor_or_worse": 122,
     "severe": 2,
     "median_stations": 44,
     "thin": false
@@ -7541,16 +7541,16 @@
     "thin": true
    },
    "2026": {
-    "days": 330,
+    "days": 334,
     "by_category": {
      "Good": 0,
      "Satisfactory": 152,
-     "Moderate": 170,
-     "Poor": 7,
+     "Moderate": 173,
+     "Poor": 8,
      "Very Poor": 1,
      "Severe": 0
     },
-    "poor_or_worse": 8,
+    "poor_or_worse": 9,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -7710,16 +7710,16 @@
     "thin": true
    },
    "2026": {
-    "days": 316,
+    "days": 320,
     "by_category": {
      "Good": 3,
      "Satisfactory": 103,
-     "Moderate": 114,
-     "Poor": 75,
+     "Moderate": 115,
+     "Poor": 78,
      "Very Poor": 21,
      "Severe": 0
     },
-    "poor_or_worse": 96,
+    "poor_or_worse": 99,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -7772,10 +7772,10 @@
     "thin": true
    },
    "2026": {
-    "days": 288,
+    "days": 292,
     "by_category": {
      "Good": 0,
-     "Satisfactory": 265,
+     "Satisfactory": 269,
      "Moderate": 23,
      "Poor": 0,
      "Very Poor": 0,
@@ -7834,10 +7834,10 @@
     "thin": true
    },
    "2026": {
-    "days": 314,
+    "days": 318,
     "by_category": {
      "Good": 57,
-     "Satisfactory": 143,
+     "Satisfactory": 147,
      "Moderate": 101,
      "Poor": 13,
      "Very Poor": 0,
@@ -7881,11 +7881,11 @@
     "thin": true
    },
    "2026": {
-    "days": 316,
+    "days": 319,
     "by_category": {
      "Good": 54,
      "Satisfactory": 148,
-     "Moderate": 114,
+     "Moderate": 117,
      "Poor": 0,
      "Very Poor": 0,
      "Severe": 0
@@ -7945,10 +7945,10 @@
     "thin": true
    },
    "2026": {
-    "days": 326,
+    "days": 330,
     "by_category": {
      "Good": 36,
-     "Satisfactory": 208,
+     "Satisfactory": 212,
      "Moderate": 75,
      "Poor": 7,
      "Very Poor": 0,
@@ -8067,11 +8067,11 @@
     "thin": false
    },
    "2026": {
-    "days": 340,
+    "days": 344,
     "by_category": {
      "Good": 32,
-     "Satisfactory": 231,
-     "Moderate": 75,
+     "Satisfactory": 232,
+     "Moderate": 78,
      "Poor": 2,
      "Very Poor": 0,
      "Severe": 0
@@ -8191,10 +8191,10 @@
   },
   "Eluru": {
    "2026": {
-    "days": 254,
+    "days": 258,
     "by_category": {
      "Good": 46,
-     "Satisfactory": 205,
+     "Satisfactory": 209,
      "Moderate": 3,
      "Poor": 0,
      "Very Poor": 0,
@@ -8420,11 +8420,11 @@
     "thin": false
    },
    "2026": {
-    "days": 340,
+    "days": 344,
     "by_category": {
      "Good": 0,
      "Satisfactory": 41,
-     "Moderate": 237,
+     "Moderate": 241,
      "Poor": 57,
      "Very Poor": 5,
      "Severe": 0
@@ -8527,11 +8527,11 @@
     "thin": true
    },
    "2026": {
-    "days": 298,
+    "days": 301,
     "by_category": {
-     "Good": 15,
+     "Good": 16,
      "Satisfactory": 122,
-     "Moderate": 139,
+     "Moderate": 141,
      "Poor": 20,
      "Very Poor": 2,
      "Severe": 0
@@ -8604,11 +8604,11 @@
     "thin": true
    },
    "2026": {
-    "days": 329,
+    "days": 333,
     "by_category": {
      "Good": 108,
-     "Satisfactory": 175,
-     "Moderate": 46,
+     "Satisfactory": 176,
+     "Moderate": 49,
      "Poor": 0,
      "Very Poor": 0,
      "Severe": 0
@@ -8788,11 +8788,11 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 12,
      "Satisfactory": 139,
-     "Moderate": 188,
+     "Moderate": 192,
      "Poor": 2,
      "Very Poor": 0,
      "Severe": 0
@@ -8865,11 +8865,11 @@
     "thin": true
    },
    "2026": {
-    "days": 243,
+    "days": 247,
     "by_category": {
      "Good": 188,
-     "Satisfactory": 55,
-     "Moderate": 0,
+     "Satisfactory": 57,
+     "Moderate": 2,
      "Poor": 0,
      "Very Poor": 0,
      "Severe": 0
@@ -9017,11 +9017,11 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 32,
-     "Satisfactory": 160,
-     "Moderate": 146,
+     "Satisfactory": 163,
+     "Moderate": 147,
      "Poor": 3,
      "Very Poor": 0,
      "Severe": 0
@@ -9169,16 +9169,16 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 4,
      "Satisfactory": 55,
-     "Moderate": 122,
-     "Poor": 124,
+     "Moderate": 125,
+     "Poor": 125,
      "Very Poor": 34,
      "Severe": 2
     },
-    "poor_or_worse": 160,
+    "poor_or_worse": 161,
     "severe": 2,
     "median_stations": 5,
     "thin": false
@@ -9246,16 +9246,16 @@
     "thin": true
    },
    "2026": {
-    "days": 295,
+    "days": 299,
     "by_category": {
      "Good": 5,
-     "Satisfactory": 200,
-     "Moderate": 84,
-     "Poor": 6,
+     "Satisfactory": 201,
+     "Moderate": 86,
+     "Poor": 7,
      "Very Poor": 0,
      "Severe": 0
     },
-    "poor_or_worse": 6,
+    "poor_or_worse": 7,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -9383,11 +9383,11 @@
     "thin": true
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 4,
      "Satisfactory": 36,
-     "Moderate": 133,
+     "Moderate": 137,
      "Poor": 129,
      "Very Poor": 38,
      "Severe": 1
@@ -9475,16 +9475,16 @@
     "thin": true
    },
    "2026": {
-    "days": 325,
+    "days": 329,
     "by_category": {
      "Good": 1,
      "Satisfactory": 89,
-     "Moderate": 184,
-     "Poor": 46,
+     "Moderate": 185,
+     "Poor": 49,
      "Very Poor": 5,
      "Severe": 0
     },
-    "poor_or_worse": 51,
+    "poor_or_worse": 54,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -9492,10 +9492,10 @@
   },
   "Guntur": {
    "2026": {
-    "days": 257,
+    "days": 261,
     "by_category": {
      "Good": 27,
-     "Satisfactory": 228,
+     "Satisfactory": 232,
      "Moderate": 2,
      "Poor": 0,
      "Very Poor": 0,
@@ -9659,16 +9659,16 @@
     "thin": true
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 0,
      "Satisfactory": 53,
-     "Moderate": 140,
-     "Poor": 113,
+     "Moderate": 142,
+     "Poor": 115,
      "Very Poor": 35,
      "Severe": 0
     },
-    "poor_or_worse": 148,
+    "poor_or_worse": 150,
     "severe": 0,
     "median_stations": 4,
     "thin": false
@@ -9781,16 +9781,16 @@
     "thin": false
    },
    "2026": {
-    "days": 340,
+    "days": 344,
     "by_category": {
      "Good": 72,
      "Satisfactory": 169,
-     "Moderate": 88,
-     "Poor": 11,
+     "Moderate": 89,
+     "Poor": 14,
      "Very Poor": 0,
      "Severe": 0
     },
-    "poor_or_worse": 11,
+    "poor_or_worse": 14,
     "severe": 0,
     "median_stations": 3,
     "thin": false
@@ -9888,11 +9888,11 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 7,
      "Satisfactory": 125,
-     "Moderate": 167,
+     "Moderate": 171,
      "Poor": 40,
      "Very Poor": 2,
      "Severe": 0
@@ -9995,16 +9995,16 @@
     "thin": true
    },
    "2026": {
-    "days": 330,
+    "days": 334,
     "by_category": {
      "Good": 47,
      "Satisfactory": 86,
-     "Moderate": 148,
-     "Poor": 48,
+     "Moderate": 151,
+     "Poor": 49,
      "Very Poor": 1,
      "Severe": 0
     },
-    "poor_or_worse": 49,
+    "poor_or_worse": 50,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -10132,11 +10132,11 @@
     "thin": true
    },
    "2026": {
-    "days": 339,
+    "days": 343,
     "by_category": {
      "Good": 114,
      "Satisfactory": 134,
-     "Moderate": 85,
+     "Moderate": 89,
      "Poor": 6,
      "Very Poor": 0,
      "Severe": 0
@@ -10194,11 +10194,11 @@
     "thin": true
    },
    "2026": {
-    "days": 328,
+    "days": 332,
     "by_category": {
      "Good": 18,
      "Satisfactory": 115,
-     "Moderate": 170,
+     "Moderate": 174,
      "Poor": 25,
      "Very Poor": 0,
      "Severe": 0
@@ -10316,11 +10316,11 @@
     "thin": true
    },
    "2026": {
-    "days": 300,
+    "days": 304,
     "by_category": {
      "Good": 32,
-     "Satisfactory": 57,
-     "Moderate": 132,
+     "Satisfactory": 59,
+     "Moderate": 134,
      "Poor": 75,
      "Very Poor": 4,
      "Severe": 0
@@ -10532,11 +10532,11 @@
     "thin": true
    },
    "2026": {
-    "days": 263,
+    "days": 267,
     "by_category": {
      "Good": 7,
      "Satisfactory": 113,
-     "Moderate": 108,
+     "Moderate": 112,
      "Poor": 25,
      "Very Poor": 10,
      "Severe": 0
@@ -10716,16 +10716,16 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 38,
      "Satisfactory": 189,
-     "Moderate": 97,
-     "Poor": 17,
+     "Moderate": 99,
+     "Poor": 19,
      "Very Poor": 0,
      "Severe": 0
     },
-    "poor_or_worse": 17,
+    "poor_or_worse": 19,
     "severe": 0,
     "median_stations": 5,
     "thin": false
@@ -10838,10 +10838,10 @@
     "thin": true
    },
    "2026": {
-    "days": 309,
+    "days": 313,
     "by_category": {
      "Good": 62,
-     "Satisfactory": 247,
+     "Satisfactory": 251,
      "Moderate": 0,
      "Poor": 0,
      "Very Poor": 0,
@@ -11020,10 +11020,10 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 50,
-     "Satisfactory": 286,
+     "Satisfactory": 290,
      "Moderate": 5,
      "Poor": 0,
      "Very Poor": 0,
@@ -11174,11 +11174,11 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 45,
-     "Satisfactory": 216,
-     "Moderate": 76,
+     "Satisfactory": 217,
+     "Moderate": 79,
      "Poor": 4,
      "Very Poor": 0,
      "Severe": 0
@@ -11281,10 +11281,10 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 26,
-     "Satisfactory": 224,
+     "Satisfactory": 228,
      "Moderate": 88,
      "Poor": 3,
      "Very Poor": 0,
@@ -11448,11 +11448,11 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 3,
      "Satisfactory": 106,
-     "Moderate": 220,
+     "Moderate": 224,
      "Poor": 12,
      "Very Poor": 0,
      "Severe": 0
@@ -11510,11 +11510,11 @@
     "thin": true
    },
    "2026": {
-    "days": 340,
+    "days": 344,
     "by_category": {
      "Good": 1,
      "Satisfactory": 120,
-     "Moderate": 193,
+     "Moderate": 197,
      "Poor": 25,
      "Very Poor": 1,
      "Severe": 0
@@ -11647,11 +11647,11 @@
     "thin": true
    },
    "2026": {
-    "days": 332,
+    "days": 335,
     "by_category": {
      "Good": 23,
-     "Satisfactory": 194,
-     "Moderate": 101,
+     "Satisfactory": 195,
+     "Moderate": 103,
      "Poor": 13,
      "Very Poor": 1,
      "Severe": 0
@@ -11709,11 +11709,11 @@
     "thin": true
    },
    "2026": {
-    "days": 322,
+    "days": 326,
     "by_category": {
      "Good": 78,
      "Satisfactory": 134,
-     "Moderate": 107,
+     "Moderate": 111,
      "Poor": 3,
      "Very Poor": 0,
      "Severe": 0
@@ -11756,11 +11756,11 @@
     "thin": true
    },
    "2026": {
-    "days": 249,
+    "days": 252,
     "by_category": {
      "Good": 49,
      "Satisfactory": 118,
-     "Moderate": 79,
+     "Moderate": 82,
      "Poor": 3,
      "Very Poor": 0,
      "Severe": 0
@@ -11803,11 +11803,11 @@
     "thin": true
    },
    "2026": {
-    "days": 336,
+    "days": 340,
     "by_category": {
      "Good": 11,
      "Satisfactory": 159,
-     "Moderate": 157,
+     "Moderate": 161,
      "Poor": 9,
      "Very Poor": 0,
      "Severe": 0
@@ -11865,16 +11865,16 @@
     "thin": true
    },
    "2026": {
-    "days": 334,
+    "days": 338,
     "by_category": {
      "Good": 25,
      "Satisfactory": 137,
-     "Moderate": 158,
-     "Poor": 14,
+     "Moderate": 161,
+     "Poor": 15,
      "Very Poor": 0,
      "Severe": 0
     },
-    "poor_or_worse": 14,
+    "poor_or_worse": 15,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -11942,10 +11942,10 @@
     "thin": true
    },
    "2026": {
-    "days": 331,
+    "days": 335,
     "by_category": {
      "Good": 73,
-     "Satisfactory": 243,
+     "Satisfactory": 247,
      "Moderate": 15,
      "Poor": 0,
      "Very Poor": 0,
@@ -12004,11 +12004,11 @@
     "thin": true
    },
    "2026": {
-    "days": 337,
+    "days": 341,
     "by_category": {
      "Good": 4,
      "Satisfactory": 118,
-     "Moderate": 182,
+     "Moderate": 186,
      "Poor": 33,
      "Very Poor": 0,
      "Severe": 0
@@ -12111,11 +12111,11 @@
     "thin": true
    },
    "2026": {
-    "days": 309,
+    "days": 313,
     "by_category": {
      "Good": 23,
-     "Satisfactory": 80,
-     "Moderate": 156,
+     "Satisfactory": 83,
+     "Moderate": 157,
      "Poor": 45,
      "Very Poor": 5,
      "Severe": 0
@@ -12278,11 +12278,11 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 7,
      "Satisfactory": 154,
-     "Moderate": 174,
+     "Moderate": 178,
      "Poor": 6,
      "Very Poor": 0,
      "Severe": 0
@@ -12325,11 +12325,11 @@
     "thin": true
    },
    "2026": {
-    "days": 232,
+    "days": 236,
     "by_category": {
      "Good": 3,
-     "Satisfactory": 131,
-     "Moderate": 98,
+     "Satisfactory": 133,
+     "Moderate": 100,
      "Poor": 0,
      "Very Poor": 0,
      "Severe": 0
@@ -12387,10 +12387,10 @@
     "thin": true
    },
    "2026": {
-    "days": 293,
+    "days": 295,
     "by_category": {
      "Good": 19,
-     "Satisfactory": 244,
+     "Satisfactory": 246,
      "Moderate": 28,
      "Poor": 2,
      "Very Poor": 0,
@@ -12494,11 +12494,11 @@
     "thin": true
    },
    "2026": {
-    "days": 302,
+    "days": 306,
     "by_category": {
      "Good": 28,
-     "Satisfactory": 109,
-     "Moderate": 117,
+     "Satisfactory": 112,
+     "Moderate": 118,
      "Poor": 40,
      "Very Poor": 8,
      "Severe": 0
@@ -12616,10 +12616,10 @@
     "thin": true
    },
    "2026": {
-    "days": 324,
+    "days": 328,
     "by_category": {
-     "Good": 222,
-     "Satisfactory": 102,
+     "Good": 225,
+     "Satisfactory": 103,
      "Moderate": 0,
      "Poor": 0,
      "Very Poor": 0,
@@ -12723,11 +12723,11 @@
     "thin": true
    },
    "2026": {
-    "days": 349,
+    "days": 356,
     "by_category": {
      "Good": 24,
      "Satisfactory": 210,
-     "Moderate": 110,
+     "Moderate": 117,
      "Poor": 4,
      "Very Poor": 1,
      "Severe": 0
@@ -12862,10 +12862,10 @@
     "thin": true
    },
    "2026": {
-    "days": 255,
+    "days": 258,
     "by_category": {
      "Good": 21,
-     "Satisfactory": 215,
+     "Satisfactory": 218,
      "Moderate": 19,
      "Poor": 0,
      "Very Poor": 0,
@@ -13044,11 +13044,11 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 51,
-     "Satisfactory": 157,
-     "Moderate": 121,
+     "Satisfactory": 159,
+     "Moderate": 123,
      "Poor": 12,
      "Very Poor": 0,
      "Severe": 0
@@ -13106,11 +13106,11 @@
     "thin": true
    },
    "2026": {
-    "days": 303,
+    "days": 307,
     "by_category": {
      "Good": 46,
-     "Satisfactory": 147,
-     "Moderate": 106,
+     "Satisfactory": 149,
+     "Moderate": 108,
      "Poor": 4,
      "Very Poor": 0,
      "Severe": 0
@@ -13213,11 +13213,11 @@
     "thin": true
    },
    "2026": {
-    "days": 337,
+    "days": 341,
     "by_category": {
      "Good": 32,
-     "Satisfactory": 123,
-     "Moderate": 135,
+     "Satisfactory": 125,
+     "Moderate": 137,
      "Poor": 46,
      "Very Poor": 1,
      "Severe": 0
@@ -13371,11 +13371,11 @@
     "thin": true
    },
    "2026": {
-    "days": 303,
+    "days": 306,
     "by_category": {
      "Good": 1,
-     "Satisfactory": 246,
-     "Moderate": 54,
+     "Satisfactory": 248,
+     "Moderate": 55,
      "Poor": 2,
      "Very Poor": 0,
      "Severe": 0
@@ -13478,11 +13478,11 @@
     "thin": true
    },
    "2026": {
-    "days": 328,
+    "days": 332,
     "by_category": {
      "Good": 44,
      "Satisfactory": 119,
-     "Moderate": 158,
+     "Moderate": 162,
      "Poor": 7,
      "Very Poor": 0,
      "Severe": 0
@@ -13540,11 +13540,11 @@
     "thin": true
    },
    "2026": {
-    "days": 290,
+    "days": 294,
     "by_category": {
      "Good": 97,
-     "Satisfactory": 120,
-     "Moderate": 68,
+     "Satisfactory": 121,
+     "Moderate": 71,
      "Poor": 4,
      "Very Poor": 1,
      "Severe": 0
@@ -13677,11 +13677,11 @@
     "thin": true
    },
    "2026": {
-    "days": 319,
+    "days": 323,
     "by_category": {
      "Good": 17,
-     "Satisfactory": 187,
-     "Moderate": 93,
+     "Satisfactory": 188,
+     "Moderate": 96,
      "Poor": 21,
      "Very Poor": 1,
      "Severe": 0
@@ -13754,11 +13754,11 @@
     "thin": true
    },
    "2026": {
-    "days": 329,
+    "days": 333,
     "by_category": {
      "Good": 31,
-     "Satisfactory": 120,
-     "Moderate": 142,
+     "Satisfactory": 121,
+     "Moderate": 145,
      "Poor": 34,
      "Very Poor": 2,
      "Severe": 0
@@ -13831,11 +13831,11 @@
     "thin": true
    },
    "2026": {
-    "days": 316,
+    "days": 319,
     "by_category": {
-     "Good": 101,
+     "Good": 102,
      "Satisfactory": 164,
-     "Moderate": 46,
+     "Moderate": 48,
      "Poor": 5,
      "Very Poor": 0,
      "Severe": 0
@@ -13985,10 +13985,10 @@
     "thin": true
    },
    "2026": {
-    "days": 329,
+    "days": 333,
     "by_category": {
      "Good": 121,
-     "Satisfactory": 208,
+     "Satisfactory": 212,
      "Moderate": 0,
      "Poor": 0,
      "Very Poor": 0,
@@ -14094,11 +14094,11 @@
     "thin": true
    },
    "2026": {
-    "days": 333,
+    "days": 337,
     "by_category": {
      "Good": 152,
-     "Satisfactory": 165,
-     "Moderate": 16,
+     "Satisfactory": 167,
+     "Moderate": 18,
      "Poor": 0,
      "Very Poor": 0,
      "Severe": 0
@@ -14246,11 +14246,11 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 87,
      "Satisfactory": 158,
-     "Moderate": 81,
+     "Moderate": 85,
      "Poor": 15,
      "Very Poor": 0,
      "Severe": 0
@@ -14462,10 +14462,10 @@
     "thin": true
    },
    "2026": {
-    "days": 332,
+    "days": 336,
     "by_category": {
-     "Good": 144,
-     "Satisfactory": 162,
+     "Good": 145,
+     "Satisfactory": 165,
      "Moderate": 24,
      "Poor": 1,
      "Very Poor": 1,
@@ -14599,11 +14599,11 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 27,
      "Satisfactory": 131,
-     "Moderate": 159,
+     "Moderate": 163,
      "Poor": 24,
      "Very Poor": 0,
      "Severe": 0
@@ -14708,11 +14708,11 @@
     "thin": true
    },
    "2026": {
-    "days": 330,
+    "days": 334,
     "by_category": {
      "Good": 82,
-     "Satisfactory": 160,
-     "Moderate": 85,
+     "Satisfactory": 163,
+     "Moderate": 86,
      "Poor": 3,
      "Very Poor": 0,
      "Severe": 0
@@ -14815,11 +14815,11 @@
     "thin": true
    },
    "2026": {
-    "days": 329,
+    "days": 333,
     "by_category": {
      "Good": 20,
      "Satisfactory": 92,
-     "Moderate": 171,
+     "Moderate": 175,
      "Poor": 44,
      "Very Poor": 2,
      "Severe": 0
@@ -14877,16 +14877,16 @@
     "thin": true
    },
    "2026": {
-    "days": 336,
+    "days": 340,
     "by_category": {
      "Good": 103,
      "Satisfactory": 203,
-     "Moderate": 30,
-     "Poor": 0,
+     "Moderate": 33,
+     "Poor": 1,
      "Very Poor": 0,
      "Severe": 0
     },
-    "poor_or_worse": 0,
+    "poor_or_worse": 1,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -15076,11 +15076,11 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 33,
-     "Satisfactory": 134,
-     "Moderate": 155,
+     "Satisfactory": 136,
+     "Moderate": 157,
      "Poor": 19,
      "Very Poor": 0,
      "Severe": 0
@@ -15228,11 +15228,11 @@
     "thin": true
    },
    "2026": {
-    "days": 309,
+    "days": 313,
     "by_category": {
      "Good": 2,
-     "Satisfactory": 173,
-     "Moderate": 113,
+     "Satisfactory": 174,
+     "Moderate": 116,
      "Poor": 20,
      "Very Poor": 1,
      "Severe": 0
@@ -15245,10 +15245,10 @@
   },
   "Machilipatnam": {
    "2026": {
-    "days": 238,
+    "days": 242,
     "by_category": {
      "Good": 18,
-     "Satisfactory": 214,
+     "Satisfactory": 218,
      "Moderate": 5,
      "Poor": 1,
      "Very Poor": 0,
@@ -15337,10 +15337,10 @@
     "thin": true
    },
    "2026": {
-    "days": 324,
+    "days": 328,
     "by_category": {
-     "Good": 283,
-     "Satisfactory": 39,
+     "Good": 286,
+     "Satisfactory": 40,
      "Moderate": 2,
      "Poor": 0,
      "Very Poor": 0,
@@ -15401,16 +15401,16 @@
     "thin": true
    },
    "2026": {
-    "days": 314,
+    "days": 318,
     "by_category": {
      "Good": 57,
      "Satisfactory": 120,
-     "Moderate": 137,
-     "Poor": 0,
+     "Moderate": 139,
+     "Poor": 2,
      "Very Poor": 0,
      "Severe": 0
     },
-    "poor_or_worse": 0,
+    "poor_or_worse": 2,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -15508,10 +15508,10 @@
     "thin": true
    },
    "2026": {
-    "days": 211,
+    "days": 215,
     "by_category": {
      "Good": 50,
-     "Satisfactory": 158,
+     "Satisfactory": 162,
      "Moderate": 3,
      "Poor": 0,
      "Very Poor": 0,
@@ -15555,11 +15555,11 @@
     "thin": true
    },
    "2026": {
-    "days": 295,
+    "days": 299,
     "by_category": {
      "Good": 22,
      "Satisfactory": 134,
-     "Moderate": 132,
+     "Moderate": 136,
      "Poor": 7,
      "Very Poor": 0,
      "Severe": 0
@@ -15707,16 +15707,16 @@
     "thin": true
    },
    "2026": {
-    "days": 299,
+    "days": 303,
     "by_category": {
      "Good": 3,
      "Satisfactory": 78,
-     "Moderate": 169,
-     "Poor": 43,
+     "Moderate": 171,
+     "Poor": 45,
      "Very Poor": 6,
      "Severe": 0
     },
-    "poor_or_worse": 49,
+    "poor_or_worse": 51,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -15844,16 +15844,16 @@
     "thin": true
    },
    "2026": {
-    "days": 328,
+    "days": 332,
     "by_category": {
      "Good": 16,
      "Satisfactory": 98,
-     "Moderate": 148,
-     "Poor": 60,
+     "Moderate": 150,
+     "Poor": 62,
      "Very Poor": 6,
      "Severe": 0
     },
-    "poor_or_worse": 66,
+    "poor_or_worse": 68,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -15951,11 +15951,11 @@
     "thin": true
    },
    "2026": {
-    "days": 285,
+    "days": 289,
     "by_category": {
      "Good": 35,
-     "Satisfactory": 149,
-     "Moderate": 86,
+     "Satisfactory": 151,
+     "Moderate": 88,
      "Poor": 15,
      "Very Poor": 0,
      "Severe": 0
@@ -16058,16 +16058,16 @@
     "thin": true
    },
    "2026": {
-    "days": 312,
+    "days": 316,
     "by_category": {
      "Good": 18,
      "Satisfactory": 58,
-     "Moderate": 137,
-     "Poor": 84,
+     "Moderate": 140,
+     "Poor": 85,
      "Very Poor": 15,
      "Severe": 0
     },
-    "poor_or_worse": 99,
+    "poor_or_worse": 100,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -16212,11 +16212,11 @@
     "thin": true
    },
    "2026": {
-    "days": 234,
+    "days": 238,
     "by_category": {
      "Good": 15,
-     "Satisfactory": 128,
-     "Moderate": 87,
+     "Satisfactory": 131,
+     "Moderate": 88,
      "Poor": 4,
      "Very Poor": 0,
      "Severe": 0
@@ -16319,11 +16319,11 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 11,
-     "Satisfactory": 65,
-     "Moderate": 152,
+     "Satisfactory": 67,
+     "Moderate": 154,
      "Poor": 101,
      "Very Poor": 12,
      "Severe": 0
@@ -16336,10 +16336,10 @@
   },
   "Mehsana": {
    "2026": {
-    "days": 292,
+    "days": 296,
     "by_category": {
      "Good": 4,
-     "Satisfactory": 177,
+     "Satisfactory": 181,
      "Moderate": 107,
      "Poor": 4,
      "Very Poor": 0,
@@ -16383,11 +16383,11 @@
     "thin": true
    },
    "2026": {
-    "days": 209,
+    "days": 211,
     "by_category": {
      "Good": 48,
-     "Satisfactory": 92,
-     "Moderate": 62,
+     "Satisfactory": 93,
+     "Moderate": 63,
      "Poor": 7,
      "Very Poor": 0,
      "Severe": 0
@@ -16430,11 +16430,11 @@
     "thin": true
    },
    "2026": {
-    "days": 299,
+    "days": 303,
     "by_category": {
      "Good": 128,
      "Satisfactory": 94,
-     "Moderate": 77,
+     "Moderate": 81,
      "Poor": 0,
      "Very Poor": 0,
      "Severe": 0
@@ -16567,11 +16567,11 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 41,
-     "Satisfactory": 154,
-     "Moderate": 141,
+     "Satisfactory": 157,
+     "Moderate": 142,
      "Poor": 4,
      "Very Poor": 1,
      "Severe": 0
@@ -16644,16 +16644,16 @@
     "thin": true
    },
    "2026": {
-    "days": 247,
+    "days": 250,
     "by_category": {
      "Good": 21,
      "Satisfactory": 135,
-     "Moderate": 79,
-     "Poor": 12,
+     "Moderate": 81,
+     "Poor": 13,
      "Very Poor": 0,
      "Severe": 0
     },
-    "poor_or_worse": 12,
+    "poor_or_worse": 13,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -16811,11 +16811,11 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 87,
      "Satisfactory": 155,
-     "Moderate": 99,
+     "Moderate": 103,
      "Poor": 0,
      "Very Poor": 0,
      "Severe": 0
@@ -16888,11 +16888,11 @@
     "thin": true
    },
    "2026": {
-    "days": 275,
+    "days": 279,
     "by_category": {
      "Good": 52,
      "Satisfactory": 166,
-     "Moderate": 56,
+     "Moderate": 60,
      "Poor": 1,
      "Very Poor": 0,
      "Severe": 0
@@ -17010,16 +17010,16 @@
     "thin": true
    },
    "2026": {
-    "days": 336,
+    "days": 340,
     "by_category": {
      "Good": 23,
-     "Satisfactory": 58,
-     "Moderate": 173,
-     "Poor": 80,
+     "Satisfactory": 59,
+     "Moderate": 175,
+     "Poor": 81,
      "Very Poor": 2,
      "Severe": 0
     },
-    "poor_or_worse": 82,
+    "poor_or_worse": 83,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -17177,11 +17177,11 @@
     "thin": false
    },
    "2026": {
-    "days": 340,
+    "days": 344,
     "by_category": {
      "Good": 53,
-     "Satisfactory": 162,
-     "Moderate": 123,
+     "Satisfactory": 164,
+     "Moderate": 125,
      "Poor": 2,
      "Very Poor": 0,
      "Severe": 0
@@ -17284,16 +17284,16 @@
     "thin": true
    },
    "2026": {
-    "days": 312,
+    "days": 316,
     "by_category": {
      "Good": 55,
      "Satisfactory": 219,
-     "Moderate": 33,
-     "Poor": 5,
+     "Moderate": 36,
+     "Poor": 6,
      "Very Poor": 0,
      "Severe": 0
     },
-    "poor_or_worse": 5,
+    "poor_or_worse": 6,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -17346,10 +17346,10 @@
     "thin": true
    },
    "2026": {
-    "days": 303,
+    "days": 307,
     "by_category": {
      "Good": 41,
-     "Satisfactory": 198,
+     "Satisfactory": 202,
      "Moderate": 64,
      "Poor": 0,
      "Very Poor": 0,
@@ -17425,11 +17425,11 @@
     "thin": true
    },
    "2026": {
-    "days": 331,
+    "days": 335,
     "by_category": {
      "Good": 18,
      "Satisfactory": 114,
-     "Moderate": 179,
+     "Moderate": 183,
      "Poor": 20,
      "Very Poor": 0,
      "Severe": 0
@@ -17592,16 +17592,16 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 71,
      "Satisfactory": 116,
-     "Moderate": 131,
-     "Poor": 23,
+     "Moderate": 132,
+     "Poor": 26,
      "Very Poor": 0,
      "Severe": 0
     },
-    "poor_or_worse": 23,
+    "poor_or_worse": 26,
     "severe": 0,
     "median_stations": 4,
     "thin": false
@@ -17639,10 +17639,10 @@
     "thin": true
    },
    "2026": {
-    "days": 287,
+    "days": 289,
     "by_category": {
      "Good": 157,
-     "Satisfactory": 67,
+     "Satisfactory": 69,
      "Moderate": 51,
      "Poor": 12,
      "Very Poor": 0,
@@ -17701,11 +17701,11 @@
     "thin": true
    },
    "2026": {
-    "days": 278,
+    "days": 279,
     "by_category": {
      "Good": 71,
      "Satisfactory": 134,
-     "Moderate": 71,
+     "Moderate": 72,
      "Poor": 2,
      "Very Poor": 0,
      "Severe": 0
@@ -17748,11 +17748,11 @@
     "thin": true
    },
    "2026": {
-    "days": 309,
+    "days": 313,
     "by_category": {
      "Good": 73,
      "Satisfactory": 132,
-     "Moderate": 94,
+     "Moderate": 98,
      "Poor": 10,
      "Very Poor": 0,
      "Severe": 0
@@ -17795,11 +17795,11 @@
     "thin": true
    },
    "2026": {
-    "days": 207,
+    "days": 208,
     "by_category": {
      "Good": 28,
      "Satisfactory": 116,
-     "Moderate": 53,
+     "Moderate": 54,
      "Poor": 10,
      "Very Poor": 0,
      "Severe": 0
@@ -17902,11 +17902,11 @@
     "thin": true
    },
    "2026": {
-    "days": 336,
+    "days": 340,
     "by_category": {
      "Good": 0,
-     "Satisfactory": 115,
-     "Moderate": 176,
+     "Satisfactory": 116,
+     "Moderate": 179,
      "Poor": 32,
      "Very Poor": 13,
      "Severe": 0
@@ -18054,11 +18054,11 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 104,
      "Satisfactory": 152,
-     "Moderate": 84,
+     "Moderate": 88,
      "Poor": 1,
      "Very Poor": 0,
      "Severe": 0
@@ -18236,11 +18236,11 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 83,
      "Satisfactory": 152,
-     "Moderate": 106,
+     "Moderate": 110,
      "Poor": 0,
      "Very Poor": 0,
      "Severe": 0
@@ -18298,10 +18298,10 @@
     "thin": true
    },
    "2026": {
-    "days": 224,
+    "days": 228,
     "by_category": {
      "Good": 51,
-     "Satisfactory": 69,
+     "Satisfactory": 73,
      "Moderate": 97,
      "Poor": 7,
      "Very Poor": 0,
@@ -18315,10 +18315,10 @@
   },
   "Nellore": {
    "2026": {
-    "days": 227,
+    "days": 231,
     "by_category": {
      "Good": 46,
-     "Satisfactory": 171,
+     "Satisfactory": 175,
      "Moderate": 10,
      "Poor": 0,
      "Very Poor": 0,
@@ -18467,16 +18467,16 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 2,
      "Satisfactory": 47,
-     "Moderate": 163,
-     "Poor": 101,
+     "Moderate": 165,
+     "Poor": 103,
      "Very Poor": 26,
      "Severe": 2
     },
-    "poor_or_worse": 129,
+    "poor_or_worse": 131,
     "severe": 2,
     "median_stations": 4,
     "thin": false
@@ -18651,11 +18651,11 @@
     "thin": true
    },
    "2026": {
-    "days": 328,
+    "days": 331,
     "by_category": {
      "Good": 0,
-     "Satisfactory": 58,
-     "Moderate": 256,
+     "Satisfactory": 59,
+     "Moderate": 258,
      "Poor": 14,
      "Very Poor": 0,
      "Severe": 0
@@ -18790,11 +18790,11 @@
     "thin": true
    },
    "2026": {
-    "days": 311,
+    "days": 315,
     "by_category": {
      "Good": 12,
-     "Satisfactory": 221,
-     "Moderate": 73,
+     "Satisfactory": 223,
+     "Moderate": 75,
      "Poor": 5,
      "Very Poor": 0,
      "Severe": 0
@@ -18807,9 +18807,9 @@
   },
   "Pampore": {
    "2026": {
-    "days": 249,
+    "days": 250,
     "by_category": {
-     "Good": 102,
+     "Good": 103,
      "Satisfactory": 135,
      "Moderate": 12,
      "Poor": 0,
@@ -18839,16 +18839,16 @@
     "thin": true
    },
    "2026": {
-    "days": 314,
+    "days": 318,
     "by_category": {
      "Good": 40,
      "Satisfactory": 116,
-     "Moderate": 84,
-     "Poor": 49,
+     "Moderate": 87,
+     "Poor": 50,
      "Very Poor": 23,
      "Severe": 2
     },
-    "poor_or_worse": 74,
+    "poor_or_worse": 75,
     "severe": 2,
     "median_stations": 1,
     "thin": true
@@ -18991,11 +18991,11 @@
     "thin": true
    },
    "2026": {
-    "days": 298,
+    "days": 301,
     "by_category": {
      "Good": 118,
-     "Satisfactory": 120,
-     "Moderate": 55,
+     "Satisfactory": 122,
+     "Moderate": 56,
      "Poor": 5,
      "Very Poor": 0,
      "Severe": 0
@@ -19098,16 +19098,16 @@
     "thin": true
    },
    "2026": {
-    "days": 273,
+    "days": 277,
     "by_category": {
      "Good": 0,
      "Satisfactory": 38,
-     "Moderate": 156,
-     "Poor": 73,
+     "Moderate": 159,
+     "Poor": 74,
      "Very Poor": 6,
      "Severe": 0
     },
-    "poor_or_worse": 79,
+    "poor_or_worse": 80,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -19145,11 +19145,11 @@
     "thin": true
    },
    "2026": {
-    "days": 338,
+    "days": 342,
     "by_category": {
      "Good": 76,
      "Satisfactory": 165,
-     "Moderate": 95,
+     "Moderate": 99,
      "Poor": 2,
      "Very Poor": 0,
      "Severe": 0
@@ -19282,10 +19282,10 @@
     "thin": true
    },
    "2026": {
-    "days": 330,
+    "days": 334,
     "by_category": {
      "Good": 65,
-     "Satisfactory": 126,
+     "Satisfactory": 130,
      "Moderate": 129,
      "Poor": 10,
      "Very Poor": 0,
@@ -19449,11 +19449,11 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 1,
      "Satisfactory": 174,
-     "Moderate": 161,
+     "Moderate": 165,
      "Poor": 5,
      "Very Poor": 0,
      "Severe": 0
@@ -19496,16 +19496,16 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 53,
      "Satisfactory": 143,
      "Moderate": 137,
-     "Poor": 7,
+     "Poor": 11,
      "Very Poor": 1,
      "Severe": 0
     },
-    "poor_or_worse": 8,
+    "poor_or_worse": 12,
     "severe": 0,
     "median_stations": 6,
     "thin": false
@@ -19633,11 +19633,11 @@
     "thin": true
    },
    "2026": {
-    "days": 336,
+    "days": 340,
     "by_category": {
      "Good": 10,
      "Satisfactory": 62,
-     "Moderate": 212,
+     "Moderate": 216,
      "Poor": 51,
      "Very Poor": 1,
      "Severe": 0
@@ -19695,11 +19695,11 @@
     "thin": true
    },
    "2026": {
-    "days": 335,
+    "days": 339,
     "by_category": {
      "Good": 26,
      "Satisfactory": 149,
-     "Moderate": 156,
+     "Moderate": 160,
      "Poor": 4,
      "Very Poor": 0,
      "Severe": 0
@@ -19787,11 +19787,11 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 65,
-     "Satisfactory": 210,
-     "Moderate": 64,
+     "Satisfactory": 212,
+     "Moderate": 66,
      "Poor": 2,
      "Very Poor": 0,
      "Severe": 0
@@ -19879,11 +19879,11 @@
     "thin": true
    },
    "2026": {
-    "days": 337,
+    "days": 341,
     "by_category": {
      "Good": 170,
-     "Satisfactory": 134,
-     "Moderate": 30,
+     "Satisfactory": 136,
+     "Moderate": 32,
      "Poor": 3,
      "Very Poor": 0,
      "Severe": 0
@@ -20063,11 +20063,11 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 38,
      "Satisfactory": 168,
-     "Moderate": 133,
+     "Moderate": 137,
      "Poor": 2,
      "Very Poor": 0,
      "Severe": 0
@@ -20140,11 +20140,11 @@
     "thin": true
    },
    "2026": {
-    "days": 295,
+    "days": 299,
     "by_category": {
      "Good": 0,
-     "Satisfactory": 229,
-     "Moderate": 64,
+     "Satisfactory": 230,
+     "Moderate": 67,
      "Poor": 2,
      "Very Poor": 0,
      "Severe": 0
@@ -20157,16 +20157,16 @@
   },
   "Raebareli": {
    "2026": {
-    "days": 182,
+    "days": 186,
     "by_category": {
      "Good": 5,
-     "Satisfactory": 110,
-     "Moderate": 56,
-     "Poor": 8,
+     "Satisfactory": 112,
+     "Moderate": 57,
+     "Poor": 9,
      "Very Poor": 0,
      "Severe": 3
     },
-    "poor_or_worse": 11,
+    "poor_or_worse": 12,
     "severe": 3,
     "median_stations": 1,
     "thin": true
@@ -20281,10 +20281,10 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 109,
-     "Satisfactory": 211,
+     "Satisfactory": 215,
      "Moderate": 21,
      "Poor": 0,
      "Very Poor": 0,
@@ -20343,10 +20343,10 @@
     "thin": true
    },
    "2026": {
-    "days": 301,
+    "days": 305,
     "by_category": {
      "Good": 78,
-     "Satisfactory": 169,
+     "Satisfactory": 173,
      "Moderate": 54,
      "Poor": 0,
      "Very Poor": 0,
@@ -20480,16 +20480,16 @@
     "thin": true
    },
    "2026": {
-    "days": 319,
+    "days": 323,
     "by_category": {
      "Good": 116,
      "Satisfactory": 130,
-     "Moderate": 59,
-     "Poor": 14,
+     "Moderate": 61,
+     "Poor": 16,
      "Very Poor": 0,
      "Severe": 0
     },
-    "poor_or_worse": 14,
+    "poor_or_worse": 16,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -20557,11 +20557,11 @@
     "thin": true
    },
    "2026": {
-    "days": 259,
+    "days": 263,
     "by_category": {
      "Good": 94,
-     "Satisfactory": 126,
-     "Moderate": 37,
+     "Satisfactory": 128,
+     "Moderate": 39,
      "Poor": 2,
      "Very Poor": 0,
      "Severe": 0
@@ -20574,11 +20574,11 @@
   },
   "Rajkot": {
    "2026": {
-    "days": 303,
+    "days": 307,
     "by_category": {
      "Good": 29,
-     "Satisfactory": 162,
-     "Moderate": 110,
+     "Satisfactory": 163,
+     "Moderate": 113,
      "Poor": 1,
      "Very Poor": 1,
      "Severe": 0
@@ -20636,11 +20636,11 @@
     "thin": true
    },
    "2026": {
-    "days": 333,
+    "days": 337,
     "by_category": {
      "Good": 20,
-     "Satisfactory": 232,
-     "Moderate": 77,
+     "Satisfactory": 234,
+     "Moderate": 79,
      "Poor": 4,
      "Very Poor": 0,
      "Severe": 0
@@ -20743,11 +20743,11 @@
     "thin": true
    },
    "2026": {
-    "days": 317,
+    "days": 321,
     "by_category": {
      "Good": 149,
      "Satisfactory": 112,
-     "Moderate": 56,
+     "Moderate": 60,
      "Poor": 0,
      "Very Poor": 0,
      "Severe": 0
@@ -20912,11 +20912,11 @@
     "thin": true
    },
    "2026": {
-    "days": 330,
+    "days": 334,
     "by_category": {
      "Good": 82,
-     "Satisfactory": 144,
-     "Moderate": 103,
+     "Satisfactory": 145,
+     "Moderate": 106,
      "Poor": 1,
      "Very Poor": 0,
      "Severe": 0
@@ -20974,10 +20974,10 @@
     "thin": true
    },
    "2026": {
-    "days": 307,
+    "days": 309,
     "by_category": {
      "Good": 165,
-     "Satisfactory": 118,
+     "Satisfactory": 120,
      "Moderate": 24,
      "Poor": 0,
      "Very Poor": 0,
@@ -21111,16 +21111,16 @@
     "thin": true
    },
    "2026": {
-    "days": 316,
+    "days": 320,
     "by_category": {
      "Good": 31,
-     "Satisfactory": 129,
-     "Moderate": 109,
-     "Poor": 43,
+     "Satisfactory": 130,
+     "Moderate": 111,
+     "Poor": 44,
      "Very Poor": 4,
      "Severe": 0
     },
-    "poor_or_worse": 47,
+    "poor_or_worse": 48,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -21173,11 +21173,11 @@
     "thin": true
    },
    "2026": {
-    "days": 339,
+    "days": 343,
     "by_category": {
      "Good": 70,
-     "Satisfactory": 195,
-     "Moderate": 74,
+     "Satisfactory": 197,
+     "Moderate": 76,
      "Poor": 0,
      "Very Poor": 0,
      "Severe": 0
@@ -21310,9 +21310,9 @@
     "thin": true
    },
    "2026": {
-    "days": 288,
+    "days": 292,
     "by_category": {
-     "Good": 91,
+     "Good": 95,
      "Satisfactory": 144,
      "Moderate": 39,
      "Poor": 14,
@@ -21417,10 +21417,10 @@
     "thin": true
    },
    "2026": {
-    "days": 328,
+    "days": 332,
     "by_category": {
      "Good": 56,
-     "Satisfactory": 157,
+     "Satisfactory": 161,
      "Moderate": 111,
      "Poor": 3,
      "Very Poor": 1,
@@ -21494,11 +21494,11 @@
     "thin": true
    },
    "2026": {
-    "days": 284,
+    "days": 287,
     "by_category": {
      "Good": 34,
      "Satisfactory": 100,
-     "Moderate": 135,
+     "Moderate": 138,
      "Poor": 15,
      "Very Poor": 0,
      "Severe": 0
@@ -21603,16 +21603,16 @@
     "thin": true
    },
    "2026": {
-    "days": 228,
+    "days": 232,
     "by_category": {
      "Good": 41,
-     "Satisfactory": 108,
-     "Moderate": 69,
+     "Satisfactory": 109,
+     "Moderate": 71,
      "Poor": 10,
-     "Very Poor": 0,
+     "Very Poor": 1,
      "Severe": 0
     },
-    "poor_or_worse": 10,
+    "poor_or_worse": 11,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -21665,11 +21665,11 @@
     "thin": true
    },
    "2026": {
-    "days": 295,
+    "days": 299,
     "by_category": {
      "Good": 122,
-     "Satisfactory": 124,
-     "Moderate": 49,
+     "Satisfactory": 126,
+     "Moderate": 51,
      "Poor": 0,
      "Very Poor": 0,
      "Severe": 0
@@ -21742,11 +21742,11 @@
     "thin": true
    },
    "2026": {
-    "days": 234,
+    "days": 238,
     "by_category": {
      "Good": 28,
-     "Satisfactory": 131,
-     "Moderate": 68,
+     "Satisfactory": 134,
+     "Moderate": 69,
      "Poor": 6,
      "Very Poor": 1,
      "Severe": 0
@@ -21879,10 +21879,10 @@
     "thin": true
    },
    "2026": {
-    "days": 337,
+    "days": 341,
     "by_category": {
      "Good": 0,
-     "Satisfactory": 337,
+     "Satisfactory": 341,
      "Moderate": 0,
      "Poor": 0,
      "Very Poor": 0,
@@ -21941,16 +21941,16 @@
     "thin": true
    },
    "2026": {
-    "days": 339,
+    "days": 343,
     "by_category": {
      "Good": 14,
      "Satisfactory": 89,
-     "Moderate": 207,
-     "Poor": 28,
+     "Moderate": 210,
+     "Poor": 29,
      "Very Poor": 1,
      "Severe": 0
     },
-    "poor_or_worse": 29,
+    "poor_or_worse": 30,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -22125,10 +22125,10 @@
     "thin": true
    },
    "2026": {
-    "days": 299,
+    "days": 303,
     "by_category": {
-     "Good": 115,
-     "Satisfactory": 184,
+     "Good": 117,
+     "Satisfactory": 186,
      "Moderate": 0,
      "Poor": 0,
      "Very Poor": 0,
@@ -22187,11 +22187,11 @@
     "thin": true
    },
    "2026": {
-    "days": 334,
+    "days": 338,
     "by_category": {
      "Good": 13,
      "Satisfactory": 82,
-     "Moderate": 198,
+     "Moderate": 202,
      "Poor": 38,
      "Very Poor": 3,
      "Severe": 0
@@ -22249,10 +22249,10 @@
     "thin": true
    },
    "2026": {
-    "days": 339,
+    "days": 343,
     "by_category": {
      "Good": 117,
-     "Satisfactory": 222,
+     "Satisfactory": 226,
      "Moderate": 0,
      "Poor": 0,
      "Very Poor": 0,
@@ -22386,16 +22386,16 @@
     "thin": true
    },
    "2026": {
-    "days": 314,
+    "days": 318,
     "by_category": {
      "Good": 35,
-     "Satisfactory": 128,
-     "Moderate": 149,
-     "Poor": 2,
+     "Satisfactory": 129,
+     "Moderate": 151,
+     "Poor": 3,
      "Very Poor": 0,
      "Severe": 0
     },
-    "poor_or_worse": 2,
+    "poor_or_worse": 3,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -22523,16 +22523,16 @@
     "thin": true
    },
    "2026": {
-    "days": 247,
+    "days": 251,
     "by_category": {
      "Good": 19,
      "Satisfactory": 40,
-     "Moderate": 80,
-     "Poor": 84,
+     "Moderate": 82,
+     "Poor": 86,
      "Very Poor": 24,
      "Severe": 0
     },
-    "poor_or_worse": 108,
+    "poor_or_worse": 110,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -22585,11 +22585,11 @@
     "thin": true
    },
    "2026": {
-    "days": 336,
+    "days": 340,
     "by_category": {
      "Good": 19,
-     "Satisfactory": 234,
-     "Moderate": 79,
+     "Satisfactory": 235,
+     "Moderate": 82,
      "Poor": 4,
      "Very Poor": 0,
      "Severe": 0
@@ -22692,11 +22692,11 @@
     "thin": true
    },
    "2026": {
-    "days": 306,
+    "days": 310,
     "by_category": {
      "Good": 3,
      "Satisfactory": 129,
-     "Moderate": 145,
+     "Moderate": 149,
      "Poor": 18,
      "Very Poor": 11,
      "Severe": 0
@@ -22754,10 +22754,10 @@
     "thin": true
    },
    "2026": {
-    "days": 318,
+    "days": 322,
     "by_category": {
-     "Good": 112,
-     "Satisfactory": 206,
+     "Good": 113,
+     "Satisfactory": 209,
      "Moderate": 0,
      "Poor": 0,
      "Very Poor": 0,
@@ -22831,10 +22831,10 @@
     "thin": true
    },
    "2026": {
-    "days": 234,
+    "days": 238,
     "by_category": {
      "Good": 1,
-     "Satisfactory": 133,
+     "Satisfactory": 137,
      "Moderate": 93,
      "Poor": 7,
      "Very Poor": 0,
@@ -22983,11 +22983,11 @@
     "thin": true
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 88,
-     "Satisfactory": 172,
-     "Moderate": 81,
+     "Satisfactory": 173,
+     "Moderate": 84,
      "Poor": 0,
      "Very Poor": 0,
      "Severe": 0
@@ -23090,16 +23090,16 @@
     "thin": true
    },
    "2026": {
-    "days": 289,
+    "days": 293,
     "by_category": {
      "Good": 4,
-     "Satisfactory": 58,
+     "Satisfactory": 60,
      "Moderate": 182,
-     "Poor": 42,
+     "Poor": 44,
      "Very Poor": 3,
      "Severe": 0
     },
-    "poor_or_worse": 45,
+    "poor_or_worse": 47,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -23152,16 +23152,16 @@
     "thin": true
    },
    "2026": {
-    "days": 325,
+    "days": 329,
     "by_category": {
      "Good": 0,
      "Satisfactory": 63,
-     "Moderate": 197,
-     "Poor": 54,
+     "Moderate": 200,
+     "Poor": 55,
      "Very Poor": 11,
      "Severe": 0
     },
-    "poor_or_worse": 65,
+    "poor_or_worse": 66,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -23214,10 +23214,10 @@
     "thin": true
    },
    "2026": {
-    "days": 338,
+    "days": 342,
     "by_category": {
-     "Good": 214,
-     "Satisfactory": 113,
+     "Good": 215,
+     "Satisfactory": 116,
      "Moderate": 8,
      "Poor": 3,
      "Very Poor": 0,
@@ -23276,11 +23276,11 @@
     "thin": true
    },
    "2026": {
-    "days": 228,
+    "days": 232,
     "by_category": {
      "Good": 26,
-     "Satisfactory": 105,
-     "Moderate": 82,
+     "Satisfactory": 106,
+     "Moderate": 85,
      "Poor": 15,
      "Very Poor": 0,
      "Severe": 0
@@ -23338,11 +23338,11 @@
     "thin": true
    },
    "2026": {
-    "days": 339,
+    "days": 343,
     "by_category": {
      "Good": 43,
      "Satisfactory": 174,
-     "Moderate": 115,
+     "Moderate": 119,
      "Poor": 7,
      "Very Poor": 0,
      "Severe": 0
@@ -23537,11 +23537,11 @@
     "thin": true
    },
    "2026": {
-    "days": 233,
+    "days": 237,
     "by_category": {
-     "Good": 93,
-     "Satisfactory": 107,
-     "Moderate": 33,
+     "Good": 94,
+     "Satisfactory": 109,
+     "Moderate": 34,
      "Poor": 0,
      "Very Poor": 0,
      "Severe": 0
@@ -23689,11 +23689,11 @@
     "thin": true
    },
    "2026": {
-    "days": 339,
+    "days": 343,
     "by_category": {
      "Good": 68,
      "Satisfactory": 182,
-     "Moderate": 89,
+     "Moderate": 93,
      "Poor": 0,
      "Very Poor": 0,
      "Severe": 0
@@ -23843,10 +23843,10 @@
     "thin": true
    },
    "2026": {
-    "days": 336,
+    "days": 340,
     "by_category": {
      "Good": 162,
-     "Satisfactory": 142,
+     "Satisfactory": 146,
      "Moderate": 31,
      "Poor": 1,
      "Very Poor": 0,
@@ -23935,10 +23935,10 @@
     "thin": true
    },
    "2026": {
-    "days": 318,
+    "days": 321,
     "by_category": {
      "Good": 75,
-     "Satisfactory": 233,
+     "Satisfactory": 236,
      "Moderate": 10,
      "Poor": 0,
      "Very Poor": 0,
@@ -24027,10 +24027,10 @@
     "thin": true
    },
    "2026": {
-    "days": 295,
+    "days": 299,
     "by_category": {
      "Good": 36,
-     "Satisfactory": 258,
+     "Satisfactory": 262,
      "Moderate": 1,
      "Poor": 0,
      "Very Poor": 0,
@@ -24076,10 +24076,10 @@
     "thin": true
    },
    "2026": {
-    "days": 330,
+    "days": 334,
     "by_category": {
      "Good": 61,
-     "Satisfactory": 215,
+     "Satisfactory": 219,
      "Moderate": 50,
      "Poor": 4,
      "Very Poor": 0,
@@ -24245,10 +24245,10 @@
     "thin": true
    },
    "2026": {
-    "days": 277,
+    "days": 280,
     "by_category": {
      "Good": 16,
-     "Satisfactory": 233,
+     "Satisfactory": 236,
      "Moderate": 25,
      "Poor": 2,
      "Very Poor": 1,
@@ -24354,16 +24354,16 @@
     "thin": true
    },
    "2026": {
-    "days": 325,
+    "days": 329,
     "by_category": {
      "Good": 3,
      "Satisfactory": 72,
-     "Moderate": 194,
-     "Poor": 47,
+     "Moderate": 195,
+     "Poor": 50,
      "Very Poor": 9,
      "Severe": 0
     },
-    "poor_or_worse": 56,
+    "poor_or_worse": 59,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -24433,11 +24433,11 @@
     "thin": true
    },
    "2026": {
-    "days": 285,
+    "days": 288,
     "by_category": {
      "Good": 60,
-     "Satisfactory": 158,
-     "Moderate": 64,
+     "Satisfactory": 159,
+     "Moderate": 66,
      "Poor": 3,
      "Very Poor": 0,
      "Severe": 0
@@ -24570,11 +24570,11 @@
     "thin": true
    },
    "2026": {
-    "days": 328,
+    "days": 332,
     "by_category": {
      "Good": 8,
      "Satisfactory": 114,
-     "Moderate": 188,
+     "Moderate": 192,
      "Poor": 18,
      "Very Poor": 0,
      "Severe": 0
@@ -24709,11 +24709,11 @@
     "thin": true
    },
    "2026": {
-    "days": 295,
+    "days": 299,
     "by_category": {
      "Good": 25,
      "Satisfactory": 164,
-     "Moderate": 88,
+     "Moderate": 92,
      "Poor": 15,
      "Very Poor": 2,
      "Severe": 1
@@ -24756,11 +24756,11 @@
     "thin": true
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 108,
      "Satisfactory": 117,
-     "Moderate": 116,
+     "Moderate": 120,
      "Poor": 0,
      "Very Poor": 0,
      "Severe": 0
@@ -24773,11 +24773,11 @@
   },
   "Vadodara": {
    "2026": {
-    "days": 309,
+    "days": 313,
     "by_category": {
      "Good": 0,
      "Satisfactory": 193,
-     "Moderate": 105,
+     "Moderate": 109,
      "Poor": 10,
      "Very Poor": 1,
      "Severe": 0
@@ -24880,10 +24880,10 @@
     "thin": true
    },
    "2026": {
-    "days": 263,
+    "days": 267,
     "by_category": {
      "Good": 45,
-     "Satisfactory": 192,
+     "Satisfactory": 196,
      "Moderate": 24,
      "Poor": 1,
      "Very Poor": 1,
@@ -25062,11 +25062,11 @@
     "thin": false
    },
    "2026": {
-    "days": 341,
+    "days": 345,
     "by_category": {
      "Good": 51,
-     "Satisfactory": 184,
-     "Moderate": 98,
+     "Satisfactory": 185,
+     "Moderate": 101,
      "Poor": 8,
      "Very Poor": 0,
      "Severe": 0
@@ -25184,16 +25184,16 @@
     "thin": true
    },
    "2026": {
-    "days": 332,
+    "days": 336,
     "by_category": {
      "Good": 1,
      "Satisfactory": 29,
-     "Moderate": 288,
-     "Poor": 14,
+     "Moderate": 291,
+     "Poor": 15,
      "Very Poor": 0,
      "Severe": 0
     },
-    "poor_or_worse": 14,
+    "poor_or_worse": 15,
     "severe": 0,
     "median_stations": 1,
     "thin": true
@@ -25415,10 +25415,10 @@
     "thin": false
    },
    "2026": {
-    "days": 340,
+    "days": 344,
     "by_category": {
      "Good": 6,
-     "Satisfactory": 318,
+     "Satisfactory": 322,
      "Moderate": 16,
      "Poor": 0,
      "Very Poor": 0,
@@ -25631,11 +25631,11 @@
     "thin": true
    },
    "2026": {
-    "days": 324,
+    "days": 328,
     "by_category": {
      "Good": 22,
      "Satisfactory": 95,
-     "Moderate": 183,
+     "Moderate": 187,
      "Poor": 23,
      "Very Poor": 1,
      "Severe": 0
@@ -25708,10 +25708,10 @@
     "thin": true
    },
    "2026": {
-    "days": 329,
+    "days": 333,
     "by_category": {
      "Good": 59,
-     "Satisfactory": 173,
+     "Satisfactory": 177,
      "Moderate": 96,
      "Poor": 1,
      "Very Poor": 0,
@@ -25815,11 +25815,11 @@
     "thin": true
    },
    "2026": {
-    "days": 281,
+    "days": 285,
     "by_category": {
      "Good": 79,
-     "Satisfactory": 152,
-     "Moderate": 50,
+     "Satisfactory": 155,
+     "Moderate": 51,
      "Poor": 0,
      "Very Poor": 0,
      "Severe": 0
@@ -25922,10 +25922,10 @@
     "thin": true
    },
    "2026": {
-    "days": 309,
+    "days": 313,
     "by_category": {
      "Good": 0,
-     "Satisfactory": 94,
+     "Satisfactory": 98,
      "Moderate": 170,
      "Poor": 43,
      "Very Poor": 2,
