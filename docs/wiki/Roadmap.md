@@ -510,7 +510,7 @@ Closes specific UX/data gaps against aqi.in (consumer-polished AQI portal) and o
 Self-paced learning surfaces, fresh data points, and a sweep of stale labels. The bet: people learn air quality faster through games than through dashboards alone, and the front-of-site numbers must be visibly current.
 
 - [x] **Learning Games panel** at `/#games` with **six original games** at v26.5 launch (Air Quality Jeopardy 5×5 board with ₹1k–₹5k tiles; 10-question PM Quick-Quiz; 7-source Source Matcher; Clean Air Snakes & Ladders inspired by *Moksha Patam*; Jodi Match memory cards; Air Tambola Indian-housie ticket). A **seventh game, Vayu Junction**, was added in v26.6.0 — see Phase 5.9.
-- [x] **"Did You Know"** dashboard strip — six India-specific sourced fact cards under the anomaly banner.
+- [x] **"Did You Know"** dashboard strip: six India-specific sourced fact cards under the anomaly banner. Retired in September 2026 (#383).
 - [x] **Hero alert refreshed** for May 2026 with the canonical Lancet Countdown 2025 1.72M figure.
 - [x] **April–May 2026 Voices block** at `/#voices` with six fresh curated cards.
 - [x] **April–May 2026 Research Updates** featured card group at `/#resources` (Lancet Countdown 2025, AQLI 2025, IQAir 2025, CSE NCAP review, Jaganathan et al. 2024, CEEW 2024).
