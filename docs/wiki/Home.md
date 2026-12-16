@@ -161,7 +161,7 @@ Welcome to the JanVayu technical wiki — the comprehensive documentation for In
 
 **v26.5.0–3 — Learning Games + freshness sweep**
 - **Six-game Learning Games panel** at `/#games` — India-context Air Quality Jeopardy with INR ₹1,000–₹5,000 tiles, PM Quick-Quiz (10 Q), Source Matcher, Clean Air Snakes & Ladders (inspired by Moksha Patam), Jodi Match (memory cards), and Air Tambola (Indian housie). All original questions sourced from Lancet Countdown 2025, IQAir 2025, CEEW 2024, NCAP records, and Indian Supreme Court orders.
-- **"Did You Know" facts strip** on the dashboard — six India-specific sourced fact cards directly under the anomaly banner.
+- **"Did You Know" facts strip** on the dashboard: six India-specific sourced fact cards directly under the anomaly banner. Retired in September 2026 (#383).
 - **April–May 2026 Voices block** at `/#voices` — six fresh curated cards (Lancet Countdown launch, Loni residents post-IQAir, Soumya Swaminathan at Be Cool, Supreme Court four-week deadline, Bhavreen Kandhari / Warrior Moms, CSE NCAP review).
 - **April–May 2026 Research Updates** featured card group at `/#resources`.
 - **Hero refresh** — May 2026 alert with the canonical Lancet Countdown 2025 1.72M figure.
