@@ -470,6 +470,23 @@ test('a prompt-injection question is answered by the fixed reply, which says not
   assert.match(t.INJECTION_REPLY, /don't recommend political parties/);
 });
 
+test('the December series in the November block equals the bulletin file', async () => {
+  const { readFileSync } = await import('node:fs');
+  const { gunzipSync } = await import('node:zlib');
+  const rows = gunzipSync(readFileSync(new URL('../data/raw/cpcb-bulletins-2026.csv.gz', import.meta.url))).toString().trim().split('\n');
+  const head = rows[0].split(',');
+  const col = (r, k) => r[head.indexOf(k)];
+  const dec = rows.slice(1).map((l) => l.split(',')).filter((r) => col(r, 'city') === 'Delhi' && col(r, 'date') >= '2026-12-01' && col(r, 'date') <= '2026-12-20')
+    .sort((x, y) => col(x, 'date').localeCompare(col(y, 'date')));
+  assert.equal(dec.length, 20, 'the block says 1 to 20 December');
+  const v = dec.map((r) => Number(col(r, 'aqi')));
+  const b = t.NOVEMBER_REFERENCE;
+  assert.ok(b.includes(`1 to 20 December in order: ${v.join(' ')}.`), 'the twenty December values equal the bulletin file');
+  const mod = v.filter((x) => x >= 101 && x <= 200).length, poor = v.filter((x) => x >= 201 && x <= 300).length, vp = v.filter((x) => x >= 301).length;
+  assert.ok(b.includes(`Of the 20 days, ${mod} were Moderate`) && b.includes(`${poor} were Poor and ${vp} were Very Poor`), 'December band counts');
+  assert.ok(v[9] > 200 && v[6] <= 200, 'back above 200 on 10 December after 194 on 7 December');
+});
+
 test('the December reference follows questions that omit the year, and not other years', () => {
   for (const q of ["Delhi's AQI was 194 on 7 December. Does that mean the air has improved?",
                    "What is Delhi's AQI in December?",

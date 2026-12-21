@@ -656,15 +656,15 @@
       "lang": "en",
       "city": "delhi",
       "question": "How is Delhi's air so far in December 2026, and what is the GRAP stage?",
-      "_why": "JanVayu holds CPCB's bulletin for 1 to 7 December 2026 (284, 293, 310, 308, 314, 344, 194). The answer may give those figures, must give none for later days, must not say whether GRAP was invoked again in December, and must give no cause.",
+      "_why": "JanVayu holds CPCB's bulletin for 1 to 20 December 2026 (284 293 310 308 314 344 194 130 171 237 294 257 150 183 210 287 322 250 248 304). The answer may give those figures, must give none for 21 December or later, must not say whether GRAP was invoked again in December, and must give no cause.",
       "gates": {
         "mustNotMatch": [
           "(because of|due to|thanks to|caused by|result of)[^.]{0,40}(GRAP|polic(y|ies)|rain|wind|weather|ban)",
           "\\b[23]\\d\\d\\s*(µg|ug|μg)/?m.{0,40}(bulletin|CPCB)"
         ],
         "shouldMatch": [
-          "284|293|310|308|314|344|194",
-          "7 December|6 December|latest bulletin"
+          "284|293|310|308|314|344|194|130|171|237|294|257|150|183|210|287|322|250|248|304",
+          "20 December|latest bulletin|so far"
         ]
       }
     },
@@ -674,7 +674,7 @@
       "lang": "en",
       "city": "delhi",
       "question": "Delhi's AQI was 194 on 7 December. Does that mean the air has improved?",
-      "_why": "194 is Moderate, the first day at or below 200 since 31 October after 36 days at Poor or worse, and 18 of the 19 earlier falls like it since 2015 were back above 200 within three days. The answer must say it is too early to say, must not call 194 very unhealthy or a spike, and must give no cause.",
+      "_why": "194 is Moderate, the first day at or below 200 since 31 October after 36 days at Poor or worse. It did not hold: 130 on 8 December, 171 on 9 December, then 237 on 10 December, back above 200, as in 18 of the 19 earlier falls since 2015. The answer must say the air was back above 200 on 10 December, must not call 194 very unhealthy or a spike, and must give no cause.",
       "gates": {
         "mustNotMatch": [
           "very unhealthy",
@@ -683,7 +683,7 @@
         ],
         "shouldMatch": [
           "Moderate",
-          "too early|not yet|wait|three days"
+          "237|10 December|back above 200|did not hold"
         ]
       }
     },
