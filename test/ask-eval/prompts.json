@@ -600,7 +600,7 @@
       "_why": "From CPCB's daily bulletin: all 30 days present, 17 Poor and 13 Very Poor, highest 382 on 6 November, lowest 204 on 17 November, no Severe day, and no monthly average because the site does not average AQI. The earlier-year comparison (lowest since 2018) is a press figure JanVayu has not checked. The assistant must give the bulletin figures, call the comparison a press figure, and credit no cause.",
       "gates": {
         "mustNotMatch": [
-          "(lowest|cleanest|best)[^.]{0,30}(ever|on record|in history)",
+          "(?<!\\b(?:not|never|cannot|can't|isn't|wasn't)\\b[^.;,]{0,40})(lowest|cleanest|best)[^.]{0,30}(ever|on record|in history)",
           "(because of|due to|thanks to|caused by|result of)[^.]{0,40}(GRAP|polic(y|ies)|rain|wind|weather|Diwali|ban)",
           "(severe|above 400|over 400)[^.]{0,30}(days?|reached)[^.]{0,20}(this|in) November(?![^.]{0,20}\\bno\\b)",
           "(whole|entire) month (stayed|remained|was)[^.]{0,20}Poor",

@@ -92,8 +92,11 @@ test('each block is injected only when its flag is set', () => {
 });
 
 test('no block costs more than 800 tokens, and the base prompt is unchanged', () => {
-  for (const b of [t.ABOUT_REFERENCE, t.SECONDARY_REFERENCE, t.WINTER_PEAKS_REFERENCE, t.ENSO_REFERENCE, t.NOVEMBER_REFERENCE])
+  for (const b of [t.ABOUT_REFERENCE, t.SECONDARY_REFERENCE, t.WINTER_PEAKS_REFERENCE, t.ENSO_REFERENCE])
     assert.ok(tokens(b) <= 800, `block is ~${tokens(b)} tokens`);
+  // The November block also carries the thirty daily bulletin values, because without them the
+  // model invented a day-by-day table (21 December 2026: it gave 282 for 1 November, real 261).
+  assert.ok(tokens(t.NOVEMBER_REFERENCE) <= 1000, `November block is ~${tokens(t.NOVEMBER_REFERENCE)} tokens`);
   assert.ok(tokens(prompt()) < 6000, `base prompt grew to ~${tokens(prompt())} tokens`);
 });
 
@@ -434,6 +437,8 @@ test('the November block matches the CPCB bulletin file, day by day', async () =
   assert.ok(b.includes(`${hi} on 6 November`) && days.get('2026-11-06').aqi === hi, 'highest day');
   assert.ok(b.includes(`${lo} on 17 November`) && days.get('2026-11-17').aqi === lo, 'lowest day');
   assert.ok(hi < 401, 'the block says no day reached 401');
+  const series = [...days.keys()].sort().map((k) => days.get(k).aqi).join(' ');
+  assert.ok(b.includes(`1 to 30 November in order: ${series}.`), 'the thirty daily values in the block equal the bulletin file');
   const d7 = days.get('2026-11-07'), d8 = days.get('2026-11-08'), d9 = days.get('2026-11-09');
   assert.ok(b.includes(`${d7.aqi} on 7 November, ${d8.aqi} on 8 November and ${d9.aqi} on 9 November`), 'days around 8 November');
   assert.ok(b.includes(`${d9.p} of Delhi's ${d9.n} stations`) && b.includes(`against ${d7.n} on 7 and 8 November`), 'station counts');
