@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] - 2026-12-21 (Maintenance)
+
+### Fixed
+- The daily CPCB bulletin workflow now rebuilds the how-it-works diagram and commits it. The diagram prints the number of cities in the bulletin, so a new city (301 to 302) made it stale, `ci.yml` failed the bulletin pull request, and the bulletins on the site stopped at 7 December. That also kept the daily "Live readings versus CPCB" comparison red from 17 December, because it needs a bulletin from the last two days.
+- Ask JanVayu: a question about Delhi in November could be answered with a day-by-day table of invented values (for example 282 for 1 November, where the bulletin says 261). The November reference now holds the thirty real daily values and tells the model to name a day only from that list. A test checks the list against the bulletin file.
+- Ask JanVayu eval: the `november-delhi` gate matched a correct negation ("cannot be called the cleanest November on record"). It now ignores a claim that follows "not", "never" or "cannot", and still fails a positive one.
+- Resources panel: the India Climate Week card described a March 2026 event. The linked page now lists the 3rd edition, 8 to 9 March 2027, so the card says that.
+
+### Changed
+- `@netlify/blobs` 11.1.15 and `resend` 6.50.0, with patch-level updates to transitive packages inside their existing ranges. `npm audit` reports no vulnerabilities.
+
 ## [Unreleased] - 2026-12-09 (Ozone, 2026)
 
 ### Added
