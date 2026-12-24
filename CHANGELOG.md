@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] - 2026-12-24 (Year in review)
+
+### Added
+- Blog post, 24 December: "2026 in review: an air quality number needs its station count, and we learned that from our own mistakes". Every figure is taken from an earlier post or from this changelog. It lists the year's findings, five errors of ours (Ask JanVayu's invented November values, Near Me showing other cities' air, the stalled CPCB bulletins, untraceable legal details corrected on 2 October, and a cache overwritten with an empty result), and a request that city air quality figures be published with their station count and pollutant. Added to the blog index, the sidebar, the share pages and the link-preview cards.
+
 ## [Unreleased] - 2026-12-21 (Maintenance)
 
 ### Changed (Ask JanVayu, December)
