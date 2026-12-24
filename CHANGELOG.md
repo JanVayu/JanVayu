@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] - 2026-12-24 (Year in review)
+
+### Added
+- Blog post, 24 December: "2026 in review: what India's air data showed, and why every city figure needs its station count". Every figure is taken from an earlier post or from this changelog. It records the year's findings and asks that city air quality figures be published with their station count and pollutant. Added to the blog index, the sidebar, the share pages and the link-preview cards.
+
 ## [Unreleased] - 2026-12-21 (Maintenance)
 
 ### Changed (Ask JanVayu, December)

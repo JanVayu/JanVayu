@@ -374,6 +374,12 @@
       "sub": "Data"
     },
     {
+      "name": "blog/2026-12-24-2026-in-review",
+      "kicker": "JanVayu blog · 24 December 2026",
+      "title": "2026 in review: what India's air data showed, and why every city figure needs its station count",
+      "sub": "Analysis"
+    },
+    {
       "name": "bulletins",
       "kicker": "CPCB bulletin",
       "title": "Every city, every day of 2026",
@@ -447,6 +453,11 @@
     }
   ],
   "posts": [
+    {
+      "slug": "2026-12-24-2026-in-review",
+      "date": "2026-12-24",
+      "title": "2026 in review: what India's air data showed, and why every city figure needs its station count"
+    },
     {
       "slug": "2026-12-09-ozone-2026-what-the-index-shows",
       "date": "2026-12-09",
