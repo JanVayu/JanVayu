@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] - 2026-12-24 (Link audit)
+
+### Fixed
+- The Weekly Link Audit had failed every week since 23 November. Its last run (21 December) found no broken links: four requests timed out, three to rtionline.gov.in and one to airquality.cpcb.gov.in, both Indian government hosts that do not answer from GitHub's servers. Both are now in `.lycheeignore` with the reason, as greentribunal.gov.in already was. The links stay on the site. Other timeouts and errors in earlier weeks did not recur.
+
 ## [Unreleased] - 2026-12-24 (Year in review)
 
 ### Added
