@@ -48,3 +48,13 @@ warriormoms\.in
 # page, which the audit's accept list (200, 204, 301, 302, 403, 429) rejects.
 # The app is reachable in a browser. Flagged in the September 2026 audit (#343).
 vayubuddy\.streamlit\.app
+# Indian government hosts that do not answer from GitHub's servers. Both timed out
+# at the audit's 60 second limit: the CPCB AQI page in each strict audit from
+# 30 November 2026 and the RTI portal in those of 7, 15 and 21 December, and neither
+# answered from the sandbox the checks were repeated in. CPCB's other host also
+# stopped answering GitHub runners in November 2026. The links stay because readers
+# use them: the RTI portal is the filing route in the accountability panel and the
+# RTI clinic, and the CPCB page is the AQI source in the source selector. The audit
+# itself cannot tell whether they open in a browser.
+rtionline\.gov\.in
+airquality\.cpcb\.gov\.in
