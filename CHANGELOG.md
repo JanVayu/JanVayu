@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] - 2026-12-24 (Hindu citation)
+
+### Changed
+- The Hindu's Data Point of 9 December 2026 on ground-level ozone is cited as the print edition, with no web address, in the ozone post's sources and on the Voices card. The page and edition of the printed copy are not recorded.
+
 ## [Unreleased] - 2026-12-24 (Link audit)
 
 ### Fixed
