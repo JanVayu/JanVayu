@@ -50,6 +50,7 @@ print("added top separator removed, front matter and rules kept OK")
 # --- end to end in a scratch copy of the repo layout with a stub translator
 tmp = pathlib.Path(tempfile.mkdtemp())
 (tmp/"docs").mkdir(); (tmp/"docs"/"a.md").write_text(src)
+real_translate = td.translate
 td.REPO_ROOT = tmp; td.EN_DIR = tmp/"docs"
 subprocess.run(["git","init","-q"],cwd=tmp); subprocess.run(["git","-c","user.email=a@b","-c","user.name=t","add","."],cwd=tmp)
 subprocess.run(["git","-c","user.email=a@b","-c","user.name=t","commit","-qm","x"],cwd=tmp)
@@ -129,5 +130,32 @@ try:
     raise SystemExit("expected CutOff")
 except td.CutOff:
     print("unsplittable cut-off raises OK")
+# a long table has no blank line, so it is cut between rows and rejoins in order
+table = "| a | b |\n|---|---|\n" + "".join(f"| row{i} | " + "w " * 60 + "|\n" for i in range(12))
+assert len(td.split_chunks(table, len(table)//2)) == 1
+def cutting_table(k, c, l, r, n, t):
+    if len(c) > 700: raise td.CutOff("cut")
+    return c
+td.translate_part = cutting_table
+out = td.translate_with_retry("k", table, "bn", "a.md", 1, 1)
+assert [l for l in out.splitlines() if l.startswith("|")] == [l for l in table.splitlines() if l.startswith("|")], "rows lost or reordered"
+print("table halved between rows OK")
+
+# a code fence is never cut inside
+fenced = "```\n" + "line\n" * 300 + "```\n"
+assert len(td.split_lines(fenced)) == 1
+print("fence not split OK")
+
+# Bengali starts from smaller parts
+seen = []
+def spy(k, c, l, r, n, t): seen.append(len(c)); return c
+td.translate_part = spy
+td.translate = real_translate
+td.translate("k", "".join(f"P{i} " + "x" * 400 + "\n\n" for i in range(12)), "bn", "a.md")
+assert max(seen) <= 1500, seen
+seen.clear()
+td.translate("k", "".join(f"P{i} " + "x" * 400 + "\n\n" for i in range(12)), "hi", "a.md")
+assert max(seen) > 1500, seen
+print("per-language part size OK")
 td.translate_part = real_part
 shutil.rmtree(tmp)
