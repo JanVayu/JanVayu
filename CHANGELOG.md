@@ -15,10 +15,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 - The Weekly Link Audit had failed every week since 23 November. Its last run (21 December) found no broken links: four requests timed out, three to rtionline.gov.in and one to airquality.cpcb.gov.in, both Indian government hosts that do not answer from GitHub's servers. Both are now in `.lycheeignore` with the reason, as greentribunal.gov.in already was. The links stay on the site. Other timeouts and errors in earlier weeks did not recur.
 
+## [Unreleased] - 2026-12-25 (Home page link)
+
+### Added
+- A temporary line on the home page, under "Delhi this winter", links to the 2026 year-in-review post. The home page has had no list of blog posts since 19 September 2026 (#383 removed the featured-post card; the script that fills it, in `index.html`, is still there and finds no element). Remove the line in January.
+
 ## [Unreleased] - 2026-12-24 (Year in review)
 
 ### Added
-- Blog post, 24 December: "2026 in review: what India's air data showed, and why every city figure needs its station count". Every figure is taken from an earlier post or from this changelog. It records the year's findings and asks that city air quality figures be published with their station count and pollutant. Added to the blog index, the sidebar, the share pages and the link-preview cards.
+- Blog post, 24 December, rewritten as a record of what was built in 2026: looking up your own air (157 cities, 584,615 villages, 68,596 wards, 785 districts, 43 years of PM2.5), Ask JanVayu in ten languages, Field Testimony (250 voices from 107 cities in 14 languages), tools for acting on the data, the open API, and the checks that keep the site's figures honest. Every figure comes from the README, the changelog or `scripts/check-site-figures.py`. It replaces the earlier version, which centred on Delhi.
 
 ## [Unreleased] - 2026-12-21 (Maintenance)
 
