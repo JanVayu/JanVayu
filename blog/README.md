@@ -10,7 +10,7 @@ Data, research, policy accountability, and what the numbers mean for 1.4 billion
 
 | Date | Post | Topic |
 |------|------|-------|
-| 24 Dec 2026 | [2026 in review: what India's air data showed, and why every city figure needs its station count](posts/2026-12-24-2026-in-review.md) | Analysis |
+| 24 Dec 2026 | [2026 in review: what JanVayu built, and what a reader can now do with it](posts/2026-12-24-2026-in-review.md) | Analysis |
 | 9 Dec 2026 | [Ozone in 2026: three sources, and what India's daily index can and cannot show](posts/2026-12-09-ozone-2026-what-the-index-shows.md) | Data |
 | 7 Dec 2026 | [Delhi's Moderate day on 7 December should not be read as a turn yet](posts/2026-12-07-delhi-moderate-day.md) | Position |
 | 7 Dec 2026 | [On the same 19 stations, Delhi's October was cleaner and the first week of November was not](posts/2026-12-07-delhi-fixed-stations.md) | Position |
