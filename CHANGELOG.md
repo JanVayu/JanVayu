@@ -18,7 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased] - 2026-12-25 (Home page link)
 
 ### Added
-- A temporary line on the home page, under "Delhi this winter", links to the 2026 year-in-review post. The home page has had no list of blog posts since 19 September 2026 (#383 removed the featured-post card; the script that fills it, in `index.html`, is still there and finds no element). Remove the line in January.
+- A temporary line on the home page, above the headline in the first screen, links to the 2026 year-in-review post. The home page has had no list of blog posts since 19 September 2026 (#383 removed the featured-post card; the script that fills it, in `index.html`, is still there and finds no element). Remove the line in January.
 
 ## [Unreleased] - 2026-12-24 (Year in review)
 
