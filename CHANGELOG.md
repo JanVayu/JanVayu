@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] - 2026-12-25 (Translation Sync, per-part checks)
+
+### Fixed
+- Translation Sync checked structure only on the whole file, so one slip in one part of a long file rejected all of it and the file was translated again from the start, three times. On 21 December that rejected `wiki/Roadmap.md` in Hindi, Marathi and Tamil (50 English headings against 51 to 55) and `wiki/Home.md` in Marathi and Tamil (13 table rows against 14 and 27). Each part is now checked on its own for headings, code fences, table rows, link targets and numbers, and only a part that fails is asked for again. A part that keeps failing is cut in half and retried, and the file is rejected only when a part cannot be cut further. The whole-file check stays as the final gate.
+
 ## [Unreleased] - 2026-12-25 (Hindu web address)
 
 ### Changed

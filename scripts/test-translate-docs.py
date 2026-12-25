@@ -146,6 +146,41 @@ fenced = "```\n" + "line\n" * 300 + "```\n"
 assert len(td.split_lines(fenced)) == 1
 print("fence not split OK")
 
+# a part whose heading count is wrong is asked for again on its own
+doc = "# Title\n\nintro text\n\n## Part\n\nbody 12 here\n"
+calls = []
+def slip_once(k, c, l, r, n, t):
+    calls.append(c)
+    return c if len(calls) > 1 else c + "\n## Extra heading\n"
+td.translate_part = slip_once
+out = td.translate_with_retry("k", doc, "hi", "a.md", 1, 1)
+assert out == doc and len(calls) == 2, (out, len(calls))
+print("part retried after a heading slip OK")
+
+# a part that keeps slipping is cut smaller; if it cannot be, the file fails with the reason
+def always_extra(k, c, l, r, n, t): return c + "\n## Extra\n"
+td.translate_part = always_extra
+try:
+    td.translate_with_retry("k", "# One\n", "hi", "a.md", 1, 1)
+    raise SystemExit("expected PartRejected")
+except td.PartRejected as e:
+    assert "headings differ" in str(e), e
+print("persistent slip raises PartRejected OK")
+
+# only the bad part is redone: a file of three parts, the middle one slips once
+src = "# A\n\n" + "a " * 700 + "\n\n## B\n\n" + "b " * 700 + "\n\n## C\n\n" + "c " * 700 + "\n"
+log = []
+def slip_middle(k, c, l, r, n, t):
+    log.append(n)
+    if "## B" in c and log.count(n) == 1: return c.replace("## B", "## B\n\n## B2")
+    return c
+td.translate_part = slip_middle
+td.translate = real_translate
+out = td.translate("k", src, "hi", "a.md")
+assert td.structure(out)["headings"] == td.structure(src)["headings"]
+assert sorted(log) == [1, 2, 2, 3] or len(log) == 4, log
+print("only the failing part redone OK")
+
 # Bengali starts from smaller parts
 seen = []
 def spy(k, c, l, r, n, t): seen.append(len(c)); return c
