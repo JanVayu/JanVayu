@@ -239,24 +239,66 @@ def translate(api_key: str, content: str, lang: str, rel_path: str) -> str:
     return "".join(p if p.endswith("\n") else p + "\n" for p in parts)
 
 
+class PartRejected(RuntimeError):
+    """A part kept failing the structure checks, even when cut smaller."""
+
+
+# One slip in one part used to reject the whole file, and the file was then
+# translated again from the start. wiki/Roadmap.md is 14 parts, so on
+# 21 December three of four languages were rejected for a heading count off by
+# one or two, and Home.md for a table with 14 rows instead of 13. Each part is
+# now checked on its own and only that part is asked for again.
+PART_ATTEMPTS = 3
+
+
+def part_problem(src: str, out: str) -> str | None:
+    """The structure checks of validate(), applied to one part."""
+    a, b = structure(src), structure(out)
+    for key in ("headings", "fences", "table_rows"):
+        if a[key] != b[key]:
+            return f"{key} differ (english {a[key]}, translated {b[key]})"
+    if a["links"] != b["links"]:
+        return f"link targets differ (counts {len(a['links'])} and {len(b['links'])})"
+    lost = numbers(src) - numbers(out)
+    if lost:
+        return f"numbers missing or changed: {sorted(lost)[:6]}"
+    return None
+
+
+def halve(chunk: str) -> list[str]:
+    halves = split_chunks(chunk, max(len(chunk) // 2, 1))
+    if len(halves) < 2:
+        # No blank line to cut at: a long table or list. Cut between lines.
+        halves = split_lines(chunk)
+    return halves
+
+
 def translate_with_retry(api_key: str, chunk: str, lang: str, rel_path: str, n: int, total: int) -> str:
-    """Translate one part; if the output is cut off, halve the part and retry.
-    Tamil and Bengali need more tokens per word than Hindi, so one size does not
-    fit all. A part is cut at a blank line, or between lines when it has none.
-    A part that cannot be split any further raises."""
-    try:
-        return translate_part(api_key, chunk, lang, rel_path, n, total)
-    except CutOff:
-        halves = split_chunks(chunk, max(len(chunk) // 2, 1))
-        if len(halves) < 2:
-            # No blank line to cut at: a long table or list. Cut between lines.
-            halves = split_lines(chunk)
-        if len(halves) < 2:
-            raise
-        return "".join(
-            (h if h.endswith("\n") else h + "\n")
-            for h in (translate_with_retry(api_key, x, lang, rel_path, n, total) for x in halves)
-        )
+    """Translate one part. If the output is cut off, or its structure does not
+    match the English after PART_ATTEMPTS tries, halve the part and translate
+    the halves. Tamil and Bengali need more tokens per word than Hindi, so one
+    size does not fit all. A part is cut at a blank line, or between lines when
+    it has none. A part that cannot be split any further raises."""
+    problem = None
+    for attempt in range(1, PART_ATTEMPTS + 1):
+        try:
+            out = translate_part(api_key, chunk, lang, rel_path, n, total)
+        except CutOff:
+            problem = None
+            break
+        problem = part_problem(chunk, out)
+        if not problem:
+            return out
+        print(f"  part {n} of {total}, attempt {attempt} of {PART_ATTEMPTS} rejected: {problem}", file=sys.stderr)
+    halves = halve(chunk)
+    if len(halves) < 2:
+        if problem:
+            raise PartRejected(f"part {n} of {total}: {problem}")
+        raise CutOff("output cut off at the token limit; part not written")
+    return "".join(
+        (h if h.endswith("\n") else h + "\n")
+        for h in (translate_with_retry(api_key, x, lang, rel_path, n, total) for x in halves)
+    )
 
 
 def translate_part(api_key: str, content: str, lang: str, rel_path: str, n: int, total: int) -> str:
