@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] - 2026-12-25 (Translation Sync, Bengali)
+
+### Fixed
+- Translation Sync cut Bengali parts off at the token limit, as it did for `wiki/Roadmap.md` on 21 December. Bengali now starts from parts of 1,500 characters instead of 2,500, and a part with no blank line to cut at (a long table or list) is now halved between lines, never inside a code fence, where before it could not be halved and the file was rejected. Tests in `scripts/test-translate-docs.py` cover both. The Hindi, Marathi and Tamil rejections on the same run were heading and table-row mismatches, which this does not change.
+
 ## [Unreleased] - 2026-12-24 (Hindu citation)
 
 ### Changed

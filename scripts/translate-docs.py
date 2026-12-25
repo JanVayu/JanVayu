@@ -48,6 +48,10 @@ TEMPERATURE = 0.2
 # translated in parts. A part is cut at a blank line outside code fences and
 # never inside a table, which has no blank lines.
 CHUNK_CHARS = 2500
+# Bengali needs the most tokens per character of the four scripts. On 21 December
+# 2026 a Bengali part of ordinary size was cut off at MAX_TOKENS, so it starts
+# from smaller parts than the others.
+CHUNK_CHARS_BY_LANG = {"bn": 1500}
 # Unicode block per language, used to confirm the output really is in it.
 SCRIPT_RANGES = {
     "hi": (0x0900, 0x097F),
@@ -145,6 +149,32 @@ def split_chunks(content: str, limit: int = CHUNK_CHARS) -> list[str]:
     return chunks or [content]
 
 
+def split_lines(content: str) -> list[str]:
+    """Split a part that has no blank line outside a code fence (a long table
+    or list) into two at a line break near the middle. Never inside a fence.
+    Returns one part when no such break exists."""
+    lines = content.splitlines(keepends=True)
+    in_fence = False
+    breaks: list[int] = []
+    for i, line in enumerate(lines[:-1]):
+        if line.lstrip().startswith("```"):
+            in_fence = not in_fence
+        if not in_fence:
+            breaks.append(i + 1)
+    if not breaks:
+        return [content]
+    half = len(content) / 2
+    pos = 0
+    best, best_gap = breaks[0], None
+    for i, line in enumerate(lines):
+        pos += len(line)
+        if (i + 1) in breaks:
+            gap = abs(pos - half)
+            if best_gap is None or gap < best_gap:
+                best, best_gap = i + 1, gap
+    return ["".join(lines[:best]), "".join(lines[best:])]
+
+
 def structure(md: str) -> dict:
     """Counts that a faithful translation must leave unchanged."""
     headings = fences = rows = 0
@@ -202,7 +232,7 @@ class CutOff(RuntimeError):
 
 
 def translate(api_key: str, content: str, lang: str, rel_path: str) -> str:
-    chunks = split_chunks(content)
+    chunks = split_chunks(content, CHUNK_CHARS_BY_LANG.get(lang, CHUNK_CHARS))
     parts: list[str] = []
     for i, c in enumerate(chunks):
         parts.append(translate_with_retry(api_key, c, lang, rel_path, i + 1, len(chunks)))
@@ -212,11 +242,15 @@ def translate(api_key: str, content: str, lang: str, rel_path: str) -> str:
 def translate_with_retry(api_key: str, chunk: str, lang: str, rel_path: str, n: int, total: int) -> str:
     """Translate one part; if the output is cut off, halve the part and retry.
     Tamil and Bengali need more tokens per word than Hindi, so one size does not
-    fit all. A part that cannot be split any further raises."""
+    fit all. A part is cut at a blank line, or between lines when it has none.
+    A part that cannot be split any further raises."""
     try:
         return translate_part(api_key, chunk, lang, rel_path, n, total)
     except CutOff:
         halves = split_chunks(chunk, max(len(chunk) // 2, 1))
+        if len(halves) < 2:
+            # No blank line to cut at: a long table or list. Cut between lines.
+            halves = split_lines(chunk)
         if len(halves) < 2:
             raise
         return "".join(
