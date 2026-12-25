@@ -52,7 +52,7 @@ JanVayu's [ozone page](/o3/) carries live city readings, with the caveat that WA
 
 ## Sources
 
-- The Hindu (print edition), Data Point, "Ground-level ozone pollution reaches toxic levels across India", T. Ramachandran, 9 December 2026.
+- The Hindu (print edition), Data Point, "Ground-level ozone pollution reaches toxic levels across India", T. Ramachandran, 9 December 2026. Online: <https://www.thehindu.com/data/ground-level-ozone-pollution-reaches-toxic-levels-across-india/article71796533.ece>.
 - [CAMS Atmosphere Watch 2026, ozone chapter](https://atmosphere.copernicus.eu/air-quality/atmosphere-watch/2026/ozone) and [report PDF](https://atmosphere.copernicus.eu/sites/default/files/custom-uploads/2609%20CAMS%20Atmosphere%20Watch/cams_atmosphere_watch_2026.pdf), September 2026.
 - [CSE, "Ozone pollution spreading across Indian cities"](https://www.cseindia.org/ozone-pollution-spreading-across-indian-cities-says-new-cse-anaylsis-13169), 30 June 2026.
 - CPCB daily AQI bulletins, parsed by JanVayu; counts in [data/ozone-bulletin-2026.json](https://github.com/JanVayu/JanVayu/blob/main/data/ozone-bulletin-2026.json). Ozone breakpoints from CPCB's National Air Quality Index.

@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] - 2026-12-25 (Hindu web address)
+
+### Changed
+- The ozone post's sources and the Voices card now give the web address of The Hindu's Data Point of 9 December 2026 beside the print-edition citation, so readers can open the article.
+
 ## [Unreleased] - 2026-12-25 (Translation Sync, Bengali)
 
 ### Fixed
