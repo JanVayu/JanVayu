@@ -58,3 +58,12 @@ vayubuddy\.streamlit\.app
 # itself cannot tell whether they open in a browser.
 rtionline\.gov\.in
 airquality\.cpcb\.gov\.in
+# Hosts that refuse the audit's requests, flagged in the 28 December 2026 strict
+# audit (#343). doi.org answered 503 for 34 paper links (Springer, Nature and BMC
+# DOIs), and the CPCB CCR portal answered 402 Payment Required. Both are the
+# hosts turning away an automated client. The links stay because readers use them.
+doi\.org
+app\.cpcbccr\.com
+# Columbia's IRI let its certificate expire, so the ENSO forecast page fails the
+# audit and shows browsers a warning. Remove this line once they renew it.
+iri\.columbia\.edu

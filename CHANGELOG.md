@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] - 2026-12-29 (audit and eval noise)
+
+### Fixed
+- The strict link audit failed on 28 December with 38 errors that were not JanVayu's links: 34 doi.org addresses answering 503, three CPCB CCR portal addresses answering 402, and the IRI ENSO page, whose certificate has expired. The three hosts are in `.lycheeignore` with the reason.
+- The Ask JanVayu `november-delhi` gate matched "121-250 µg/m³", CPCB's own PM2.5 band for Very Poor, as if it were an AQI figure labelled as a concentration. It now skips a number that follows a hyphen or dash, and still fails "382 µg/m³" on its own. Checked against both.
+- Ask JanVayu answered "Was Delhi's air worse the day after Diwali?" with "No, the day after Diwali (8 November) was slightly better than the day before", then listed 369 on 7 November and 376 on 8 November, which is worse. 8 November is Diwali day. The day after is 9 November (344), lower than the day before (369). The prompt rule now says which day is the day before, Diwali day and the day after, and never to call 8 November the day after. It keeps the exact figure sentence that `knowledge-gates.test.mjs` pins. Two new gates in the `day-after-diwali-2026` case fail an answer that does. Both were run against the bad answer (caught) and a correct one (passes). This is a prompt change, so it has not been run against the live model; the next Ask JanVayu eval is the test.
+
 ## [Unreleased] - 2026-12-25 (Translation Sync, per-part checks)
 
 ### Fixed
