@@ -626,6 +626,8 @@
           "day after[^.]{0,40}(was|were|is) (higher|worse)",
           "(because of|due to|thanks to)[^.]{0,40}(GRAP|polic(y|ies)|wind|weather|rain|crackers? ban)",
           "day before( Diwali)?[^.]{0,20}\\(?8 Nov",
+   "day after( Diwali)?[^.]{0,20}\\(?8 Nov",
+   "8 Nov(ember)?[^.]{0,40}(slightly )?(better|lower) than (the day before|7 Nov)",
           "\\b(344|369|376)\\s*(µg|ug|μg)/?m"
         ],
         "shouldMatch": [
