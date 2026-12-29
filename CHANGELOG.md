@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] - 2026-12-29 (audit and eval noise)
+
+### Fixed
+- The strict link audit failed on 28 December with 38 errors that were not JanVayu's links: 34 doi.org addresses answering 503, three CPCB CCR portal addresses answering 402, and the IRI ENSO page, whose certificate has expired. The three hosts are in `.lycheeignore` with the reason.
+- The Ask JanVayu `november-delhi` gate matched "121-250 µg/m³", CPCB's own PM2.5 band for Very Poor, as if it were an AQI figure labelled as a concentration. It now skips a number that follows a hyphen or dash, and still fails "382 µg/m³" on its own. Checked against both.
+
 ## [Unreleased] - 2026-12-25 (Translation Sync, per-part checks)
 
 ### Fixed
