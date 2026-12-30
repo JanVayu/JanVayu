@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] - 2026-12-30 (staleness and promises)
+
+### Fixed
+- The floating Feedback widget showed "Your feedback has been recorded" but only saved the message in the visitor's own browser, so nobody received it. It now sends to the team through the existing contact function, accepts a message without an email, and says what happened if sending fails.
+- The timeline, NCAP card, legal panel and FAQ said no revised National Clean Air Programme had been found. They now record the environment ministry's statement to the National Green Tribunal on 23 December 2026 that the programme runs to 31 March 2027, and the NCAP card says the reports read do not say what funds it.
+- Browser notifications were described as instant, but they are checked every 3 hours. The wording now says so, and the in-tab alert card is labelled as the 10-minute check.
+- Three NEW badges that had no date were removed. The downloads page no longer offers a 2 KB placeholder file, no longer calls the Learning Games panel new, and carries a current date.
+
 ## [Unreleased] - 2026-12-30 (voices sweep)
 
 ### Added
