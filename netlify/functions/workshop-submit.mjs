@@ -41,6 +41,9 @@ const FIELD_LABELS = {
   // contribute fields
   "contribution-type": "How they want to help",
   message: "Message",
+  // feedback widget fields
+  type: "Type",
+  session: "Session",
 };
 
 function escapeHtml(s) {
@@ -52,18 +55,21 @@ function escapeHtml(s) {
 function buildEmail(formName, fields) {
   const isWorkshop = formName === "workshop-request";
   const isContribute = formName === "contribute";
+  const isFeedback = formName === "feedback";
   const heading = isWorkshop ? "New workshop request — UrbanEmissions"
     : isContribute ? "New contribution / testimony — JanVayu"
+    : isFeedback ? "New site feedback — JanVayu"
     : "New JanVayu walkthrough booking";
 
   const subjectBits = [];
   if (fields.name) subjectBits.push(fields.name.trim());
+  if (fields.type) subjectBits.push(fields.type.trim());
   if (fields["contribution-type"]) subjectBits.push(fields["contribution-type"].trim());
   if (fields.organisation) subjectBits.push(fields.organisation.trim());
   if (fields["group-size"]) subjectBits.push(fields["group-size"].trim());
   if (fields.attendees) subjectBits.push(fields.attendees.trim() + " attendees");
   if (fields.city) subjectBits.push(fields.city.trim());
-  const label = isWorkshop ? "Workshop request" : isContribute ? "Contribution" : "Walkthrough booking";
+  const label = isWorkshop ? "Workshop request" : isContribute ? "Contribution" : isFeedback ? "Site feedback" : "Walkthrough booking";
   const subject = label + (subjectBits.length ? ` — ${subjectBits.slice(0, 2).join(", ")}` : "");
 
   const rows = Object.entries(fields)
@@ -88,6 +94,8 @@ function buildEmail(formName, fields) {
           ? "Triage and forward to Sharath (UrbanEmissions). Aim to acknowledge within 3 working days."
           : isContribute
           ? "A citizen wants to help (testimony / chatbot feedback / a fact / translation / etc.). Reply to welcome them and route them to the right next step."
+          : isFeedback
+          ? "Feedback from the site widget. The sender may have left no email; if so there is nobody to reply to."
           : "Confirm one of the three preferred slots and reply with a Google Meet link. Aim to confirm within 2 working days."}
       </div>
       <div style="margin-top: 18px; font-size: 12px; color: #94A3B8;">
@@ -135,17 +143,22 @@ export default async function handler(req) {
     return new Response(JSON.stringify({ ok: true, dropped: "honeypot" }), { status: 200, headers });
   }
 
-  if (formName !== "workshop-request" && formName !== "walkthrough-booking" && formName !== "contribute") {
+  if (formName !== "workshop-request" && formName !== "walkthrough-booking" && formName !== "contribute" && formName !== "feedback") {
     return new Response(JSON.stringify({ error: "unknown form-name" }), { status: 400, headers });
   }
-  if (!fields.name || !fields.email) {
+  if (formName === "feedback") {
+    if (!fields.message || !String(fields.message).trim()) {
+      return new Response(JSON.stringify({ error: "message is required" }), { status: 400, headers });
+    }
+    fields.name = fields.name || "Anonymous visitor";
+  } else if (!fields.name || !fields.email) {
     return new Response(JSON.stringify({ error: "name and email are required" }), { status: 400, headers });
   }
 
   // Durable record in Blobs (best-effort, non-blocking)
   try {
     const store = getBlobStore("janvayu-feeds");
-    const key = `workshops/${formName}/${new Date().toISOString().replace(/[:.]/g, "-")}-${(fields.email || "anon").replace(/[^a-z0-9]/gi, "_")}.json`;
+    const key = `workshops/${formName}/${new Date().toISOString().replace(/[:.]/g, "-")}-${(fields.email || fields.name || "anon").replace(/[^a-z0-9]/gi, "_")}.json`;
     await store.setJSON(key, { ...fields, _received_at: new Date().toISOString() });
   } catch (e) { console.log("Blobs write failed:", e.message); }
 
@@ -162,7 +175,7 @@ export default async function handler(req) {
     await resend.emails.send({
       from: FROM_EMAIL,
       to: TO_EMAIL,
-      reply_to: fields.email,
+      ...(fields.email ? { reply_to: fields.email } : {}),
       subject,
       html,
       text,

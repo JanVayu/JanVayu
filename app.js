@@ -9334,19 +9334,28 @@ Generated via JanVayu (janvayu.in), India's citizen air quality platform`;
         document.querySelectorAll('.widget-result-item').forEach(r => r.remove());
     }
 
-    function submitFeedback() {
+    async function submitFeedback() {
         const type = document.getElementById('feedbackType').value;
         const msg = document.getElementById('feedbackMsg').value;
         const email = document.getElementById('feedbackEmail').value;
         const city = document.getElementById('feedbackCity').value;
         if (!msg.trim()) { document.getElementById('feedbackMsg').focus(); return; }
-        const feedback = { type, msg, email, city, ts: new Date().toISOString(), lang: currentLang };
-        const stored = JSON.parse(localStorage.getItem('janvayu_feedback') || '[]');
-        stored.push(feedback);
-        localStorage.setItem('janvayu_feedback', JSON.stringify(stored));
-        console.log('Feedback stored:', feedback);
-        document.getElementById('feedbackForm').style.display = 'none';
-        document.getElementById('feedbackSuccess').style.display = 'block';
+        const btn = document.querySelector('#feedbackForm .widget-submit-btn');
+        const label = btn ? btn.textContent : '';
+        if (btn) { btn.disabled = true; btn.textContent = 'Sending...'; }
+        try {
+            const res = await fetch('/.netlify/functions/workshop-submit', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ 'form-name': 'feedback', type, message: msg, email, city, language: currentLang })
+            });
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            document.getElementById('feedbackForm').style.display = 'none';
+            document.getElementById('feedbackSuccess').style.display = 'block';
+        } catch (e) {
+            alert('Could not send your feedback just now. Please email contribute@janvayu.in instead.');
+        }
+        if (btn) { btn.disabled = false; btn.textContent = label; }
     }
 
     function resetFeedback() {
