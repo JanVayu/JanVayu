@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased] - 2026-12-30 (voices sweep)
+
+### Added
+- Five news cards in the Voices panel, each checked against the linked reports: the Delhi cloud seeding report that cannot say how much seeding contributed, Mumbai's stop-work notices over faulty sensors, a Delhi monitor reporting one PM10 value for 542 hours, the National Clean Air Programme's extension to 31 March 2027, and an AIIMS Delhi policy brief that puts clean cooking first.
+- The sweep's Reddit, YouTube and Bluesky searches returned nothing, and no new X posts were found; the eight existing X links still work.
+
 ## [Unreleased] - 2026-12-29 (audit and eval noise)
 
 ### Fixed

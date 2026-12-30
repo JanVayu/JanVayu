@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ask-janvayu-202606262-v262';
+const CACHE_NAME = 'ask-janvayu-202606263-v263';
 const STATIC_ASSETS = [
   '/ask/',
   '/ask/index.html',
